@@ -40,12 +40,12 @@ viewport element in all your web pages:
 #+end_src
 
 ** Change the design for devices
-To change the design you can use =media queries=. Media queries are functions
+To change the design you can use =media queries=. Media queries are conditions
 that allow to loading of a custom part of CSS 
 
 #+begin_src css
 @media only screen and (max-width: 100px) {
-	/*This css only will be loaded when the viewport size is smaller than 100px */
+	/*This css only will be loaded when the viewport size is smaller or equal to 100px */
 	selector {
 		property: value;
 	}
@@ -72,7 +72,7 @@ use the =developer tools=
 
 #+begin_src html :tangle ../practice/examples/rwd.html
   <!-- rwd.html -->
-  <!DOCUMENT html>
+  <!DOCTYPE html>
   <html lang="es">
     <head>
       <meta charset="UTF-8">

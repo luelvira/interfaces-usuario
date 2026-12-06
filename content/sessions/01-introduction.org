@@ -54,7 +54,8 @@ database, or whatever. This method is not a default method, so should be impleme
 **** GET
 
 The get method is used to ask for a resource from a serve. This method can't send data to the
-server. The answer is a text which could be in different formats, like HTML, JSON and so on.
+server. The answer is a text which could be in different formats, like HTML,
+JSON and so on, or binary resources.
 
 To make the request more specific, you can send some information about what you are looking up. This
 values are append to the URL, as a key value, separate each one with the ampersand ~&~ symbol and
@@ -117,7 +118,7 @@ content-length: 0
 
 The POST method allows to send data to the server. Normally, this method, produces a change in the
 state of the server, for example, when a login process ends successfully, the server creates a session
-for the user and works in a different way. That means that the post method is not indepondent.
+for the user and works in a different way. That means that the post method is not idempotent.
 
 #+begin_example
 POST /test HTTP/1.1
@@ -131,7 +132,7 @@ field1=value1&field2=value2
 **** PUT
 
 With this method, we can create or update an existing resource. It means that the method is
-indepondent.
+idempotent.
 
 #+begin_example
 PUT /new.html HTTP/1.1
@@ -278,7 +279,7 @@ lists. The tags ~ol~ and ~ul~ create it respectively.
     <li> Step 1</li>
     <li> Step 2</li>
     <li> Step 3</li>
-  <ol>
+  </ol>
 #+end_src
 
 ** Attributes
@@ -321,8 +322,7 @@ The section wraps related content, it works as a chapter of a book.
 
 *** article
 
-Inside the section should be at least one article that talks about a single topic formed by
-paragraphs
+Articles talk about a single topic formed by paragraphs.
 
 *** nav
 

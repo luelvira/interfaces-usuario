@@ -27,9 +27,9 @@ object as an argument, the function can produce side effects in the object
   let myList = [1, 1];
   function fibbonacy(currentSequence, lastPosition) {
       // get the 2 last values
-      let [p1, p2] = myList.slice(-2);
+      let [p1, p2] = currentSequence.slice(-2);
       let sum = p1 + p2;
-      let pos = myList.length;
+      let pos = currentSequence.length;
       while (pos <= lastPosition) {
           myList.push(sum);
           sum+=p2;
@@ -113,8 +113,8 @@ You can access the function arguments in different ways. By their name or as arr
 
   function reduce(list, func) {
       // check the number of arguments that are passed to the function
-      console.log(reduce.length);
-      if (reduce.length !== 2)
+      console.log(arguments.length);
+      if (arguments.length !== 2)
           return console.log("Invalid number of arguments");
       if (!Array.isArray(list))
           return console.log("List is not an Array");
@@ -135,14 +135,14 @@ You can access the function arguments in different ways. By their name or as arr
 
 #+begin_src js
   function reduce(list, func) {
-      if (reduce.length !== 2)
+      if (arguments.length !== 2)
           return console.log("Invalid number of arguments");
-      if (!Array.isArray(reduce.arguments[0]))
+      if (!Array.isArray(arguments[0]))
           return console.log("List is not an Array");
       
-      let acumulator = reduce.arguments[0][0];
+      let acumulator = arguments[0][0];
       for (let i = 1; i < list.length; ++i)
-          acumulator = reduce.arguments[1](acumulator, reduce.arguments[0][i]);
+          acumulator = arguments[1](acumulator, arguments[0][i]);
       return acumulator;
   }
 

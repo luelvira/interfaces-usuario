@@ -7,6 +7,7 @@
 
 * Table of content :TOC:noexport:
 - [[#javascript-document-object-model][JavaScript Document Object Model]]
+  - [[#browser-environment][Browser environment]]
   - [[#parts-of-the-dom][Parts of the DOM]]
   - [[#dom-vs-html][DOM vs HTML]]
   - [[#access-to-node-elements][Access to node elements]]
@@ -14,17 +15,19 @@
 
 * JavaScript Document Object Model
 
-The Document Object Model (DOM) is a model that represents XML or HTML documents
+The Document Object Model (DOM) is a programming interface that represents XML and HTML documents
 as tree structure, where each node in the tree is an object representing a part of the
 document.
 
-The DOM represents a logical tree where each node has its own methods, allowing
-programmers to manipulate the document's structure, style, or
-content. Additionally, events can be attached to any node within the tree.
+The DOM provides methods and properties that allow programmers
+to access and manipulate the document's structure, style and
+content. Event listeners can also be registered on nodes to
+respond to user interactions and other events.
 
-** Parts of the DOM
+** Browser environment
 
-The DOM is composed by three main components
+JavaScript provides several objects through which programmers
+can interact with the browser and the document loaded into it.
 
 - *WINDOW*: The browser tab that a page is loaded into. We can access it with the
   ~Window~ object. The Window object has its methods, like returning the
@@ -32,8 +35,14 @@ The DOM is composed by three main components
   browser with different mechanisms.
 - *NAVIGATOR*: Represent the state and identity of the browser. JavaScript
   represents it with ~navigator~.
--  *DOCUMENT*, represented by the DOM. It is the actual page loaded. To access
-  it, we use in JavaScript the ~document~ keyword.
+
+** Parts of the DOM
+
+The DOM is composed by three main components
+
+- *DOCUMENT*, represented the document loaded into the browser and provides an
+  entry point to its *DOM*. It is accessible through the ~document~ object, which
+  provides methods and properties for accessing and manipulating the document's nodes.
 
 ** DOM vs HTML
 
@@ -98,7 +107,7 @@ anchor tag (1.a), and finally are concatenating with text (2)
 
 ** Access to node elements
 When you want to store or use an HTML element or a list of elements, you can use the
-document's method. As all nodes are instances of the document, they share some
+document's method. As the document is an instance of a node, they share some
 properties and methods.
 
 #+begin_src js
@@ -137,7 +146,7 @@ body.appendChild(newPara)
 ~appendChild~ will insert the node as a child of the element that calls the
  method. ~insertBefore~ needs a second parameter, which is the node that will be used as a
  reference, and ~insertAdjacentElemsent~ creates the element as a sibling of the
- current node. ~prepend~ inserts a set of nodes before the first element.
+ current node. ~prepend~ inserts a set of nodes before the first children.
 
 To remove nodes, you can use ~Node.remove~ if you want to remove the current
 node or ~Node.removeChild~ if we want to delete some node inside the node that is

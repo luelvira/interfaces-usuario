@@ -44,7 +44,9 @@ declaration.
 - ~var~: This is the classic way. When we use this kind of declaration the scope
   of the var is global or local (if it is inside a function)
 - ~let~: This keyword is preferred over ~var~ because it has a block scope and can't be redefined
-- ~const~: Like ~let~ has a block scope and can't be modified its value or re-declare
+- ~const~: Like ~let~, it has block scope and cannot be redeclared
+  within the same scope or reassigned. However, if it references
+  an object, the object's properties can still be modified.
 
 #+begin_src js
   function closeScope(pass) {
@@ -99,8 +101,8 @@ It also works with variables.
 
 #+begin_src js
 console.log(x) // undefined;
-let x = 5;
-let x = undefined;
+var x = 5;
+var x = undefined;
 console.log(x);
 x = 5;
 #+end_src
@@ -112,8 +114,8 @@ x = 5;
 exception if we try to read them before the initialization.
 
 #+begin_src js
-  console.log(x); //throw error
-  let x = 5;
+console.log(x); //throw error
+let x = 5;
 #+end_src
 
 ** functions declaration
@@ -141,17 +143,16 @@ console.log(constSyntax());
 **  Types in JavaScript:
 
 - Basics types:
-  - =bool=
-  - =char/string=
+  - =boolean=
+  - =string=
   - =number=
   - =null=
   - =undefined=
-  - =NaN=
+  - =Symbols=
 - Objects:
   - =Strings=
   - =Regex=
   - =Object= (dictionary)
   - =Function=
-  - =Symbols=
   - =Promise=
 

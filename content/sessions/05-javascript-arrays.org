@@ -73,7 +73,7 @@ the JavaScript ~for~ syntax
 
   #+end_src
 - ~every~: This method gets a function as an argument and returns ~true~ if all the
-  items in the array return a non-false value.
+  items in the array return a ~truthy value~.
   #+begin_src js
   let a = [2, 6, "hola", []];
   function test(item) {
@@ -85,14 +85,12 @@ the JavaScript ~for~ syntax
   console.log(a.every(test));
 
   #+end_src
-- ~filter~: Returns a new ~array~ with the items  that return ~true~ by the
+- ~filter~: Returns a new ~array~ with the items that return a ~truthy value~ by the
   provided function.
   #+begin_src js :results output
   let old = [];
-  for (let i = 0; i < 50; ++i) old.push(i);
-  let noPrime = new Set();
+  for (let i = 1; i < 50; ++i) old.push(i);
   let prime = old.filter(function(number) {
-      if (number in noPrime) return false;
       for (let i = 2, s = Math.sqrt(number); i <= s; ++i) {
           if (number % i === 0) {
               noPrime.add(i);
@@ -119,23 +117,26 @@ the JavaScript ~for~ syntax
 
   #+end_src
 - ~find~, ~findLast~, ~findIndex~: These methods get a callback function and
-  return the first and last item, respectively, from the array which the callback function return
-  true. In the case of ~findIndex~, it returns the position of the first matching item.
+  return the first and last item, respectively, from the array which the
+  callback function returns a ~truthy value~. In the case of ~findIndex~, it returns
+  the position of the first matching item.
   #+begin_src js
 
-        let a = [1, 2, 3, 5, 7, 10, 11];
-        console.log(a.find(function(item) {
-            return item%5 === 0
-        }));
+  let a = [1, 2, 3, 5, 7, 10, 11];
+  console.log(a.find(function(item) {
+      return item%5 === 0
+  }));
 
-        console.log(a.findLast(function(item) {return item%5 === 0}));
+  console.log(a.findLast(function(item) {return item%5 === 0}));
 
-        console.log(a.findIndex(function(item) {
-            return item%5 === 0
-        }));
+  console.log(a.findIndex(function(item) {
+      return item%5 === 0
+  }));
 
   #+end_src
-- ~forEach~: Executes a function for each element in the array, without editing it
+- ~forEach~: Executes a function for each element in the array.
+  The method itself does not modify the array, but the callback
+  function may do so. It returns ~undefined~.
 - ~includes~: check if an item is in the array
 - ~indexOf~, ~lastIndexOf~: return the position of the first or last item found in the
   array; -1 if the argument does not exist.
@@ -174,9 +175,8 @@ the JavaScript ~for~ syntax
   console.log(sum === sumOfNFirst(100));
 
   #+end_src
-- ~reverse~: Return a new array with the order reverted
-- ~shift~ : removes the first or last element from the ~array~ and
-  returns it
+- ~reverse~: Revert the order of the array and returns its reference.
+- ~shift~ : removes the first element from the ~array~ and returns it.
 - ~slice~: This function gets 2 arguments and returns a new ~array~ from the first
   to the last argument. If the last argument is omitted, get all the items from
   the value passed.
@@ -203,8 +203,9 @@ the JavaScript ~for~ syntax
     });
     console.log(copy);
   #+end_src
-- ~splice~:  Edit the content of an array by removing, editing, or adding elements
-  to the original ~array~.  This function returns a new array with the removed items.
+- ~splice~: Modifies an array by removing, replacing or inserting
+  elements. It returns an array containing the removed elements,
+  or an empty array if no elements were removed.
   #+begin_src js :results output
     let a = [1, 5, 4, 10, 2, 60, 7];
     let b = [1, 5, 4, 10, 2, 60, 7];

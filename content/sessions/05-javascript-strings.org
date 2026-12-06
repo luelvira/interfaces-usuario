@@ -16,7 +16,7 @@
 
 JavaScript Strings are immutable sequences of ordered characters, which are
 stored in 16 bits. If a character can't fit in 16 bits, JavaScript use the
-=UTF-16= encoding. As the length of the string is determinate by the number of 10-bits that
+=UTF-16= encoding with two code units. As the length of the string is determinate by the number of 16-bits that
 compose it, if a character needs 32 bits, its ~length~ will be reported as 2.
 
 #+begin_src js

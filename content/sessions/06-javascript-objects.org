@@ -30,7 +30,8 @@ prototype. The prototype is another object, so it will have another prototype.
 #+end_src
 
 When you try to access a property of an object, and it doesn't have the
-property, it will search on its prototype, and so on until an undefined prototype.
+property, it will search on its prototype, and so on until an undefined
+prototype, represented by ~null~.
 
 
 ** Shadowing properties
@@ -82,23 +83,20 @@ properties from one or more objects to a target object (the first argument) and
 return it.
 
 #+begin_src js
-  const myPrototype = {
-            name: "randomName",
-            age: 0,
-            pos: [0, 0]
-    }
-    const instance = Object.assign({}, myPrototype);
-  // The object is empty
-  console.log(instance === myPrototype);
-  console.log(instance.__proto__ == myPrototype);
+const myPrototype = {
+  name: "randomName",
+  age: 0,
+  pos: [0, 0]
+}
+const instance = Object.assign({}, myPrototype); // The object is empty
+console.log(instance === myPrototype);
+console.log(instance.__proto__ == myPrototype);
 
-  console.log(instance);
-  myPrototype.name = "new name";
-  instance.age = 19;
-  console.log(instance);
-  console.log(myPrototype); 
-
-
+console.log(instance);
+myPrototype.name = "new name";
+instance.age = 19;
+console.log(instance);
+console.log(myPrototype); 
 #+end_src
 
 If we want to replicate the ~Object.create~ method with the ~Object.assign~ we
