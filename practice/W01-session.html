@@ -1,30 +1,26 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description=""/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>Week 1 - HTMLUI 2023-2024</title></head><body><header class="site-header"><h1>Week 1 - HTML</h1><p class="date">Date: September  5, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="active">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post"><p>
-:header-args: :tangle index.html
-</p>
-
-<div id="outline-container-orgc2b2ca2" class="outline-2">
-<h2 id="orgc2b2ca2">Introduction to HTML</h2>
-<div class="outline-text-2" id="text-orgc2b2ca2">
-</div>
-<div id="outline-container-orgf037efa" class="outline-3">
-<h3 id="orgf037efa">Meta info</h3>
-<div class="outline-text-3" id="text-orgf037efa">
-<p>
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description=""/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>Week 1 - HTMLUI 2023-2024</title></head><body><header class="site-header"><h1>Week 1 - HTML</h1>&lt;p class=&quot;date&quot;&gt;Date: September  5, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="active">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-orgf2f8548&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orgf2f8548&quot;&gt;Introduction to HTML&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-orgf2f8548&quot;&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org7fdfed4&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org7fdfed4&quot;&gt;Meta info&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org7fdfed4&quot;&gt;
+&lt;p&gt;
 We define the format. With the first line, we tell the browser the content is HTML5.
 The second line specify the language of the content. The text that the user will view.
-</p>
+&lt;/p&gt;
 
-<pre>&lt;<span class="org-keyword">!DOCTYPE</span> html&gt;
-&lt;<span class="org-function-name">html</span> <span class="org-variable-name">lang</span>=<span class="org-string">"es"</span>&gt;
-&lt;<span class="org-function-name">head</span>&gt;
-&lt;<span class="org-function-name">title</span>&gt;<span class="org-underline"><span class="org-bold"> Mi primera p&#225;gina</span></span>&lt;/<span class="org-function-name">title</span>&gt;
-&lt;<span class="org-function-name">style</span>&gt;</pre>
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-keyword&quot;&gt;!DOCTYPE&lt;/span&gt; html&amp;gt;
+&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;lang&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;es&quot;&lt;/span&gt;&amp;gt;
+&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-bold&quot;&gt; Mi primera p&amp;#225;gina&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;
+&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;style&lt;/span&gt;&amp;gt;&lt;/pre&gt;
 
-<p>
+&lt;p&gt;
 Also we can include style into the web page. But it is preferable use a external file
-</p>
-<pre>* {
+&lt;/p&gt;
+&lt;pre&gt;* {
  border: 1px solid black; // use this to make more clear each tag
  }
  body {
@@ -37,73 +33,69 @@ Also we can include style into the web page. But it is preferable use a external
  section {
    width: 30%;
    display: inline-block;
-   }</pre>
+   }&lt;/pre&gt;
 
-<p>
+&lt;p&gt;
 We have to close the style and head tag
-</p>
+&lt;/p&gt;
 
-<pre>&lt;/<span class="org-function-name">style</span>&gt;
-&lt;/<span class="org-function-name">head</span>&gt;</pre>
-</div>
-</div>
-
-<div id="outline-container-org236dfee" class="outline-3">
-<h3 id="org236dfee">Body</h3>
-<div class="outline-text-3" id="text-org236dfee">
-<p>
+&lt;pre&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;style&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org74d5aca&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org74d5aca&quot;&gt;Body&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org74d5aca&quot;&gt;
+&lt;p&gt;
 Into the body tag, we put our content. We can nest any number of tags as we want. But it has a cost into the performance.
-</p>
+&lt;/p&gt;
 
-<p>
-The first tag is the header. Into the header, we should introduce the most important part of the web. See <a href="./../content/sessions/01_introduction.org*header">introduction</a>
-</p>
+&lt;p&gt;
+The first tag is the header. Into the header, we should introduce the most important part of the web. See &lt;a href=&quot;./../content/sessions/01_introduction.org*header&quot;&gt;introduction&lt;/a&gt;
+&lt;/p&gt;
 
-<pre>&lt;<span class="org-function-name">body</span>&gt;
-  &lt;<span class="org-function-name">header</span>&gt;
-    &lt;<span class="org-function-name">h1</span>&gt;<span class="org-underline"><span class="org-bold">Hola Mundo </span></span>&lt;/<span class="org-function-name">h1</span>&gt;
-  &lt;/<span class="org-function-name">header</span>&gt;</pre>
-</div>
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;header&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;h1&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-bold&quot;&gt;Hola Mundo &lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;h1&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;header&lt;/span&gt;&amp;gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgeabc6c2&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;orgeabc6c2&quot;&gt;Main content&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-orgeabc6c2&quot;&gt;
+&lt;p&gt;
+In this section we play with the different modes of &lt;code&gt;display&lt;/code&gt;
+&lt;/p&gt;
 
-<div id="outline-container-org26ff808" class="outline-4">
-<h4 id="org26ff808">Main content</h4>
-<div class="outline-text-4" id="text-org26ff808">
-<p>
-In this section we play with the different modes of <code>display</code>
-</p>
+&lt;p&gt;
+Check the difference between &lt;code&gt;display: inline-block&lt;/code&gt; and &lt;code&gt;display: block&lt;/code&gt;, toggle it in the style section.
+&lt;/p&gt;
 
-<p>
-Check the difference between <code>display: inline-block</code> and <code>display: block</code>, toggle it in the style section.
-</p>
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;main&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;h2&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-bold-italic&quot;&gt;Segundo t&amp;#237;tulo&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;h2&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;section&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;style&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;background-color: blue&quot;&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;h3&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-italic&quot;&gt;Secci&amp;#243;n 1&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;h3&lt;/span&gt;&amp;gt;
+    &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;section&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;section&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;style&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;background-color: red&quot;&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;h3&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-italic&quot;&gt;Secci&amp;#243;n 2&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;h3&lt;/span&gt;&amp;gt;
+    &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;section&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;section&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;style&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;background-color: green&quot;&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;h3&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-italic&quot;&gt;Secci&amp;#243;n 3&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;h3&lt;/span&gt;&amp;gt;
+    &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;section&lt;/span&gt;&amp;gt;
+    &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;section&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;main&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgdb63252&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgdb63252&quot;&gt;EOF&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orgdb63252&quot;&gt;
+&lt;pre&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt;&amp;gt;&lt;/pre&gt;
 
-<pre>&lt;<span class="org-function-name">main</span>&gt;
-    &lt;<span class="org-function-name">h2</span>&gt;<span class="org-underline"><span class="org-bold-italic">Segundo t&#237;tulo</span></span>&lt;/<span class="org-function-name">h2</span>&gt;
-    &lt;<span class="org-function-name">section</span> <span class="org-variable-name">style</span>=<span class="org-string">"background-color: blue"</span>&gt;
-      &lt;<span class="org-function-name">h3</span>&gt;<span class="org-underline"><span class="org-italic">Secci&#243;n 1</span></span>&lt;/<span class="org-function-name">h3</span>&gt;
-    &lt;/<span class="org-function-name">section</span>&gt;
-    &lt;<span class="org-function-name">section</span> <span class="org-variable-name">style</span>=<span class="org-string">"background-color: red"</span>&gt;
-      &lt;<span class="org-function-name">h3</span>&gt;<span class="org-underline"><span class="org-italic">Secci&#243;n 2</span></span>&lt;/<span class="org-function-name">h3</span>&gt;
-    &lt;/<span class="org-function-name">section</span>&gt;
-    &lt;<span class="org-function-name">section</span> <span class="org-variable-name">style</span>=<span class="org-string">"background-color: green"</span>&gt;
-      &lt;<span class="org-function-name">h3</span>&gt;<span class="org-underline"><span class="org-italic">Secci&#243;n 3</span></span>&lt;/<span class="org-function-name">h3</span>&gt;
-    &lt;/<span class="org-function-name">section</span>&gt;
-    &lt;/<span class="org-function-name">section</span>&gt;
-  &lt;/<span class="org-function-name">main</span>&gt;
-&lt;/<span class="org-function-name">body</span>&gt;</pre>
-</div>
-</div>
-</div>
-
-
-<div id="outline-container-org589cb0e" class="outline-3">
-<h3 id="org589cb0e">EOF</h3>
-<div class="outline-text-3" id="text-org589cb0e">
-<pre>&lt;/<span class="org-function-name">html</span>&gt;</pre>
-
-<p target="_blank">
-The final code of this session: <a href="https://github.com/luelvira/interfaces-usuario/blob/264bbf1e91c030030db62ef58062ccd6079c97b7/content/practice/index.html" target="_blank">index.html</a>
-</p>
-</div>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+&lt;p target=&quot;_blank&quot;&gt;
+The final code of this session: &lt;a href=&quot;https://github.com/luelvira/interfaces-usuario/blob/264bbf1e91c030030db62ef58062ccd6079c97b7/content/practice/index.html&quot; target=&quot;_blank&quot;&gt;index.html&lt;/a&gt;
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>

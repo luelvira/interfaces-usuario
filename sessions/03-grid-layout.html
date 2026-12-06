@@ -1,57 +1,55 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 3. Grid layout"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>03 Grid LayoutUI 2023-2024</title></head><body><header class="site-header"><h1>03 Grid Layout</h1><p class="date">Date: September 18, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post"><div id="outline-container-org9f9e87e" class="outline-2">
-<h2 id="org9f9e87e">GRID Layout</h2>
-<div class="outline-text-2" id="text-org9f9e87e">
-<p>
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 3. Grid layout"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>03 Grid LayoutUI 2023-2024</title></head><body><header class="site-header"><h1>03 Grid Layout</h1>&lt;p class=&quot;date&quot;&gt;Date: September 18, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-orgc0883ed&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orgc0883ed&quot;&gt;GRID Layout&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-orgc0883ed&quot;&gt;
+&lt;p&gt;
 The CSS Grid Layout Module provides a grid-based layout system, with rows and
 columns, making it easier to design web pages without having to use floats and
 positioning.
-</p>
+&lt;/p&gt;
 
-<p>
+&lt;p&gt;
 Grid Layout enables to you:
-</p>
-<ul class="org-ul">
-<li>Divide a page into major regions or defining the relationship in terms of
-size, position, layer, and space between elements.</li>
-<li>Align items both as columns and rows</li>
-</ul>
-</div>
-
-<div id="outline-container-orga01f4b4" class="outline-3">
-<h3 id="orga01f4b4">Basic concepts</h3>
-<div class="outline-text-3" id="text-orga01f4b4">
-<p>
+&lt;/p&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;Divide a page into major regions or defining the relationship in terms of
+size, position, layer, and space between elements.&lt;/li&gt;
+&lt;li&gt;Align items both as columns and rows&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgfb03d02&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgfb03d02&quot;&gt;Basic concepts&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orgfb03d02&quot;&gt;
+&lt;p&gt;
 The space is divided into as many columns or rows as you want and specify their
 sizes without the content elements definition.
-</p>
-</div>
-</div>
-
-<div id="outline-container-org9321bbe" class="outline-3">
-<h3 id="org9321bbe">Properties</h3>
-<div class="outline-text-3" id="text-org9321bbe">
-</div>
-<div id="outline-container-orgbef1472" class="outline-4">
-<h4 id="orgbef1472">grid-template-columns and grid-template-rows</h4>
-<div class="outline-text-4" id="text-orgbef1472">
-<p>
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orga7bf886&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orga7bf886&quot;&gt;Properties&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orga7bf886&quot;&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org01d8134&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;org01d8134&quot;&gt;grid-template-columns and grid-template-rows&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-org01d8134&quot;&gt;
+&lt;p&gt;
 These properties define the number of columns or rows in the grid layout and can
 set the width of each column or row respectively.
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-css-selector">.grid-container </span>{
-    <span class="org-css-property">display</span>: grid;
-    <span class="org-css-property">grid-template-columns</span>: 1fr 1fr 1fr 1fr;
-    <span class="org-css-property">grid-template-rows</span>: 30px 50px 30px
-}</pre>
+&lt;pre&gt;&lt;span class=&quot;org-css-selector&quot;&gt;.grid-container&lt;/span&gt; {
+    &lt;span class=&quot;org-css-property&quot;&gt;display&lt;/span&gt;: grid;
+    &lt;span class=&quot;org-css-property&quot;&gt;grid-template-columns&lt;/span&gt;: 1fr 1fr 1fr 1fr;
+    &lt;span class=&quot;org-css-property&quot;&gt;grid-template-rows&lt;/span&gt;: 30px 50px 30px
+}&lt;/pre&gt;
 
-<p>
+&lt;p&gt;
 In this example, the grid has four equally-sized columns and three rows, with heights of 30px, 50px, and 30px.
-</p>
+&lt;/p&gt;
 
-<style>
-[class^="grid-container"] {
+&lt;style&gt;
+[class^=&quot;grid-container&quot;] {
     all: initial;
     display: grid;
     width: 500px;
@@ -64,71 +62,70 @@ In this example, the grid has four equally-sized columns and three rows, with he
     grid-template-rows: 30px 50px 30px;
     gap: 10px;
 }
-[class^="grid-container"] > div {
+[class^=&quot;grid-container&quot;] &gt; div {
   background: #429365;
 }
-</style>
-<article class="grid-container">
-<div></div>
-<div></div>
-<div></div>
-<div></div>
-<div></div>
-<div></div>
-<div></div>
-<div></div>
-<div></div>
-<div></div>
-<div></div>
-<div></div>
-</article>
+&lt;/style&gt;
+&lt;article class=&quot;grid-container&quot;&gt;
+&lt;div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;/div&gt;
+&lt;div&gt;&lt;/div&gt;
+&lt;/article&gt;
 
-<p target="_blank">
-<a href="https://codepen.io/luelvira/pen/oNdgBXg" target="_blank">codepen example grid</a>
-</p>
+&lt;p target=&quot;_blank&quot;&gt;
+&lt;a href=&quot;https://codepen.io/luelvira/pen/oNdgBXg&quot; target=&quot;_blank&quot;&gt;codepen example grid&lt;/a&gt;
+&lt;/p&gt;
 
-<p>
+&lt;p&gt;
 There are a lot of values possible:
-</p>
-<ul class="org-ul">
-<li><b>name</b>: The name of the section</li>
-<li><b>length</b>: The size of the section</li>
-<li><b>percentage</b>: The size of the section relative to the inline grid container &lt;0-100&gt;%</li>
-<li><b>flex</b>: The size in fr units. Each unit represents a division of the remainder
-space and take the proportional space. &lt;number&gt;fr</li>
-<li><b>auto</b>: Represent the largest max-content size of the items and the minimum size of items in the track</li>
-<li><b>repeat(&lt;number of times&gt;, &lt;value&gt;)</b></li>
-</ul>
-</div>
-</div>
-
-<div id="outline-container-orge7b7c1d" class="outline-4">
-<h4 id="orge7b7c1d">grid-template-areas</h4>
-<div class="outline-text-4" id="text-orge7b7c1d">
-<p>
+&lt;/p&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;b&gt;name&lt;/b&gt;: The name of the section&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;length&lt;/b&gt;: The size of the section&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;percentage&lt;/b&gt;: The size of the section relative to the inline grid container &amp;lt;0-100&amp;gt;%&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;flex&lt;/b&gt;: The size in fr units. Each unit represents a division of the remainder
+space and take the proportional space. &amp;lt;number&amp;gt;fr&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;auto&lt;/b&gt;: Represent the largest max-content size of the items and the minimum size of items in the track&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;repeat(&amp;lt;number of times&amp;gt;, &amp;lt;value&amp;gt;)&lt;/b&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org4a0a086&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;org4a0a086&quot;&gt;grid-template-areas&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-org4a0a086&quot;&gt;
+&lt;p&gt;
 This property allows to specify named grid areas, establishing the cells in the grid and assigning them names.
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-css-selector">.grid-container </span>{
-    <span class="org-css-property">display</span>: grid;      
-    <span class="org-css-property">grid-template-areas</span>: <span class="org-string">"header header header"</span>
-                         <span class="org-string">"nav col1 col1"</span>
-                         <span class="org-string">"nav footer footer"</span>;
-    <span class="org-css-property">grid-template-rows</span>: 1fr 3fr 30px;
-    <span class="org-css-property">grid-template-columns</span>: 2fr 50% 1fr;
-}</pre>
+&lt;pre&gt;&lt;span class=&quot;org-css-selector&quot;&gt;.grid-container&lt;/span&gt; {
+    &lt;span class=&quot;org-css-property&quot;&gt;display&lt;/span&gt;: grid;      
+    &lt;span class=&quot;org-css-property&quot;&gt;grid-template-areas&lt;/span&gt;: &lt;span class=&quot;org-string&quot;&gt;&quot;header header header&quot;&lt;/span&gt;
+                         &lt;span class=&quot;org-string&quot;&gt;&quot;nav col1 col1&quot;&lt;/span&gt;
+                         &lt;span class=&quot;org-string&quot;&gt;&quot;nav footer footer&quot;&lt;/span&gt;;
+    &lt;span class=&quot;org-css-property&quot;&gt;grid-template-rows&lt;/span&gt;: 1fr 3fr 30px;
+    &lt;span class=&quot;org-css-property&quot;&gt;grid-template-columns&lt;/span&gt;: 2fr 50% 1fr;
+}&lt;/pre&gt;
 
-<p>
+&lt;p&gt;
 Note that the number of rows/columns must match in the grid-template-areas
 and in the grid-template-rows/columns.
-</p>
+&lt;/p&gt;
 
-<style>
+&lt;style&gt;
  .grid-container-2 {
    display: grid;	
-   grid-template-areas: "header header header"
-                        "nav col1 col1"
-                        "nav footer footer";
+   grid-template-areas: &quot;header header header&quot;
+                        &quot;nav col1 col1&quot;
+                        &quot;nav footer footer&quot;;
    grid-template-rows: 1fr 3fr 30px;
    grid-template-columns: 2fr 50% 1fr;
   }
@@ -150,106 +147,101 @@ and in the grid-template-rows/columns.
   grid-area: footer;
 }
 
-</style>
-<div class="grid-container-2">
-  <header>HEADER</header>
-  <nav>NAV</nav>
-  <article>COL1</article>
-  <footer>FOOTER</footer> 
-</div>
-</div>
-</div>
-
-<div id="outline-container-org5d626dc" class="outline-4">
-<h4 id="org5d626dc">grid-template</h4>
-<div class="outline-text-4" id="text-org5d626dc">
-<p>
+&lt;/style&gt;
+&lt;div class=&quot;grid-container-2&quot;&gt;
+  &lt;header&gt;HEADER&lt;/header&gt;
+  &lt;nav&gt;NAV&lt;/nav&gt;
+  &lt;article&gt;COL1&lt;/article&gt;
+  &lt;footer&gt;FOOTER&lt;/footer&gt; 
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgc93bec9&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;orgc93bec9&quot;&gt;grid-template&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-orgc93bec9&quot;&gt;
+&lt;p&gt;
 This property works as a shorthand property for defining grid columns, rows, and areas.
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-css-selector">.grid-container </span>{
-        <span class="org-css-property">display</span>: grid;
-        <span class="org-comment-delimiter">/*</span><span class="org-comment">grid-template-rows/grid-template-columns</span><span class="org-comment-delimiter">*/</span>
-        <span class="org-css-property">grid-template</span>: 1fr 1fr 1fr 1fr / 30px 50px 30px;
-}</pre>
-</div>
-</div>
-</div>
-</div>
-
-<div id="outline-container-orgb861c39" class="outline-2">
-<h2 id="orgb861c39">Grid Child</h2>
-<div class="outline-text-2" id="text-orgb861c39">
-</div>
-<div id="outline-container-orge16790c" class="outline-3">
-<h3 id="orge16790c">grid-row-start and grid-column-start</h3>
-<div class="outline-text-3" id="text-orge16790c">
-<p>
+&lt;pre&gt;&lt;span class=&quot;org-css-selector&quot;&gt;.grid-container&lt;/span&gt; {
+        &lt;span class=&quot;org-css-property&quot;&gt;display&lt;/span&gt;: grid;
+        &lt;span class=&quot;org-comment-delimiter&quot;&gt;/*&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;grid-template-rows/grid-template-columns&lt;/span&gt;&lt;span class=&quot;org-comment-delimiter&quot;&gt;*/&lt;/span&gt;
+        &lt;span class=&quot;org-css-property&quot;&gt;grid-template&lt;/span&gt;: 1fr 1fr 1fr 1fr / 30px 50px 30px;
+}&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org65803c4&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org65803c4&quot;&gt;Grid Child&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org65803c4&quot;&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org3955a2c&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org3955a2c&quot;&gt;grid-row-start and grid-column-start&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org3955a2c&quot;&gt;
+&lt;p&gt;
 These properties specify a grid-item start position.
 The possible values are:
-</p>
-<ul class="org-ul">
-<li><b>auto</b>: This keyword indicates that the property contributes nothing to the grid item&rsquo;s placement, indicating auto-placement</li>
-<li><b>&lt;custom-identify&gt;</b>:  the name of the space that was created with the grid-template-areas</li>
-<li><b>&lt;span n&gt;</b>: Specifies the number of columns the item will span</li>
-<li><b>&lt;number&gt;</b>: Specifies on which column to start the display of the items</li>
-</ul>
-</div>
-</div>
-
-<div id="outline-container-org7c5b50f" class="outline-3">
-<h3 id="org7c5b50f">grid-row-end and grid-column-end</h3>
-<div class="outline-text-3" id="text-org7c5b50f">
-<p>
+&lt;/p&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;b&gt;auto&lt;/b&gt;: This keyword indicates that the property contributes nothing to the grid item&amp;rsquo;s placement, indicating auto-placement&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;&amp;lt;custom-identify&amp;gt;&lt;/b&gt;:  the name of the space that was created with the grid-template-areas&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;&amp;lt;span n&amp;gt;&lt;/b&gt;: Specifies the number of columns the item will span&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;&amp;lt;number&amp;gt;&lt;/b&gt;: Specifies on which column to start the display of the items&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org0f4d25e&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org0f4d25e&quot;&gt;grid-row-end and grid-column-end&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org0f4d25e&quot;&gt;
+&lt;p&gt;
 These properties specify a grid-item end position. Also work as the properties row-start, column-end
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-css-selector">.grid-container </span>{
-        <span class="org-css-property">display</span>: grid;
-        <span class="org-css-property">grid-template-rows</span>: 1fr 3fr 1fr;
+&lt;pre&gt;&lt;span class=&quot;org-css-selector&quot;&gt;.grid-container&lt;/span&gt; {
+        &lt;span class=&quot;org-css-property&quot;&gt;display&lt;/span&gt;: grid;
+        &lt;span class=&quot;org-css-property&quot;&gt;grid-template-rows&lt;/span&gt;: 1fr 3fr 1fr;
 }
 
-<span class="org-css-selector">.grid-container div:nth-child(1) </span>{
-        <span class="org-css-property">grid-row-start</span>: 1;
-        <span class="org-css-property">grid-row-end</span>: 5;
-}</pre>
-</div>
-</div>
-
-<div id="outline-container-orgdbd3196" class="outline-3">
-<h3 id="orgdbd3196">grid-row and grid-column</h3>
-<div class="outline-text-3" id="text-orgdbd3196">
-<p>
+&lt;span class=&quot;org-css-selector&quot;&gt;.grid-container div:nth-child(1)&lt;/span&gt; {
+        &lt;span class=&quot;org-css-property&quot;&gt;grid-row-start&lt;/span&gt;: 1;
+        &lt;span class=&quot;org-css-property&quot;&gt;grid-row-end&lt;/span&gt;: 5;
+}&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgbafb4b9&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgbafb4b9&quot;&gt;grid-row and grid-column&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orgbafb4b9&quot;&gt;
+&lt;p&gt;
 These properties are shorthand of the properties row-start with row-end and column-start with columns-end
-</p>
-</div>
-</div>
-
-<div id="outline-container-org088df5d" class="outline-3">
-<h3 id="org088df5d">grid-area:</h3>
-<div class="outline-text-3" id="text-org088df5d">
-<p>
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org1f99967&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org1f99967&quot;&gt;grid-area:&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org1f99967&quot;&gt;
+&lt;p&gt;
 This property is a shorthand property that joins grid-row-start / grid-column-start / grid-row-start / grid-row-end;
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-css-selector">.grid-container-3 </span>{
-    <span class="org-css-property">display</span>: grid;
-    <span class="org-css-property">grid-template-columns</span>: 1fr 2fr 1fr;  
-    <span class="org-css-property">gap</span>: 10px;
+&lt;pre&gt;&lt;span class=&quot;org-css-selector&quot;&gt;.grid-container-3&lt;/span&gt; {
+    &lt;span class=&quot;org-css-property&quot;&gt;display&lt;/span&gt;: grid;
+    &lt;span class=&quot;org-css-property&quot;&gt;grid-template-columns&lt;/span&gt;: 1fr 2fr 1fr;  
+    &lt;span class=&quot;org-css-property&quot;&gt;gap&lt;/span&gt;: 10px;
 }
 
-<span class="org-css-selector">.grid-container-3 div:nth-child(4) </span>{    
-    <span class="org-css-property">background</span>: <span class="custom">magenta</span>;  
-    <span class="org-css-property">grid-area</span>: 3 / 2 / 5 / 3;
-    <span class="org-comment-delimiter">/*</span>
-<span class="org-comment">        grid-row-start: 3;</span>
-<span class="org-comment">        grid-column-start: 2;</span>
-<span class="org-comment">        grid-row-end: 5;</span>
-<span class="org-comment">        grid-column-end: 3;</span>
-<span class="org-comment">   </span><span class="org-comment-delimiter">*/</span>
-}</pre>
+&lt;span class=&quot;org-css-selector&quot;&gt;.grid-container-3 div:nth-child(4)&lt;/span&gt; {    
+    &lt;span class=&quot;org-css-property&quot;&gt;background&lt;/span&gt;: &lt;span class=&quot;custom&quot;&gt;magenta&lt;/span&gt;;  
+    &lt;span class=&quot;org-css-property&quot;&gt;grid-area&lt;/span&gt;: 3 / 2 / 5 / 3;
+    &lt;span class=&quot;org-comment-delimiter&quot;&gt;/*&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;
+        grid-row-start: 3;
+        grid-column-start: 2;
+        grid-row-end: 5;
+        grid-column-end: 3;
+&lt;/span&gt;&lt;span class=&quot;org-comment-delimiter&quot;&gt;   */&lt;/span&gt;
+}&lt;/pre&gt;
 
-<style>
+&lt;style&gt;
 .grid-container-3 {
 	display: grid;
     grid-template-columns: 1fr 2fr 1fr;  
@@ -284,30 +276,30 @@ This property is a shorthand property that joins grid-row-start / grid-column-st
   background: blue;
   color: white;
 }
-</style>
+&lt;/style&gt;
 
-<div class="grid-container-3">
-<div>1</div>
-<div>2</div>
-<div>3</div>
-<div>4</div>
-<div>5</div>
-<div>6</div>
-<div>7</div>
-<div>8</div>
-</div>
+&lt;div class=&quot;grid-container-3&quot;&gt;
+&lt;div&gt;1&lt;/div&gt;
+&lt;div&gt;2&lt;/div&gt;
+&lt;div&gt;3&lt;/div&gt;
+&lt;div&gt;4&lt;/div&gt;
+&lt;div&gt;5&lt;/div&gt;
+&lt;div&gt;6&lt;/div&gt;
+&lt;div&gt;7&lt;/div&gt;
+&lt;div&gt;8&lt;/div&gt;
+&lt;/div&gt;
 
-<hr />
-<p>
+&lt;hr /&gt;
+&lt;p&gt;
 References:
-</p>
-<ul class="org-ul">
-<li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout">mdn css grid layout</a></li>
-<li><a href="https://www.w3schools.com/css/css_grid.asp">w3schools css grid layout</a></li>
-<li><a href="https://www.w3schools.com/css/css_grid_container.asp">w3schools css grid container</a></li>
-<li><a href="https://www.w3schools.com/css/css_grid_item.asp">w3schools css grid items</a></li>
-</ul>
-</div>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+&lt;/p&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;a href=&quot;https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_Grid_Layout&quot;&gt;mdn css grid layout&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.w3schools.com/css/css_grid.asp&quot;&gt;w3schools css grid layout&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.w3schools.com/css/css_grid_container.asp&quot;&gt;w3schools css grid container&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://www.w3schools.com/css/css_grid_item.asp&quot;&gt;w3schools css grid items&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>

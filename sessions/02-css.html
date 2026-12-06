@@ -1,129 +1,123 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 2. Introduction to CSS"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>02 Introduction to CSSUI 2023-2024</title></head><body><header class="site-header"><h1>02 Introduction to CSS</h1><p class="date">Date: September 11, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">
-<div id="outline-container-org6ac7179" class="outline-2">
-<h2 id="org6ac7179">Resume of the last session</h2>
-<div class="outline-text-2" id="text-org6ac7179">
-<p>
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 2. Introduction to CSS"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>02 Introduction to CSSUI 2023-2024</title></head><body><header class="site-header"><h1>02 Introduction to CSS</h1>&lt;p class=&quot;date&quot;&gt;Date: September 11, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-org83abb7e&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org83abb7e&quot;&gt;Resume of the last session&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org83abb7e&quot;&gt;
+&lt;p&gt;
 The past week, we talk about the history of the HTML. We introduce the HTML and
 highlight we will use the fifty version. Also we introduce the syntax of a html
 file.
-</p>
-</div>
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org87cbc14&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org87cbc14&quot;&gt;Skeleton of a html file&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org87cbc14&quot;&gt;
+&lt;pre&gt;&lt;span class=&quot;org-comment-delimiter&quot;&gt;&amp;lt;!-- &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;index.html&lt;/span&gt;&lt;span class=&quot;org-comment-delimiter&quot;&gt; --&amp;gt;&lt;/span&gt;
+  &amp;lt;&lt;span class=&quot;org-keyword&quot;&gt;!doctype&lt;/span&gt; html&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;lang&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;en&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;charset&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;UTF-8&quot;&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-bold&quot;&gt;Document&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;
+    &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
 
-<div id="outline-container-orga71e118" class="outline-3">
-<h3 id="orga71e118">Skeleton of a html file</h3>
-<div class="outline-text-3" id="text-orga71e118">
-<pre><span class="org-comment-delimiter">&lt;!-- </span><span class="org-comment">index.html </span><span class="org-comment-delimiter">--&gt;</span>
-  &lt;<span class="org-keyword">!doctype</span> html&gt;
-  &lt;<span class="org-function-name">html</span> <span class="org-variable-name">lang</span>=<span class="org-string">"en"</span>&gt;
-    &lt;<span class="org-function-name">head</span>&gt;
-      &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">charset</span>=<span class="org-string">"UTF-8"</span>&gt;
-      &lt;<span class="org-function-name">title</span>&gt;<span class="org-underline"><span class="org-bold">Document</span></span>&lt;/<span class="org-function-name">title</span>&gt;
-    &lt;/<span class="org-function-name">head</span>&gt;
-    &lt;<span class="org-function-name">body</span>&gt;
+    &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt;&amp;gt;&lt;/pre&gt;
 
-    &lt;/<span class="org-function-name">body</span>&gt;
-  &lt;/<span class="org-function-name">html</span>&gt;</pre>
-
-<p target="_blank">
-The above code includes a new tag. The <code>meta</code> tag. This tag allows to include
+&lt;p target=&quot;_blank&quot;&gt;
+The above code includes a new tag. The &lt;code&gt;meta&lt;/code&gt; tag. This tag allows to include
 some metadata additional. In this case, the charset encoding. If you need more
-info about this tag, you can consult the <a href="https://www.w3schools.com/tags/tag_meta.asp" target="_blank">w3school documentation.</a>
-</p>
-</div>
-</div>
-</div>
-<div id="outline-container-orgd9943fd" class="outline-2">
-<h2 id="orgd9943fd">Introduction to CSS3</h2>
-<div class="outline-text-2" id="text-orgd9943fd">
-</div>
-<div id="outline-container-org1850474" class="outline-3">
-<h3 id="org1850474">History</h3>
-<div class="outline-text-3" id="text-org1850474">
-<ul class="org-ul">
-<li>CSS (Cascading Style Sheets)</li>
-<li>In 1994 <b>Hakon Wium Lie</b> proposed the first approximation  of the CSS.</li>
-<li>At the same time, research of the CERN was trying different ways to create
-styles into the web.</li>
-<li>In 1996, <b>W3C</b> started recommending the first version about CSS, <code>CSS1</code>. Today
-it is the standard. Now we use  CSS3.</li>
-</ul>
-</div>
-</div>
-
-<div id="outline-container-org3e1ac5a" class="outline-3">
-<h3 id="org3e1ac5a">Functionalities</h3>
-<div class="outline-text-3" id="text-org3e1ac5a">
-<ul class="org-ul">
-<li>Developers use CSS to give style and identity to web pages. These allow web
-pages to be different between each one and improve the user experience.</li>
-<li>We can define styles for many different markup languages as <code>XML</code>, <code>SVG</code>, and <code>HTML</code>.</li>
-<li>It is a rule-based language. We define rules and apply them to a set of elements using selectors</li>
-</ul>
-</div>
-</div>
-
-<div id="outline-container-orgd773438" class="outline-3">
-<h3 id="orgd773438">Syntax</h3>
-<div class="outline-text-3" id="text-orgd773438">
-<p>
+info about this tag, you can consult the &lt;a href=&quot;https://www.w3schools.com/tags/tag_meta.asp&quot; target=&quot;_blank&quot;&gt;w3school documentation.&lt;/a&gt;
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgb950f40&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orgb950f40&quot;&gt;Introduction to CSS3&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-orgb950f40&quot;&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org2996b44&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org2996b44&quot;&gt;History&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org2996b44&quot;&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;CSS (Cascading Style Sheets)&lt;/li&gt;
+&lt;li&gt;In 1994 &lt;b&gt;Hakon Wium Lie&lt;/b&gt; proposed the first approximation  of the CSS.&lt;/li&gt;
+&lt;li&gt;At the same time, research of the CERN was trying different ways to create
+styles into the web.&lt;/li&gt;
+&lt;li&gt;In 1996, &lt;b&gt;W3C&lt;/b&gt; started recommending the first version about CSS, &lt;code&gt;CSS1&lt;/code&gt;. Today
+it is the standard. Now we use  CSS3.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org2ec8b68&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org2ec8b68&quot;&gt;Functionalities&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org2ec8b68&quot;&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;Developers use CSS to give style and identity to web pages. These allow web
+pages to be different between each one and improve the user experience.&lt;/li&gt;
+&lt;li&gt;We can define styles for many different markup languages as &lt;code&gt;XML&lt;/code&gt;, &lt;code&gt;SVG&lt;/code&gt;, and &lt;code&gt;HTML&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;It is a rule-based language. We define rules and apply them to a set of elements using selectors&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org4b9d02a&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org4b9d02a&quot;&gt;Syntax&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org4b9d02a&quot;&gt;
+&lt;p&gt;
 To import a CSS file we should use the link tag, which asks for the file and provides it to the browser to render the content
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-comment-delimiter">&lt;!-- </span><span class="org-comment">index.html </span><span class="org-comment-delimiter">--&gt;</span>
-&lt;<span class="org-keyword">!DOCTYPE</span> html&gt;
-&lt;<span class="org-function-name">html</span> <span class="org-variable-name">lang</span>=<span class="org-string">"es"</span>&gt;
-  &lt;<span class="org-function-name">head</span>&gt;
-    &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">charset</span>=<span class="org-string">"UTF-8"</span>&gt;
-    &lt;<span class="org-function-name">title</span>&gt;<span class="org-underline"><span class="org-bold">My first page </span></span>&lt;/<span class="org-function-name">title</span>&gt;
-    <span class="org-comment-delimiter">&lt;!-- </span><span class="org-comment">load the css style </span><span class="org-comment-delimiter">--&gt;</span>
-    &lt;<span class="org-function-name">link</span> <span class="org-variable-name">rel</span>=<span class="org-string">"style/sheet"</span> <span class="org-variable-name">href</span>=<span class="org-string">"css/main.css"</span>&gt;
-    &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">name</span>=<span class="org-string">"viewport"</span> <span class="org-variable-name">content</span>=<span class="org-string">"width=device-width, initial-scale=1.0"</span>&gt;
-  &lt;/<span class="org-function-name">head</span>&gt;</pre>
+&lt;pre&gt;&lt;span class=&quot;org-comment-delimiter&quot;&gt;&amp;lt;!-- &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;index.html&lt;/span&gt;&lt;span class=&quot;org-comment-delimiter&quot;&gt; --&amp;gt;&lt;/span&gt;
+&amp;lt;&lt;span class=&quot;org-keyword&quot;&gt;!DOCTYPE&lt;/span&gt; html&amp;gt;
+&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;lang&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;es&quot;&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;charset&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;UTF-8&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-bold&quot;&gt;My first page &lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;
+    &lt;span class=&quot;org-comment-delimiter&quot;&gt;&amp;lt;!-- &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;load the css style&lt;/span&gt;&lt;span class=&quot;org-comment-delimiter&quot;&gt; --&amp;gt;&lt;/span&gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;link&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;rel&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;style/sheet&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;href&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;css/main.css&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;viewport&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;content&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;width=device-width, initial-scale=1.0&quot;&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;&lt;/pre&gt;
 
-<p>
-The above code contains 2 important things. Look at the <code>link tag</code>. It is open,
-but never closed. Some tag doesn&rsquo;t need a close tag. Also, we introduce the
-<code>meta viewport</code> tag. This tag tells to the browser that the page should be
+&lt;p&gt;
+The above code contains 2 important things. Look at the &lt;code&gt;link tag&lt;/code&gt;. It is open,
+but never closed. Some tag doesn&amp;rsquo;t need a close tag. Also, we introduce the
+&lt;code&gt;meta viewport&lt;/code&gt; tag. This tag tells to the browser that the page should be
 render according at the device size.
-</p>
+&lt;/p&gt;
 
-<p>
-<code>Important</code> the css file must be inside a folder with all the css. I like to use
-<code>css</code> as name of the folder. But also you can use style or any other name which
+&lt;p&gt;
+&lt;code&gt;Important&lt;/code&gt; the css file must be inside a folder with all the css. I like to use
+&lt;code&gt;css&lt;/code&gt; as name of the folder. But also you can use style or any other name which
 make obviously the content of the folder.
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-comment-delimiter">/* </span><span class="org-comment">main.css </span><span class="org-comment-delimiter">*/</span>
-<span class="org-css-selector">selector </span>{
-    <span class="org-css-property">property</span>: value;
-}</pre>
+&lt;pre&gt;&lt;span class=&quot;org-comment-delimiter&quot;&gt;/* &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;main.css&lt;/span&gt;&lt;span class=&quot;org-comment-delimiter&quot;&gt; */&lt;/span&gt;
+&lt;span class=&quot;org-css-selector&quot;&gt;selector&lt;/span&gt; {
+    &lt;span class=&quot;org-css-property&quot;&gt;property&lt;/span&gt;: value;
+}&lt;/pre&gt;
 
-<p>
-The selectors can start with <code>#</code> to refer to an ID attribute. If it starts with
-a <code>.</code>, the selector looks for a class attribute. And if the selector starts with
+&lt;p&gt;
+The selectors can start with &lt;code&gt;#&lt;/code&gt; to refer to an ID attribute. If it starts with
+a &lt;code&gt;.&lt;/code&gt;, the selector looks for a class attribute. And if the selector starts with
 a tag, this group applies to all tags that are referenced.
-</p>
+&lt;/p&gt;
 
-<hr />
+&lt;hr /&gt;
 
-<p>
-Next: <a href="02-css-layout.html">display float</a>
-</p>
-</div>
-</div>
-</div>
-
-
-<div id="outline-container-org132188a" class="outline-2">
-<h2 id="org132188a">References</h2>
-<div class="outline-text-2" id="text-org132188a">
-<ul target="_blank" class="org-ul">
-<li><a href="https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/What_is_CSS">What is CSS?, mdn web docs</a></li>
-</ul>
-<ul target="_blank" class="org-ul">
-<li><a href="https://en.wikipedia.org/wiki/CSS#History">CSS Wikipedia, wikipedia</a></li>
-</ul>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+&lt;p&gt;
+Next: &lt;a href=&quot;02-css-layout.html&quot;&gt;display float&lt;/a&gt;
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgf3e8b11&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orgf3e8b11&quot;&gt;References&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-orgf3e8b11&quot;&gt;
+&lt;ul target=&quot;_blank&quot; class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;a href=&quot;https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps/What_is_CSS&quot;&gt;What is CSS?, mdn web docs&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;ul target=&quot;_blank&quot; class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/CSS#History&quot;&gt;CSS Wikipedia, wikipedia&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>

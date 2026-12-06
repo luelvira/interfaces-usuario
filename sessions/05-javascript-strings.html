@@ -1,129 +1,126 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 6 - Introduction to Strings in JavaScript"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>05 JAVASCRIPT STRINGSUI 2023-2024</title></head><body><header class="site-header"><h1>05 JAVASCRIPT STRINGS</h1><p class="date">Date: October  9, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">
-<div id="outline-container-orge65fe15" class="outline-2">
-<h2 id="orge65fe15">JavaScript Strings</h2>
-<div class="outline-text-2" id="text-orge65fe15">
-<p>
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 6 - Introduction to Strings in JavaScript"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>05 JAVASCRIPT STRINGSUI 2023-2024</title></head><body><header class="site-header"><h1>05 JAVASCRIPT STRINGS</h1>&lt;p class=&quot;date&quot;&gt;Date: October  9, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-orgbff9586&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orgbff9586&quot;&gt;JavaScript Strings&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-orgbff9586&quot;&gt;
+&lt;p&gt;
 JavaScript Strings are immutable sequences of ordered characters, which are
-stored in 16 bits. If a character can&rsquo;t fit in 16 bits, JavaScript use the
-<code>UTF-16</code> encoding. As the length of the string is determinate by the number of 10-bits that
-compose it, if a character needs 32 bits, its <code>length</code> will be reported as 2.
-</p>
+stored in 16 bits. If a character can&amp;rsquo;t fit in 16 bits, JavaScript use the
+&lt;code&gt;UTF-16&lt;/code&gt; encoding with two code units. As the length of the string is determinate by the number of 16-bits that
+compose it, if a character needs 32 bits, its &lt;code&gt;length&lt;/code&gt; will be reported as 2.
+&lt;/p&gt;
 
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">euro</span> = <span class="org-string">"&#8364;"</span>;
-<span class="org-keyword">let</span> <span class="org-variable-name">smile</span> = <span class="org-string">"&#128516;"</span>;
-console.log(euro.length);  <span class="org-comment-delimiter">// </span><span class="org-comment">=&gt; 1: this character has one 16-bit element</span>
-console.log(smile.length);  <span class="org-comment-delimiter">// </span><span class="org-comment">=&gt; 2</span></pre>
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;euro&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;&quot;&amp;#8364;&quot;&lt;/span&gt;;
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;smile&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;&quot;&amp;#128516;&quot;&lt;/span&gt;;
+console.log(euro.length);  &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;=&amp;gt; 1: this character has one 16-bit element
+&lt;/span&gt;console.log(smile.length);  &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;=&amp;gt; 2&lt;/span&gt;&lt;/pre&gt;
 
-<p>
-<b>When JavaScript iterates over a string, this issue disappears</b>
-</p>
+&lt;p&gt;
+&lt;b&gt;When JavaScript iterates over a string, this issue disappears&lt;/b&gt;
+&lt;/p&gt;
 
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">text</span> = <span class="org-string">"This string has a &#128516; smile"</span>;
-<span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">i</span> = 0; i &lt; text.length; ++i)
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;text&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;&quot;This string has a &amp;#128516; smile&quot;&lt;/span&gt;;
+&lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;i&lt;/span&gt; = 0; i &amp;lt; text.length; ++i)
     process.stdout.write(text[i]);
-process.stdout.write(<span class="org-string">"\n"</span>);
+process.stdout.write(&lt;span class=&quot;org-string&quot;&gt;&quot;\n&quot;&lt;/span&gt;);
 
-<span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">c</span> of text)
+&lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;c&lt;/span&gt; &lt;span class=&quot;org-keyword&quot;&gt;of&lt;/span&gt; text)
     process.stdout.write(c);
-process.stdout.write(<span class="org-string">"\n"</span>);</pre>
-</div>
-
-<div id="outline-container-org2f143a0" class="outline-3">
-<h3 id="org2f143a0">Strings literals</h3>
-<div class="outline-text-3" id="text-org2f143a0">
-<p>
+process.stdout.write(&lt;span class=&quot;org-string&quot;&gt;&quot;\n&quot;&lt;/span&gt;);&lt;/pre&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org5d623dd&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org5d623dd&quot;&gt;Strings literals&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org5d623dd&quot;&gt;
+&lt;p&gt;
 To include a string in JavaScript, you can enclose the characters in either
 single quotes, double quotes, or back-ticks.
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">s1</span> = <span class="org-string">"This is a string"</span>;
-<span class="org-keyword">let</span> <span class="org-variable-name">s2</span> = <span class="org-string">'This is another string'</span>;
-<span class="org-keyword">let</span> <span class="org-variable-name">s3</span> = <span class="org-string">`This is also a valid string`</span>;</pre>
-</div>
-</div>
-<div id="outline-container-orgc2cd6ee" class="outline-3">
-<h3 id="orgc2cd6ee">Operations with Strings</h3>
-<div class="outline-text-3" id="text-orgc2cd6ee">
-<p>
-To create a string from different variables, we can use the <code>+</code> operator
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">user</span> = <span class="org-string">"Pepe"</span>
-  <span class="org-keyword">let</span> <span class="org-variable-name">static_string</span> = <span class="org-string">"Hello "</span> + <span class="org-string">"World"</span>;
-  <span class="org-keyword">let</span> <span class="org-variable-name">dynamic_string</span> = <span class="org-string">"Hello, "</span> + user
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;s1&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;&quot;This is a string&quot;&lt;/span&gt;;
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;s2&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;&apos;This is another string&apos;&lt;/span&gt;;
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;s3&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;`This is also a valid string`&lt;/span&gt;;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org6aaa25c&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org6aaa25c&quot;&gt;Operations with Strings&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org6aaa25c&quot;&gt;
+&lt;p&gt;
+To create a string from different variables, we can use the &lt;code&gt;+&lt;/code&gt; operator
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;user&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;&quot;Pepe&quot;&lt;/span&gt;
+  &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;static_string&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;&quot;Hello &quot;&lt;/span&gt; + &lt;span class=&quot;org-string&quot;&gt;&quot;World&quot;&lt;/span&gt;;
+  &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;dynamic_string&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;&quot;Hello, &quot;&lt;/span&gt; + user
 
 console.log(static_string);
-console.log(dynamic_string);</pre>
+console.log(dynamic_string);&lt;/pre&gt;
 
-<p>
+&lt;p&gt;
 Alternative, you can use string templates with back-ticks for a more readable
 approach. The string templates allows to insert break lines into the text
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">user</span> = <span class="org-string">"Pepe"</span>;
-  <span class="org-keyword">let</span> <span class="org-variable-name">age</span> = 22;
-  <span class="org-keyword">let</span> <span class="org-variable-name">msg</span> = <span class="org-string">`Hy! I'm ${user} and I'm ${age}`</span>;
-console.log(msg);</pre>
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;user&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;&quot;Pepe&quot;&lt;/span&gt;;
+  &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;age&lt;/span&gt; = 22;
+  &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;msg&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;`Hy! I&apos;m ${user} and I&apos;m ${age}`&lt;/span&gt;;
+console.log(msg);&lt;/pre&gt;
 
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">text1</span> = <span class="org-string">"This text has 2 lines\nThis is the second line"</span>;
-<span class="org-keyword">let</span> <span class="org-variable-name">text2</span> = <span class="org-string">`This text has 2 lines</span>
-<span class="org-string">This is the second line`</span>;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;text1&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;&quot;This text has 2 lines\nThis is the second line&quot;&lt;/span&gt;;
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;text2&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;`This text has 2 lines
+This is the second line`&lt;/span&gt;;
 
 console.log(text2);
-<span class="org-keyword">return</span> text1 === text2;</pre>
-</div>
-</div>
-<div id="outline-container-orgdec33d4" class="outline-3">
-<h3 id="orgdec33d4">Strings templates</h3>
-<div class="outline-text-3" id="text-orgdec33d4">
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">n1</span> = parseInt(Math.random()*10),
+&lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; text1 === text2;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org94943ae&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org94943ae&quot;&gt;Strings templates&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org94943ae&quot;&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;n1&lt;/span&gt; = parseInt(Math.random()*10),
     n2 = parseInt(Math.random()*10);
-console.log(<span class="org-string">`${n1} + ${n2} = ${n1 + n2}`</span>);</pre>
-</div>
-</div>
-
-<div id="outline-container-orgbe9d0a3" class="outline-3">
-<h3 id="orgbe9d0a3">Strings&rsquo; methods</h3>
-<div class="outline-text-3" id="text-orgbe9d0a3">
-<p>
+console.log(&lt;span class=&quot;org-string&quot;&gt;`${n1} + ${n2} = ${n1 + n2}`&lt;/span&gt;);&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org42a0f13&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org42a0f13&quot;&gt;Strings&amp;rsquo; methods&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org42a0f13&quot;&gt;
+&lt;p&gt;
 Here are some common string methods in JavaScript:
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">myString</span> = <span class="org-string">"This is a string"</span>;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;myString&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;&quot;This is a string&quot;&lt;/span&gt;;
 
 console.log(myString.length);
-console.log(myString.indexOf(<span class="org-string">"is"</span>));
+console.log(myString.indexOf(&lt;span class=&quot;org-string&quot;&gt;&quot;is&quot;&lt;/span&gt;));
 console.log(myString.substring(5));
 console.log(myString.substring(5, 8));
-console.log(myString.at(-1)); <span class="org-comment-delimiter">// </span><span class="org-comment">allows negative index</span>
-console.log(myString.charAt(0)); <span class="org-comment-delimiter">// </span><span class="org-comment">does not allow negative index</span>
-console.log(myString.charCodeAt(myString.indexOf(<span class="org-string">"a"</span>)));
+console.log(myString.at(-1)); &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;allows negative index
+&lt;/span&gt;console.log(myString.charAt(0)); &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;does not allow negative index
+&lt;/span&gt;console.log(myString.charCodeAt(myString.indexOf(&lt;span class=&quot;org-string&quot;&gt;&quot;a&quot;&lt;/span&gt;)));
 console.log(myString.toUpperCase());
 console.log(myString.toLowerCase());
-console.log(myString.startsWith(<span class="org-string">"This"</span>));
-console.log(myString.endsWith(<span class="org-string">"This"</span>));
-console.log(myString.includes(<span class="org-string">"tri"</span>));
-console.log(myString.search(<span class="org-string">/\w{5}/</span>));
-console.log(myString.replace(<span class="org-string">"is"</span>, <span class="org-string">"ese"</span>).replace(<span class="org-string">"is"</span>, <span class="org-string">"are"</span>));
-console.log(myString.replaceAll(<span class="org-string">"is"</span>, <span class="org-string">"all"</span>));
+console.log(myString.startsWith(&lt;span class=&quot;org-string&quot;&gt;&quot;This&quot;&lt;/span&gt;));
+console.log(myString.endsWith(&lt;span class=&quot;org-string&quot;&gt;&quot;This&quot;&lt;/span&gt;));
+console.log(myString.includes(&lt;span class=&quot;org-string&quot;&gt;&quot;tri&quot;&lt;/span&gt;));
+console.log(myString.search(&lt;span class=&quot;org-string&quot;&gt;/\w{5}/&lt;/span&gt;));
+console.log(myString.replace(&lt;span class=&quot;org-string&quot;&gt;&quot;is&quot;&lt;/span&gt;, &lt;span class=&quot;org-string&quot;&gt;&quot;ese&quot;&lt;/span&gt;).replace(&lt;span class=&quot;org-string&quot;&gt;&quot;is&quot;&lt;/span&gt;, &lt;span class=&quot;org-string&quot;&gt;&quot;are&quot;&lt;/span&gt;));
+console.log(myString.replaceAll(&lt;span class=&quot;org-string&quot;&gt;&quot;is&quot;&lt;/span&gt;, &lt;span class=&quot;org-string&quot;&gt;&quot;all&quot;&lt;/span&gt;));
 console.log(myString.slice(5));
 console.log(myString.slice(5, 8));
 console.log(myString.slice(-5));
-console.log(myString.split(<span class="org-string">" "</span>));
-myString = <span class="org-string">" "</span>.repeat(4) + myString + <span class="org-string">" "</span>.repeat(4);
-console.log(<span class="org-string">`'${myString.trim()}'`</span>);
-console.log(<span class="org-string">`'${myString.trimStart()}'`</span>);
-console.log(<span class="org-string">`'${myString.trimEnd()}'`</span>);</pre>
+console.log(myString.split(&lt;span class=&quot;org-string&quot;&gt;&quot; &quot;&lt;/span&gt;));
+myString = &lt;span class=&quot;org-string&quot;&gt;&quot; &quot;&lt;/span&gt;.repeat(4) + myString + &lt;span class=&quot;org-string&quot;&gt;&quot; &quot;&lt;/span&gt;.repeat(4);
+console.log(&lt;span class=&quot;org-string&quot;&gt;`&apos;${myString.trim()}&apos;`&lt;/span&gt;);
+console.log(&lt;span class=&quot;org-string&quot;&gt;`&apos;${myString.trimStart()}&apos;`&lt;/span&gt;);
+console.log(&lt;span class=&quot;org-string&quot;&gt;`&apos;${myString.trimEnd()}&apos;`&lt;/span&gt;);&lt;/pre&gt;
 
 
-<hr />
-<p>
+&lt;hr /&gt;
+&lt;p&gt;
 References:
-</p>
-<ul class="org-ul">
-<li>JavaScript: The definitive guide : Master the world&rsquo;s most-used programming language</li>
-<li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String">MDN Strings</a></li>
-</ul>
-</div>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+&lt;/p&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;JavaScript: The definitive guide : Master the world&amp;rsquo;s most-used programming language&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String&quot;&gt;MDN Strings&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>

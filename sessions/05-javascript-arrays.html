@@ -1,226 +1,225 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 6 - Introduction to Arrays in JavaScript"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>05 JAVASCRIPT ARRAYSUI 2023-2024</title></head><body><header class="site-header"><h1>05 JAVASCRIPT ARRAYS</h1><p class="date">Date: October  9, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">
-<div id="outline-container-orgae979b4" class="outline-2">
-<h2 id="orgae979b4">Arrays in JavaScript</h2>
-<div class="outline-text-2" id="text-orgae979b4">
-<p>
-The <code>Array</code> object is a class that enables you to store a set of elements in
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 6 - Introduction to Arrays in JavaScript"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>05 JAVASCRIPT ARRAYSUI 2023-2024</title></head><body><header class="site-header"><h1>05 JAVASCRIPT ARRAYS</h1>&lt;p class=&quot;date&quot;&gt;Date: October  9, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-org7169baf&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org7169baf&quot;&gt;Arrays in JavaScript&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org7169baf&quot;&gt;
+&lt;p&gt;
+The &lt;code&gt;Array&lt;/code&gt; object is a class that enables you to store a set of elements in
 order under a single variable name. This class has methods to perform the most
 common Array operations.
-</p>
+&lt;/p&gt;
 
-<p>
-<code>Array</code> in JS have a variable length and can store elements of any type. <b>You can access an arbitrary position of the array, without being consecutive with the last item.</b> This fact implies you can have a non-dense array.
-</p>
+&lt;p&gt;
+&lt;code&gt;Array&lt;/code&gt; in JS have a variable length and can store elements of any type. &lt;b&gt;You can access an arbitrary position of the array, without being consecutive with the last item.&lt;/b&gt; This fact implies you can have a non-dense array.
+&lt;/p&gt;
 
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">myList</span> = [0, 1, 2];
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;myList&lt;/span&gt; = [0, 1, 2];
 myList[6] = 6;
 console.log(myList.length);
 console.log(myList);
-<span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">pos</span> of myList) {
+&lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;pos&lt;/span&gt; &lt;span class=&quot;org-keyword&quot;&gt;of&lt;/span&gt; myList) {
     console.log(pos);
-}</pre>
+}&lt;/pre&gt;
 
-<p>
+&lt;p&gt;
 Also, we can make the array smaller by changing the array length
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">myList</span> = [];
-<span class="org-keyword">let</span> <span class="org-variable-name">n</span> = 100;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;myList&lt;/span&gt; = [];
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;n&lt;/span&gt; = 100;
 console.log(myList.length);
-<span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">i</span> = 0; i &lt; n; ++i) myList.push(i); <span class="org-comment-delimiter">// </span><span class="org-comment">append the new value</span>
-console.log(myList.length);
+&lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;i&lt;/span&gt; = 0; i &amp;lt; n; ++i) myList.push(i); &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;append the new value
+&lt;/span&gt;console.log(myList.length);
 myList.length = 3;
 console.log(myList);
-console.log(myList.length);</pre>
-</div>
-
-<div id="outline-container-org50c7735" class="outline-3">
-<h3 id="org50c7735">Iterate over an array</h3>
-<div class="outline-text-3" id="text-org50c7735">
-<p>
+console.log(myList.length);&lt;/pre&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org2b0926d&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org2b0926d&quot;&gt;Iterate over an array&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org2b0926d&quot;&gt;
+&lt;p&gt;
 You can iterate over all the elements from the array in different ways, by using
-the JavaScript <code>for</code> syntax
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">myList</span> = [1, 2, 3];
+the JavaScript &lt;code&gt;for&lt;/code&gt; syntax
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;myList&lt;/span&gt; = [1, 2, 3];
 
-<span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">i</span> = 0; i &lt; myList.length; ++i)
-    console.log(myList[i]) <span class="org-comment-delimiter">// </span><span class="org-comment">access an item by its position</span>
-
-<span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">value</span> of myList)
-    console.log(value) <span class="org-comment-delimiter">// </span><span class="org-comment">value is assigned in each iteration to the next item in the array</span>
-
-<span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">pos</span> <span class="org-keyword">in</span> myList)
-    console.log(pos) <span class="org-comment-delimiter">// </span><span class="org-comment">Iter over the keys of the array, in this case, the position</span></pre>
-</div>
-</div>
-
-<div id="outline-container-orgacd64f9" class="outline-3">
-<h3 id="orgacd64f9">Some methods from the Array class</h3>
-<div class="outline-text-3" id="text-orgacd64f9">
-<ul class="org-ul">
-<li><p>
-<code>concat</code>: Concatenates 2 arrays and returns a new one
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">a</span> = [1, 2, 3],
+&lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;i&lt;/span&gt; = 0; i &amp;lt; myList.length; ++i)
+    console.log(myList[i]) &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;access an item by its position
+&lt;/span&gt;
+&lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;value&lt;/span&gt; &lt;span class=&quot;org-keyword&quot;&gt;of&lt;/span&gt; myList)
+    console.log(value) &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;value is assigned in each iteration to the next item in the array
+&lt;/span&gt;
+&lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;pos&lt;/span&gt; &lt;span class=&quot;org-keyword&quot;&gt;in&lt;/span&gt; myList)
+    console.log(pos) &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;Iter over the keys of the array, in this case, the position
+&lt;/span&gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org3fc3e61&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org3fc3e61&quot;&gt;Some methods from the Array class&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org3fc3e61&quot;&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;p&gt;
+&lt;code&gt;concat&lt;/code&gt;: Concatenates 2 arrays and returns a new one
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;a&lt;/span&gt; = [1, 2, 3],
     b = [4, 5, 6];
-<span class="org-keyword">let</span> <span class="org-variable-name">c</span> = a.concat(b);
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;c&lt;/span&gt; = a.concat(b);
 console.log(c);
-console.log(a);</pre></li>
-<li><p>
-<code>every</code>: This method gets a function as an argument and returns <code>true</code> if all the
-items in the array return a non-false value.
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">a</span> = [2, 6, <span class="org-string">"hola"</span>, []];
-<span class="org-keyword">function</span> <span class="org-function-name">test</span>(<span class="org-variable-name">item</span>) {
+console.log(a);&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;
+&lt;code&gt;every&lt;/code&gt;: This method gets a function as an argument and returns &lt;code&gt;true&lt;/code&gt; if all the
+items in the array return a &lt;code&gt;truthy value&lt;/code&gt;.
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;a&lt;/span&gt; = [2, 6, &lt;span class=&quot;org-string&quot;&gt;&quot;hola&quot;&lt;/span&gt;, []];
+&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt; &lt;span class=&quot;org-function-name&quot;&gt;test&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;item&lt;/span&gt;) {
     console.log(item);
-    <span class="org-keyword">return</span> item;
+    &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; item;
 }
 console.log(a.every(test));
-a.push(<span class="org-string">""</span>);
-console.log(a.every(test));</pre></li>
-<li><p>
-<code>filter</code>: Returns a new <code>array</code> with the items  that return <code>true</code> by the
+a.push(&lt;span class=&quot;org-string&quot;&gt;&quot;&quot;&lt;/span&gt;);
+console.log(a.every(test));&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;
+&lt;code&gt;filter&lt;/code&gt;: Returns a new &lt;code&gt;array&lt;/code&gt; with the items that return a &lt;code&gt;truthy value&lt;/code&gt; by the
 provided function.
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">old</span> = [];
- <span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">i</span> = 0; i &lt; 50; ++i) old.push(i);
- <span class="org-keyword">let</span> <span class="org-variable-name">noPrime</span> = <span class="org-keyword">new</span> <span class="org-type">Set</span>();
- <span class="org-keyword">let</span> <span class="org-variable-name">prime</span> = old.filter(<span class="org-keyword">function</span>(<span class="org-variable-name">number</span>) {
-     <span class="org-keyword">if</span> (number <span class="org-keyword">in</span> noPrime) <span class="org-keyword">return</span> <span class="org-constant">false</span>;
-     <span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">i</span> = 2, <span class="org-variable-name">s</span> = Math.sqrt(number); i &lt;= s; ++i) {
-         <span class="org-keyword">if</span> (number % i === 0) {
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;old&lt;/span&gt; = [];
+ &lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;i&lt;/span&gt; = 1; i &amp;lt; 50; ++i) old.push(i);
+ &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;prime&lt;/span&gt; = old.filter(&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;number&lt;/span&gt;) {
+     &lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;i&lt;/span&gt; = 2, &lt;span class=&quot;org-variable-name&quot;&gt;s&lt;/span&gt; = Math.sqrt(number); i &amp;lt;= s; ++i) {
+         &lt;span class=&quot;org-keyword&quot;&gt;if&lt;/span&gt; (number % i === 0) {
              noPrime.add(i);
              noPrime.add(number/i);
-             <span class="org-keyword">return</span> <span class="org-constant">false</span>;
+             &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;org-constant&quot;&gt;false&lt;/span&gt;;
          }
    }
-   <span class="org-keyword">return</span> <span class="org-constant">true</span>
+   &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;org-constant&quot;&gt;true&lt;/span&gt;
  });
-console.log(prime);</pre></li>
-<li><p>
-<code>fill</code>: Changes items of the array with a static value into the range passed as
+console.log(prime);&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;
+&lt;code&gt;fill&lt;/code&gt;: Changes items of the array with a static value into the range passed as
 arguments
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">a</span> = [];
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;a&lt;/span&gt; = [];
 a.length = 10;
 console.log(a);
-<span class="org-keyword">let</span> <span class="org-variable-name">value</span> = 0,
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;value&lt;/span&gt; = 0,
     startPos = 4,
     endPos = 6;
-console.log(a.fill(value, startPos, endPos));</pre></li>
-<li><p>
-<code>find</code>, <code>findLast</code>, <code>findIndex</code>: These methods get a callback function and
-return the first and last item, respectively, from the array which the callback function return
-true. In the case of <code>findIndex</code>, it returns the position of the first matching item.
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">a</span> = [1, 2, 3, 5, 7, 10, 11];
-console.log(a.find(<span class="org-keyword">function</span>(<span class="org-variable-name">item</span>) {
-    <span class="org-keyword">return</span> item%5 === 0
+console.log(a.fill(value, startPos, endPos));&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;
+&lt;code&gt;find&lt;/code&gt;, &lt;code&gt;findLast&lt;/code&gt;, &lt;code&gt;findIndex&lt;/code&gt;: These methods get a callback function and
+return the first and last item, respectively, from the array which the
+callback function returns a &lt;code&gt;truthy value&lt;/code&gt;. In the case of &lt;code&gt;findIndex&lt;/code&gt;, it returns
+the position of the first matching item.
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;a&lt;/span&gt; = [1, 2, 3, 5, 7, 10, 11];
+console.log(a.find(&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;item&lt;/span&gt;) {
+    &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; item%5 === 0
 }));
 
-console.log(a.findLast(<span class="org-keyword">function</span>(<span class="org-variable-name">item</span>) {<span class="org-keyword">return</span> item%5 === 0}));
+console.log(a.findLast(&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;item&lt;/span&gt;) {&lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; item%5 === 0}));
 
-console.log(a.findIndex(<span class="org-keyword">function</span>(<span class="org-variable-name">item</span>) {
-    <span class="org-keyword">return</span> item%5 === 0
-}));</pre></li>
-<li><code>forEach</code>: Executes a function for each element in the array, without editing it</li>
-<li><code>includes</code>: check if an item is in the array</li>
-<li><code>indexOf</code>, <code>lastIndexOf</code>: return the position of the first or last item found in the
-array; -1 if the argument does not exist.</li>
-<li><code>join</code>:  This method joins all items from the array using the character passed
-as argument</li>
-<li><p>
-<code>map</code>: Run a function for each item of the <code>array</code> and return a new one with
+console.log(a.findIndex(&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;item&lt;/span&gt;) {
+    &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; item%5 === 0
+}));&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;forEach&lt;/code&gt;: Executes a function for each element in the array.
+The method itself does not modify the array, but the callback
+function may do so. It returns &lt;code&gt;undefined&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;includes&lt;/code&gt;: check if an item is in the array&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;indexOf&lt;/code&gt;, &lt;code&gt;lastIndexOf&lt;/code&gt;: return the position of the first or last item found in the
+array; -1 if the argument does not exist.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;join&lt;/code&gt;:  This method joins all items from the array using the character passed
+as argument&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;
+&lt;code&gt;map&lt;/code&gt;: Run a function for each item of the &lt;code&gt;array&lt;/code&gt; and return a new one with
 the same length and the values returned by the function
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">names</span> = <span class="org-string">"john smith"</span>;
-<span class="org-keyword">let</span> <span class="org-variable-name">tmpNames</span> = names.split(<span class="org-string">" "</span>).map(<span class="org-keyword">function</span>(<span class="org-variable-name">name</span>) {
-    <span class="org-keyword">return</span> name[0].toUpperCase() + name.slice(1);
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;names&lt;/span&gt; = &lt;span class=&quot;org-string&quot;&gt;&quot;john smith&quot;&lt;/span&gt;;
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;tmpNames&lt;/span&gt; = names.split(&lt;span class=&quot;org-string&quot;&gt;&quot; &quot;&lt;/span&gt;).map(&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;) {
+    &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; name[0].toUpperCase() + name.slice(1);
 });
-console.log(tmpNames.join(<span class="org-string">" "</span>));</pre></li>
-<li><code>pop</code>: Returns the last item from the <code>array</code> and remove it</li>
-<li><p>
-<code>push</code>: append a new item (or a list of items)
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">a</span> = [];
+console.log(tmpNames.join(&lt;span class=&quot;org-string&quot;&gt;&quot; &quot;&lt;/span&gt;));&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;pop&lt;/code&gt;: Returns the last item from the &lt;code&gt;array&lt;/code&gt; and remove it&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;
+&lt;code&gt;push&lt;/code&gt;: append a new item (or a list of items)
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;a&lt;/span&gt; = [];
 a.push(1,2,3);
-console.log(a);</pre></li>
-<li><p>
-<code>reduce</code>, <code>reduceRight</code>: Return a value as the result of an operation repeated across all
+console.log(a);&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;
+&lt;code&gt;reduce&lt;/code&gt;, &lt;code&gt;reduceRight&lt;/code&gt;: Return a value as the result of an operation repeated across all
 elements from the array
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">first</span> = [];
-<span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">i</span> = 0; i &lt; 100; ++i)
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;first&lt;/span&gt; = [];
+&lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;i&lt;/span&gt; = 0; i &amp;lt; 100; ++i)
     first.push(i + 1);
-<span class="org-keyword">function</span> <span class="org-function-name">sumOfNFirst</span>(<span class="org-variable-name">n</span>) {
-    <span class="org-keyword">return</span> n*(n+1)/2;
+&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt; &lt;span class=&quot;org-function-name&quot;&gt;sumOfNFirst&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;n&lt;/span&gt;) {
+    &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; n*(n+1)/2;
 }
 
-<span class="org-keyword">let</span> <span class="org-variable-name">sum</span> = first.reduce(<span class="org-keyword">function</span>(<span class="org-variable-name">accumulator</span>, <span class="org-variable-name">actual</span>) {
-    <span class="org-keyword">return</span> accumulator + actual;
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;sum&lt;/span&gt; = first.reduce(&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;accumulator&lt;/span&gt;, &lt;span class=&quot;org-variable-name&quot;&gt;actual&lt;/span&gt;) {
+    &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; accumulator + actual;
 }, 0);
-console.log(sum === sumOfNFirst(100));</pre></li>
-<li><code>reverse</code>: Return a new array with the order reverted</li>
-<li><code>shift</code> : removes the first or last element from the <code>array</code> and
-returns it</li>
-<li><p>
-<code>slice</code>: This function gets 2 arguments and returns a new <code>array</code> from the first
+console.log(sum === sumOfNFirst(100));&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;reverse&lt;/code&gt;: Revert the order of the array and returns its reference.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;shift&lt;/code&gt; : removes the first element from the &lt;code&gt;array&lt;/code&gt; and returns it.&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;
+&lt;code&gt;slice&lt;/code&gt;: This function gets 2 arguments and returns a new &lt;code&gt;array&lt;/code&gt; from the first
 to the last argument. If the last argument is omitted, get all the items from
 the value passed.
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">first</span> = [];
-  <span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">i</span> = 0; i &lt; 100; ++i)
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;first&lt;/span&gt; = [];
+  &lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;i&lt;/span&gt; = 0; i &amp;lt; 100; ++i)
       first.push(i + 1);
-console.log(first.slice(1,5));</pre></li>
-<li><code>some</code>: Return <code>true</code> if <b>any</b> item pass a condition</li>
-<li><p>
-<code>sort</code>: Sort the array <b>in place</b>, in order ascending and with a conversion to
-<code>UTF-16 char</code>. If you want to change the sort function,
+console.log(first.slice(1,5));&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;some&lt;/code&gt;: Return &lt;code&gt;true&lt;/code&gt; if &lt;b&gt;any&lt;/b&gt; item pass a condition&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;
+&lt;code&gt;sort&lt;/code&gt;: Sort the array &lt;b&gt;in place&lt;/b&gt;, in order ascending and with a conversion to
+&lt;code&gt;UTF-16 char&lt;/code&gt;. If you want to change the sort function,
 you can pass as an argument a function that gets as arguments 2 consecutive items
-in the <code>array.</code> If the function returns a negative value, it implies that the first
+in the &lt;code&gt;array.&lt;/code&gt; If the function returns a negative value, it implies that the first
 argument goes before the second argument. Otherwise, the second argument goes before.
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">a</span> = [1, 5, 4, 10, 2, 60, 7];
-<span class="org-keyword">let</span> <span class="org-variable-name">copy</span> = [1, 5, 4, 10, 2, 60, 7];
-<span class="org-keyword">let</span> <span class="org-variable-name">b</span> = a.sort();
-<span class="org-comment-delimiter">//</span><span class="org-comment">console.log(a)</span>
-<span class="org-comment-delimiter">//</span><span class="org-comment">console.log(a === b);</span>
-copy.sort(<span class="org-keyword">function</span>(<span class="org-variable-name">a</span>, <span class="org-variable-name">b</span>) {
-    <span class="org-keyword">return</span> a - b
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;a&lt;/span&gt; = [1, 5, 4, 10, 2, 60, 7];
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;copy&lt;/span&gt; = [1, 5, 4, 10, 2, 60, 7];
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;b&lt;/span&gt; = a.sort();
+&lt;span class=&quot;org-comment-delimiter&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;console.log(a)
+&lt;/span&gt;&lt;span class=&quot;org-comment-delimiter&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;console.log(a === b);
+&lt;/span&gt;copy.sort(&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;a&lt;/span&gt;, &lt;span class=&quot;org-variable-name&quot;&gt;b&lt;/span&gt;) {
+    &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; a - b
 });
-console.log(copy);</pre></li>
-<li><p>
-<code>splice</code>:  Edit the content of an array by removing, editing, or adding elements
-to the original <code>array</code>.  This function returns a new array with the removed items.
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">a</span> = [1, 5, 4, 10, 2, 60, 7];
-<span class="org-keyword">let</span> <span class="org-variable-name">b</span> = [1, 5, 4, 10, 2, 60, 7];
-<span class="org-keyword">let</span> <span class="org-variable-name">c</span> = [1, 5, 4, 10, 2, 60, 7];
-<span class="org-keyword">let</span> <span class="org-variable-name">start</span> = 0,
+console.log(copy);&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;&lt;p&gt;
+&lt;code&gt;splice&lt;/code&gt;: Modifies an array by removing, replacing or inserting
+elements. It returns an array containing the removed elements,
+or an empty array if no elements were removed.
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;a&lt;/span&gt; = [1, 5, 4, 10, 2, 60, 7];
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;b&lt;/span&gt; = [1, 5, 4, 10, 2, 60, 7];
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;c&lt;/span&gt; = [1, 5, 4, 10, 2, 60, 7];
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;start&lt;/span&gt; = 0,
     editCount = 0,
-    replaceValue = <span class="org-constant">null</span>;
-<span class="org-comment-delimiter">// </span><span class="org-comment">remove all elements from the start position</span>
-console.log(a.splice());
+    replaceValue = &lt;span class=&quot;org-constant&quot;&gt;null&lt;/span&gt;;
+&lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;remove all elements from the start position
+&lt;/span&gt;console.log(a.splice());
 console.log(a);
-<span class="org-comment-delimiter">// </span><span class="org-comment">Insert a new item in an arbitrary position</span>
-console.log(b.splice());
+&lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;Insert a new item in an arbitrary position
+&lt;/span&gt;console.log(b.splice());
 console.log(b);
-<span class="org-comment-delimiter">// </span><span class="org-comment">Remove an item and insert other one</span>
-console.log(c.splice())
-console.log(c);</pre></li>
-<li><code>unshift</code>: insert a new item as the first position of the array</li>
-</ul>
+&lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;Remove an item and insert other one
+&lt;/span&gt;console.log(c.splice())
+console.log(c);&lt;/pre&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;unshift&lt;/code&gt;: insert a new item as the first position of the array&lt;/li&gt;
+&lt;/ul&gt;
 
-<hr />
-<p>
+&lt;hr /&gt;
+&lt;p&gt;
 References:
-</p>
-<ul class="org-ul">
-<li>JavaScript: The definitive guide : Master the world&rsquo;s most-used programming language</li>
-<li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array">MDN Arrays</a></li>
-</ul>
-</div>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+&lt;/p&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;JavaScript: The definitive guide : Master the world&amp;rsquo;s most-used programming language&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array&quot;&gt;MDN Arrays&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>

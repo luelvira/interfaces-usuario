@@ -1,121 +1,116 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 6 - Inherit in JavaScript"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>06 Objects in JavaScriptUI 2023-2024</title></head><body><header class="site-header"><h1>06 Objects in JavaScript</h1><p class="date">Date: October 16, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">
-<div id="outline-container-orga9445ad" class="outline-2">
-<h2 id="orga9445ad">Object prototype</h2>
-<div class="outline-text-2" id="text-orga9445ad">
-<p>
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 6 - Inherit in JavaScript"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>06 Objects in JavaScriptUI 2023-2024</title></head><body><header class="site-header"><h1>06 Objects in JavaScript</h1>&lt;p class=&quot;date&quot;&gt;Date: October 16, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-org807e2b2&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org807e2b2&quot;&gt;Object prototype&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org807e2b2&quot;&gt;
+&lt;p&gt;
 Prototypes are the mechanism by which JS objects inherit features from one
 another. Every object in JS has a built-in property, which is called its
 prototype. The prototype is another object, so it will have another prototype.
-</p>
+&lt;/p&gt;
 
-<pre>myObject = {
-        city: <span class="org-string">"Leganes"</span>,
+&lt;pre&gt;myObject = {
+        city: &lt;span class=&quot;org-string&quot;&gt;&quot;Leganes&quot;&lt;/span&gt;,
         greet() {
-                console.log(<span class="org-string">`Greetings from ${this.city}`</span>);
+                console.log(&lt;span class=&quot;org-string&quot;&gt;`Greetings from ${this.city}`&lt;/span&gt;);
         }
 }
-<span class="org-comment-delimiter">// </span><span class="org-comment">access the prototype of the object</span>
+&lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;access the prototype of the object
+&lt;/span&gt;
+myObject.__proto__...&lt;/pre&gt;
 
-myObject.__proto__...</pre>
-
-<p>
-When you try to access a property of an object, and it doesn&rsquo;t have the
-property, it will search on its prototype, and so on until an undefined prototype.
-</p>
-</div>
-
-
-<div id="outline-container-org088475f" class="outline-3">
-<h3 id="org088475f">Shadowing properties</h3>
-<div class="outline-text-3" id="text-org088475f">
-<p>
+&lt;p&gt;
+When you try to access a property of an object, and it doesn&amp;rsquo;t have the
+property, it will search on its prototype, and so on until an undefined
+prototype, represented by &lt;code&gt;null&lt;/code&gt;.
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org1999ae9&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org1999ae9&quot;&gt;Shadowing properties&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org1999ae9&quot;&gt;
+&lt;p&gt;
 We can shadow a property from a prototype by overwriting it in the instance object.
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-keyword">const</span> <span class="org-variable-name">myDate</span> = <span class="org-keyword">new</span> <span class="org-type">Date</span>();
-  console.log(myDate.getFullYear()); <span class="org-comment-delimiter">// </span><span class="org-comment">2023</span>
-  myDate.getFullYear = <span class="org-keyword">function</span>() {
-           <span class="org-keyword">return</span> <span class="org-string">`The year is ${parseInt(Math.random()*100)+1950}`</span>
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;myDate&lt;/span&gt; = &lt;span class=&quot;org-keyword&quot;&gt;new&lt;/span&gt; &lt;span class=&quot;org-type&quot;&gt;Date&lt;/span&gt;();
+  console.log(myDate.getFullYear()); &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;2023
+&lt;/span&gt;  myDate.getFullYear = &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;() {
+           &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;org-string&quot;&gt;`The year is ${parseInt(Math.random()*100)+1950}`&lt;/span&gt;
   }
 
-console.log(myDate.getFullYear());</pre>
-</div>
-</div>
-
-
-<div id="outline-container-org9dac61c" class="outline-3">
-<h3 id="org9dac61c">Inherit</h3>
-<div class="outline-text-3" id="text-org9dac61c">
-<p>
+console.log(myDate.getFullYear());&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orge56b842&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orge56b842&quot;&gt;Inherit&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orge56b842&quot;&gt;
+&lt;p&gt;
 We can inherit properties from a prototype to create a new instance of an object. When
-we use the <code>Object.create</code> method to create an instance, we are assigned the
+we use the &lt;code&gt;Object.create&lt;/code&gt; method to create an instance, we are assigned the
 original object as the prototype property. This implies the new object will be
-<i>empty</i>, but the properties of the original object will be accessible.
-</p>
+&lt;i&gt;empty&lt;/i&gt;, but the properties of the original object will be accessible.
+&lt;/p&gt;
 
-<pre><span class="org-keyword">const</span> <span class="org-variable-name">myPrototype</span> = {
-          name: <span class="org-string">"randomName"</span>,
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;myPrototype&lt;/span&gt; = {
+          name: &lt;span class=&quot;org-string&quot;&gt;&quot;randomName&quot;&lt;/span&gt;,
           age: 0,
           pos: [0, 0]
   }
-  <span class="org-keyword">const</span> <span class="org-variable-name">instance</span> = Object.create(myPrototype);
-<span class="org-comment-delimiter">// </span><span class="org-comment">The object is empty</span>
-console.log(instance === myPrototype);
+  &lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;instance&lt;/span&gt; = Object.create(myPrototype);
+&lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;The object is empty
+&lt;/span&gt;console.log(instance === myPrototype);
 console.log(instance.__proto__ == myPrototype);
 
 console.log(instance);
-console.log(instance.name) <span class="org-comment-delimiter">// </span><span class="org-comment">randomName</span>
-myPrototype.name = <span class="org-string">"new name"</span>;
+console.log(instance.name) &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;randomName
+&lt;/span&gt;myPrototype.name = &lt;span class=&quot;org-string&quot;&gt;&quot;new name&quot;&lt;/span&gt;;
 instance.age = 19;
-console.log(instance.name); <span class="org-comment-delimiter">//</span><span class="org-comment">new name</span>
-console.log(instance);
-console.log(myPrototype);</pre>
+console.log(instance.name); &lt;span class=&quot;org-comment-delimiter&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;new name
+&lt;/span&gt;console.log(instance);
+console.log(myPrototype);&lt;/pre&gt;
 
 
-<p>
-Instead of it, you can use the <code>Object.assign</code> method which copies all enumerable
+&lt;p&gt;
+Instead of it, you can use the &lt;code&gt;Object.assign&lt;/code&gt; method which copies all enumerable
 properties from one or more objects to a target object (the first argument) and
 return it.
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-keyword">const</span> <span class="org-variable-name">myPrototype</span> = {
-          name: <span class="org-string">"randomName"</span>,
-          age: 0,
-          pos: [0, 0]
-  }
-  <span class="org-keyword">const</span> <span class="org-variable-name">instance</span> = Object.assign({}, myPrototype);
-<span class="org-comment-delimiter">// </span><span class="org-comment">The object is empty</span>
-console.log(instance === myPrototype);
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;myPrototype&lt;/span&gt; = {
+  name: &lt;span class=&quot;org-string&quot;&gt;&quot;randomName&quot;&lt;/span&gt;,
+  age: 0,
+  pos: [0, 0]
+}
+&lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;instance&lt;/span&gt; = Object.assign({}, myPrototype); &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;The object is empty
+&lt;/span&gt;console.log(instance === myPrototype);
 console.log(instance.__proto__ == myPrototype);
 
 console.log(instance);
-myPrototype.name = <span class="org-string">"new name"</span>;
+myPrototype.name = &lt;span class=&quot;org-string&quot;&gt;&quot;new name&quot;&lt;/span&gt;;
 instance.age = 19;
 console.log(instance);
-console.log(myPrototype);</pre>
+console.log(myPrototype);&lt;/pre&gt;
 
-<p>
-If we want to replicate the <code>Object.create</code> method with the <code>Object.assign</code> we
+&lt;p&gt;
+If we want to replicate the &lt;code&gt;Object.create&lt;/code&gt; method with the &lt;code&gt;Object.assign&lt;/code&gt; we
 can do it because all Objects in JS have the prototype property. 
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-keyword">const</span> <span class="org-variable-name">myPrototype</span> = {
-        name: <span class="org-string">"randomName"</span>,
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;myPrototype&lt;/span&gt; = {
+        name: &lt;span class=&quot;org-string&quot;&gt;&quot;randomName&quot;&lt;/span&gt;,
         age: 0,
         pos: [0, 0]
 }
-<span class="org-keyword">const</span> <span class="org-variable-name">instance</span> = {};
+&lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;instance&lt;/span&gt; = {};
 
 Object.assign(instance.__proto__, myPrototype);
 
   console.log(instance);
-  myPrototype.name = <span class="org-string">"new name"</span>;
+  myPrototype.name = &lt;span class=&quot;org-string&quot;&gt;&quot;new name&quot;&lt;/span&gt;;
   instance.age = 19;
   console.log(instance);
   console.log(instance.name);
-  console.log(myPrototype);</pre>
-</div>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+  console.log(myPrototype);&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>

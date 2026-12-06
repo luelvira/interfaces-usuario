@@ -1,95 +1,85 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description=""/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>Session 5UI 2023-2024</title></head><body><header class="site-header"><h1>Session 5</h1><p class="date">Date: October  9, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="active">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post"><p>
-:HEADER-ARGS:html: :tangle w05/index.html
-:HEADER-ARGS:css: :tangle w05/css/style.css
-:HEADER-ARGS:js: :tangle w05/js/main.js
-</p>
-
-<div id="outline-container-orgb83417a" class="outline-2">
-<h2 id="orgb83417a">Prepare the environment</h2>
-<div class="outline-text-2" id="text-orgb83417a">
-<pre>mkdir -p w05/{css,js,media}
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description=""/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>Session 5UI 2023-2024</title></head><body><header class="site-header"><h1>Session 5</h1>&lt;p class=&quot;date&quot;&gt;Date: October  9, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="active">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-org3262300&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org3262300&quot;&gt;Prepare the environment&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org3262300&quot;&gt;
+&lt;pre&gt;mkdir -p w05/{css,js,media}
 touch w05/index.html
 touch w05/css/style.css
-touch w05/js/main.js</pre>
-</div>
-</div>
-
-<div id="outline-container-orgd4a15ce" class="outline-2">
-<h2 id="orgd4a15ce">Create the HTML template</h2>
-<div class="outline-text-2" id="text-orgd4a15ce">
-<pre>&lt;<span class="org-keyword">!DOCTYPE</span> html&gt;
-&lt;<span class="org-function-name">html</span> <span class="org-variable-name">lang</span>=<span class="org-string">"en"</span>&gt;
-  &lt;<span class="org-function-name">head</span>&gt;
-    &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">charset</span>=<span class="org-string">"UTF-8"</span>/&gt;
-    &lt;<span class="org-function-name">title</span>&gt;<span class="org-underline"><span class="org-bold">Document</span></span>&lt;/<span class="org-function-name">title</span>&gt;
-    &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">name</span>=<span class="org-string">"viewport"</span> <span class="org-variable-name">content</span>=<span class="org-string">"width=device-width, initial-scale=1.0"</span>&gt;
-    &lt;<span class="org-function-name">link</span> <span class="org-variable-name">rel</span>=<span class="org-string">"stylesheet"</span> <span class="org-variable-name">href</span>=<span class="org-string">"css/style.css"</span> <span class="org-variable-name">type</span>=<span class="org-string">"text/css"</span> <span class="org-variable-name">media</span>=<span class="org-string">"screen"</span>&gt;
-  &lt;/<span class="org-function-name">head</span>&gt;
-  &lt;<span class="org-function-name">body</span>&gt;</pre>
-</div>
-
-<div id="outline-container-org421b104" class="outline-3">
-<h3 id="org421b104">The form structure</h3>
-<div class="outline-text-3" id="text-org421b104">
-<pre>&lt;<span class="org-function-name">main</span>&gt;
-  &lt;<span class="org-function-name">form</span> <span class="org-variable-name">action</span>=<span class="org-string">"login"</span> <span class="org-variable-name">method</span>=<span class="org-string">"GET"</span>&gt;
-    &lt;<span class="org-function-name">div</span> <span class="org-variable-name">class</span>=<span class="org-string">"cont"</span>&gt;
-      &lt;<span class="org-function-name">label</span> <span class="org-variable-name">for</span>=<span class="org-string">"field1"</span>&gt;Field 1&lt;/<span class="org-function-name">label</span>&gt;
-      &lt;<span class="org-function-name">input</span> <span class="org-variable-name">id</span>=<span class="org-string">"field1"</span> <span class="org-variable-name">name</span>=<span class="org-string">"field1"</span> <span class="org-variable-name">type</span>=<span class="org-string">"text"</span> <span class="org-variable-name">value</span>=<span class="org-string">""</span>&gt;
-    &lt;/<span class="org-function-name">div</span>&gt;
-    &lt;<span class="org-function-name">div</span> <span class="org-variable-name">class</span>=<span class="org-string">"cont"</span>&gt;
-      &lt;<span class="org-function-name">label</span> <span class="org-variable-name">for</span>=<span class="org-string">"field2"</span>&gt;Field 2&lt;/<span class="org-function-name">label</span>&gt;
-      &lt;<span class="org-function-name">input</span> <span class="org-variable-name">id</span>=<span class="org-string">"field2"</span> <span class="org-variable-name">name</span>=<span class="org-string">"field2"</span> <span class="org-variable-name">type</span>=<span class="org-string">"text"</span> <span class="org-variable-name">value</span>=<span class="org-string">""</span>&gt;
-    &lt;/<span class="org-function-name">div</span>&gt;
-    &lt;<span class="org-function-name">div</span> <span class="org-variable-name">class</span>=<span class="org-string">"cont"</span>&gt;
-      &lt;<span class="org-function-name">label</span> <span class="org-variable-name">for</span>=<span class="org-string">"field3"</span>&gt;Field 3&lt;/<span class="org-function-name">label</span>&gt;
-      &lt;<span class="org-function-name">input</span> <span class="org-variable-name">id</span>=<span class="org-string">"field3"</span> <span class="org-variable-name">name</span>=<span class="org-string">"field3"</span> <span class="org-variable-name">type</span>=<span class="org-string">"text"</span> <span class="org-variable-name">value</span>=<span class="org-string">""</span>&gt;
-    &lt;/<span class="org-function-name">div</span>&gt;
-    &lt;<span class="org-function-name">div</span> <span class="org-variable-name">class</span>=<span class="org-string">"cont"</span>&gt;
-      &lt;<span class="org-function-name">input</span> <span class="org-variable-name">class</span>=<span class="org-string">"button"</span> <span class="org-variable-name">name</span>=<span class="org-string">""</span> <span class="org-variable-name">type</span>=<span class="org-string">"submit"</span> <span class="org-variable-name">value</span>=<span class="org-string">"Enviar"</span>&gt;
-      &lt;<span class="org-function-name">input</span> <span class="org-variable-name">class</span>=<span class="org-string">"button"</span> <span class="org-variable-name">name</span>=<span class="org-string">""</span> <span class="org-variable-name">type</span>=<span class="org-string">"reset"</span> <span class="org-variable-name">value</span>=<span class="org-string">"Cancelar"</span>&gt;
-    &lt;/<span class="org-function-name">div</span>&gt;
-  &lt;/<span class="org-function-name">form</span>&gt;
-&lt;/<span class="org-function-name">main</span>&gt;</pre>
-</div>
-</div>
-
-<div id="outline-container-org143c3ec" class="outline-3">
-<h3 id="org143c3ec">EOF</h3>
-<div class="outline-text-3" id="text-org143c3ec">
-<pre>&lt;<span class="org-function-name">script</span> <span class="org-variable-name">type</span>=<span class="org-string">"text/javascript"</span> <span class="org-variable-name">src</span>=<span class="org-string">"js/main.js"</span>&gt;&lt;/<span class="org-function-name">script</span>&gt;
-&lt;/<span class="org-function-name">body</span>&gt;
-&lt;/<span class="org-function-name">html</span>&gt;</pre>
-</div>
-</div>
-</div>
-
-<div id="outline-container-orgee97d8a" class="outline-2">
-<h2 id="orgee97d8a">Give some style to the form</h2>
-<div class="outline-text-2" id="text-orgee97d8a">
-<pre><span class="org-css-selector">main </span>{
-      <span class="org-css-property">max-width</span>: 1080px;
-      <span class="org-css-property">width</span>: 80%;
-      <span class="org-css-property">padding</span>: 2vw;
-      <span class="org-css-property">margin</span>: auto;
-      <span class="org-css-property">box-shadow</span>: 2px 2px 7px;
-      <span class="org-css-selector">form </span>{
-          <span class="org-css-property">display</span>: flex;
-          <span class="org-css-property">justify-content</span>: center;
-          <span class="org-css-property">flex-direction</span>: column;
-          <span class="org-css-property">align-items</span>: center;
-          <span class="org-css-selector">.cont </span>{
-              <span class="org-css-property">margin</span>: 2% 0%;
-              <span class="org-css-property">display</span>: flex;
-              <span class="org-css-property">flex-direction</span>: row;
-              <span class="org-css-property">gap</span>: 2%;
-              <span class="org-css-property">width</span>: 35%;
-              <span class="org-css-selector">input[type=</span><span class="org-string">"text"</span><span class="org-css-selector">] </span>{
-                  <span class="org-css-property">border</span>: none;
-                  <span class="org-css-property">outline</span>: none;
-                  <span class="org-css-selector">&amp;:focus </span>{
-                      <span class="org-css-property">border-bottom</span>: 2px solid <span class="custom">blue</span>;
+touch w05/js/main.js&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orge60148e&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orge60148e&quot;&gt;Create the HTML template&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-orge60148e&quot;&gt;
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-keyword&quot;&gt;!DOCTYPE&lt;/span&gt; html&amp;gt;
+&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;lang&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;en&quot;&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;charset&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;UTF-8&quot;&lt;/span&gt;/&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-bold&quot;&gt;Document&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;viewport&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;content&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;width=device-width, initial-scale=1.0&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;link&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;rel&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;stylesheet&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;href&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;css/style.css&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;type&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;text/css&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;media&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;screen&quot;&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orga8dc03a&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orga8dc03a&quot;&gt;The form structure&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orga8dc03a&quot;&gt;
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;main&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;form&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;action&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;login&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;method&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;GET&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;div&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;class&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;cont&quot;&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;label&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;for&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;field1&quot;&lt;/span&gt;&amp;gt;Field 1&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;label&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;input&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;id&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;field1&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;field1&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;type&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;text&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;value&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;div&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;div&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;class&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;cont&quot;&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;label&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;for&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;field2&quot;&lt;/span&gt;&amp;gt;Field 2&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;label&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;input&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;id&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;field2&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;field2&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;type&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;text&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;value&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;div&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;div&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;class&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;cont&quot;&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;label&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;for&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;field3&quot;&lt;/span&gt;&amp;gt;Field 3&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;label&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;input&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;id&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;field3&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;field3&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;type&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;text&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;value&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;div&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;div&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;class&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;cont&quot;&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;input&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;class&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;button&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;type&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;submit&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;value&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;Enviar&quot;&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;input&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;class&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;button&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;type&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;reset&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;value&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;Cancelar&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;div&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;form&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;main&lt;/span&gt;&amp;gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org4e7d60c&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org4e7d60c&quot;&gt;EOF&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org4e7d60c&quot;&gt;
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;type&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;text/javascript&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;src&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;js/main.js&quot;&lt;/span&gt;&amp;gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt;&amp;gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org31a8cfa&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org31a8cfa&quot;&gt;Give some style to the form&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org31a8cfa&quot;&gt;
+&lt;pre&gt;&lt;span class=&quot;org-css-selector&quot;&gt;main&lt;/span&gt; {
+      &lt;span class=&quot;org-css-property&quot;&gt;max-width&lt;/span&gt;: 1080px;
+      &lt;span class=&quot;org-css-property&quot;&gt;width&lt;/span&gt;: 80%;
+      &lt;span class=&quot;org-css-property&quot;&gt;padding&lt;/span&gt;: 2vw;
+      &lt;span class=&quot;org-css-property&quot;&gt;margin&lt;/span&gt;: auto;
+      &lt;span class=&quot;org-css-property&quot;&gt;box-shadow&lt;/span&gt;: 2px 2px 7px;
+      &lt;span class=&quot;org-css-selector&quot;&gt;form&lt;/span&gt; {
+          &lt;span class=&quot;org-css-property&quot;&gt;display&lt;/span&gt;: flex;
+          &lt;span class=&quot;org-css-property&quot;&gt;justify-content&lt;/span&gt;: center;
+          &lt;span class=&quot;org-css-property&quot;&gt;flex-direction&lt;/span&gt;: column;
+          &lt;span class=&quot;org-css-property&quot;&gt;align-items&lt;/span&gt;: center;
+          &lt;span class=&quot;org-css-selector&quot;&gt;.cont&lt;/span&gt; {
+              &lt;span class=&quot;org-css-property&quot;&gt;margin&lt;/span&gt;: 2% 0%;
+              &lt;span class=&quot;org-css-property&quot;&gt;display&lt;/span&gt;: flex;
+              &lt;span class=&quot;org-css-property&quot;&gt;flex-direction&lt;/span&gt;: row;
+              &lt;span class=&quot;org-css-property&quot;&gt;gap&lt;/span&gt;: 2%;
+              &lt;span class=&quot;org-css-property&quot;&gt;width&lt;/span&gt;: 35%;
+              &lt;span class=&quot;org-css-selector&quot;&gt;input[type=&lt;/span&gt;&lt;span class=&quot;org-string&quot;&gt;&quot;text&quot;&lt;/span&gt;&lt;span class=&quot;org-css-selector&quot;&gt;]&lt;/span&gt; {
+                  &lt;span class=&quot;org-css-property&quot;&gt;border&lt;/span&gt;: none;
+                  &lt;span class=&quot;org-css-property&quot;&gt;outline&lt;/span&gt;: none;
+                  &amp;amp;:focus {
+                      &lt;span class=&quot;org-css-property&quot;&gt;border-bottom&lt;/span&gt;: 2px solid &lt;span class=&quot;custom&quot;&gt;blue&lt;/span&gt;;
                   }
               }
 
@@ -97,38 +87,37 @@ touch w05/js/main.js</pre>
       }
   }
 
-  <span class="org-css-selector">div:last-child </span>{
-      <span class="org-css-property">display</span>: flex;
-
-      <span class="org-css-selector">.button </span>{
+  &lt;span class=&quot;org-css-selector&quot;&gt;div:last-child&lt;/span&gt; {
+      &lt;span class=&quot;org-css-property&quot;&gt;display&lt;/span&gt;: flex;
+      
+      &lt;span class=&quot;org-css-selector&quot;&gt;.button&lt;/span&gt; {
 
       }
-}</pre>
-</div>
-</div>
-
-<div id="outline-container-orgd82b8e3" class="outline-2">
-<h2 id="orgd82b8e3">Read the data from the form</h2>
-<div class="outline-text-2" id="text-orgd82b8e3">
-</div>
-<div id="outline-container-orgbc1e0f3" class="outline-3">
-<h3 id="orgbc1e0f3">Catch the events</h3>
-<div class="outline-text-3" id="text-orgbc1e0f3">
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">form</span> = document.getElementsByTagName(<span class="org-string">"form"</span>)[0];
-form.addEventListener(<span class="org-string">"submit"</span>, <span class="org-keyword">function</span>(<span class="org-variable-name">e</span>) {
-    <span class="org-comment-delimiter">// </span><span class="org-comment">check which was the triger</span>
-    <span class="org-keyword">let</span> <span class="org-variable-name">self</span> = e.currentTarget;
+}&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org3ec9cb3&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org3ec9cb3&quot;&gt;Read the data from the form&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org3ec9cb3&quot;&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org7d84230&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org7d84230&quot;&gt;Catch the events&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org7d84230&quot;&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;form&lt;/span&gt; = document.getElementsByTagName(&lt;span class=&quot;org-string&quot;&gt;&quot;form&quot;&lt;/span&gt;)[0];
+form.addEventListener(&lt;span class=&quot;org-string&quot;&gt;&quot;submit&quot;&lt;/span&gt;, &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;e&lt;/span&gt;) {
+    &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;check which was the triger
+&lt;/span&gt;    &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;self&lt;/span&gt; = e.currentTarget;
     console.log(self);
-    <span class="org-comment-delimiter">// </span><span class="org-comment">get the elements value</span>
-    <span class="org-keyword">let</span> <span class="org-variable-name">keys</span> = [1, 2, 3].map(n =&gt; <span class="org-string">"field"</span> + n);
+    &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;get the elements value
+&lt;/span&gt;    &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;keys&lt;/span&gt; = [1, 2, 3].map(n =&amp;gt; &lt;span class=&quot;org-string&quot;&gt;&quot;field&quot;&lt;/span&gt; + n);
     console.log(keys);
-    <span class="org-keyword">let</span> <span class="org-variable-name">values</span> = keys.map(n =&gt; self[n].value);
+    &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;values&lt;/span&gt; = keys.map(n =&amp;gt; self[n].value);
     console.log(values);
 
     e.preventDefault();
     e.stopPropagation();
-});</pre>
-</div>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+});&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>

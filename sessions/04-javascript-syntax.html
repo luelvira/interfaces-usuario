@@ -1,179 +1,173 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for week 5. Basic syntax for javascript in the browser"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>04 JAVASCRIPT SYNTAXUI 2023-2024</title></head><body><header class="site-header"><h1>04 JAVASCRIPT SYNTAX</h1><p class="date">Date: October  2, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">
-<div id="outline-container-org05ad371" class="outline-2">
-<h2 id="org05ad371">JavaScript syntax</h2>
-<div class="outline-text-2" id="text-org05ad371">
-</div>
-<div id="outline-container-orge69f58b" class="outline-3">
-<h3 id="orge69f58b">In the browser</h3>
-<div class="outline-text-3" id="text-orge69f58b">
-<p>
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for week 5. Basic syntax for javascript in the browser"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>04 JAVASCRIPT SYNTAXUI 2023-2024</title></head><body><header class="site-header"><h1>04 JAVASCRIPT SYNTAX</h1>&lt;p class=&quot;date&quot;&gt;Date: October  2, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-org7385777&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org7385777&quot;&gt;JavaScript syntax&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org7385777&quot;&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgca1f01e&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgca1f01e&quot;&gt;In the browser&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orgca1f01e&quot;&gt;
+&lt;p&gt;
 To include a JavaScript in a web page, you need to use the following HTML tag
-</p>
-<pre>&lt;<span class="org-function-name">script</span> <span class="org-variable-name">src</span>=<span class="org-string">"path"</span>&gt;&lt;/<span class="org-function-name">script</span>&gt;</pre>
+&lt;/p&gt;
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;src&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;path&quot;&lt;/span&gt;&amp;gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt;&amp;gt;&lt;/pre&gt;
 
-<p>
-This script tag can be placed either within the <code>&lt;head&gt;</code> tag or just before the
-closing  <code>&lt;/body&gt;</code> tag. The main difference between these options is when the
-script is loaded. If you place it inside the <code>&lt;head&gt;</code>, you won&rsquo;t have access to
-any DOM elements because they haven&rsquo;t been created yet. In such cases, you need
+&lt;p&gt;
+This script tag can be placed either within the &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt; tag or just before the
+closing  &lt;code&gt;&amp;lt;/body&amp;gt;&lt;/code&gt; tag. The main difference between these options is when the
+script is loaded. If you place it inside the &lt;code&gt;&amp;lt;head&amp;gt;&lt;/code&gt;, you won&amp;rsquo;t have access to
+any DOM elements because they haven&amp;rsquo;t been created yet. In such cases, you need
 to add some function that will be triggered when the full page is loaded and,
 then, executes the script.
-</p>
+&lt;/p&gt;
 
-<p>
+&lt;p&gt;
 If you use the second approach, the website will already be fully loaded,
 therefore, you will have access to all DOM elements. However the script will be the
 last thing loaded and executed.
-</p>
-</div>
-</div>
-
-
-<div id="outline-container-orgb2d28b2" class="outline-3">
-<h3 id="orgb2d28b2">Basic syntax</h3>
-<div class="outline-text-3" id="text-orgb2d28b2">
-</div>
-<div id="outline-container-orgf8cd9ad" class="outline-4">
-<h4 id="orgf8cd9ad">Vars declaration</h4>
-<div class="outline-text-4" id="text-orgf8cd9ad">
-<p>
-In JavaScript, there are 3 options for declaring variables. As we said in <a href="04-javascript-introduction.html">What
-it javascript</a>, JavaScript is weakly typed, so you don&rsquo;t need to specify the data
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org15f7ba2&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org15f7ba2&quot;&gt;Basic syntax&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org15f7ba2&quot;&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org3d358ad&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;org3d358ad&quot;&gt;Vars declaration&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-org3d358ad&quot;&gt;
+&lt;p&gt;
+In JavaScript, there are 3 options for declaring variables. As we said in &lt;a href=&quot;04-javascript-introduction.html&quot;&gt;What
+it javascript&lt;/a&gt;, JavaScript is weakly typed, so you don&amp;rsquo;t need to specify the data
 type. The main difference between the 3 options is the scope of the
 declaration.
-</p>
+&lt;/p&gt;
 
-<ul class="org-ul">
-<li><code>var</code>: This is the classic way. When we use this kind of declaration the scope
-of the var is global or local (if it is inside a function)</li>
-<li><code>let</code>: This keyword is preferred over <code>var</code> because it has a block scope and can&rsquo;t be redefined</li>
-<li><code>const</code>: Like <code>let</code> has a block scope and can&rsquo;t be modified its value or re-declare</li>
-</ul>
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;code&gt;var&lt;/code&gt;: This is the classic way. When we use this kind of declaration the scope
+of the var is global or local (if it is inside a function)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;let&lt;/code&gt;: This keyword is preferred over &lt;code&gt;var&lt;/code&gt; because it has a block scope and can&amp;rsquo;t be redefined&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;const&lt;/code&gt;: Like &lt;code&gt;let&lt;/code&gt;, it has block scope and cannot be redeclared
+within the same scope or reassigned. However, if it references
+an object, the object&amp;rsquo;s properties can still be modified.&lt;/li&gt;
+&lt;/ul&gt;
 
-<pre><span class="org-keyword">function</span> <span class="org-function-name">closeScope</span>(<span class="org-variable-name">pass</span>) {
-    <span class="org-keyword">let</span> <span class="org-variable-name">x</span> = 5;
-    <span class="org-keyword">if</span> (pass) {
-        <span class="org-keyword">let</span> <span class="org-variable-name">x</span> = 9;
-        console.log(x); <span class="org-comment-delimiter">// </span><span class="org-comment">9</span>
-    }
-    console.log(x); <span class="org-comment-delimiter">// </span><span class="org-comment">5</span>
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt; &lt;span class=&quot;org-function-name&quot;&gt;closeScope&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;pass&lt;/span&gt;) {
+    &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;x&lt;/span&gt; = 5;
+    &lt;span class=&quot;org-keyword&quot;&gt;if&lt;/span&gt; (pass) {
+        &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;x&lt;/span&gt; = 9;
+        console.log(x); &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;9
+&lt;/span&gt;    }
+    console.log(x); &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;5
+&lt;/span&gt;}
+&lt;span class=&quot;org-keyword&quot;&gt;try&lt;/span&gt; {
+    console.log(x); &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;ERROR
+&lt;/span&gt;
+} &lt;span class=&quot;org-keyword&quot;&gt;catch&lt;/span&gt; (e) {
+    console.log(&lt;span class=&quot;org-string&quot;&gt;&quot;Error&quot;&lt;/span&gt;);
 }
-<span class="org-keyword">try</span> {
-    console.log(x); <span class="org-comment-delimiter">// </span><span class="org-comment">ERROR</span>
+closeScope(&lt;span class=&quot;org-constant&quot;&gt;false&lt;/span&gt;);
+closeScope(&lt;span class=&quot;org-constant&quot;&gt;true&lt;/span&gt;);&lt;/pre&gt;
 
-} <span class="org-keyword">catch</span> (e) {
-    console.log(<span class="org-string">"Error"</span>);
-}
-closeScope(<span class="org-constant">false</span>);
-closeScope(<span class="org-constant">true</span>);</pre>
-
-<pre class="example">
+&lt;pre class=&quot;example&quot;&gt;
 Error
 5
 9
 5
 undefined
-</pre>
-</div>
-</div>
-
-
-<div id="outline-container-org1d2ed54" class="outline-4">
-<h4 id="org1d2ed54">Hoisting</h4>
-<div class="outline-text-4" id="text-org1d2ed54">
-<p>
+&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org6795250&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;org6795250&quot;&gt;Hoisting&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-org6795250&quot;&gt;
+&lt;p&gt;
 In JS there is the concept of hoisting. This process consist in moving the
 variables and functions declarations to the top of there scops. This allows you to
-call a function before it is declared and use a variable (defined with <code>var</code>)
+call a function before it is declared and use a variable (defined with &lt;code&gt;var&lt;/code&gt;)
 before its declaration. But it haven´t any value jet 
-</p>
+&lt;/p&gt;
 
-<pre>sayHello(<span class="org-string">"name"</span>);
-<span class="org-keyword">function</span> <span class="org-function-name">sayHello</span>(<span class="org-variable-name">name</span>) {
+&lt;pre&gt;sayHello(&lt;span class=&quot;org-string&quot;&gt;&quot;name&quot;&lt;/span&gt;);
+&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt; &lt;span class=&quot;org-function-name&quot;&gt;sayHello&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;) {
         console.log(name);
-}</pre>
+}&lt;/pre&gt;
 
-<p>
+&lt;p&gt;
 It is equivalent to
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-keyword">function</span> <span class="org-function-name">sayHello</span>(<span class="org-variable-name">name</span>) {
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt; &lt;span class=&quot;org-function-name&quot;&gt;sayHello&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;) {
         console.log(name);
 }
-sayHello(<span class="org-string">"name"</span>);</pre>
+sayHello(&lt;span class=&quot;org-string&quot;&gt;&quot;name&quot;&lt;/span&gt;);&lt;/pre&gt;
 
-<p>
+&lt;p&gt;
 It also works with variables.
-</p>
+&lt;/p&gt;
 
-<pre>console.log(x) <span class="org-comment-delimiter">// </span><span class="org-comment">undefined;</span>
-<span class="org-keyword">let</span> <span class="org-variable-name">x</span> = 5;
-<span class="org-keyword">let</span> <span class="org-variable-name">x</span> = <span class="org-constant">undefined</span>;
+&lt;pre&gt;console.log(x) &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;undefined;
+&lt;/span&gt;&lt;span class=&quot;org-keyword&quot;&gt;var&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;x&lt;/span&gt; = 5;
+&lt;span class=&quot;org-keyword&quot;&gt;var&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;x&lt;/span&gt; = &lt;span class=&quot;org-constant&quot;&gt;undefined&lt;/span&gt;;
 console.log(x);
-x = 5;</pre>
+x = 5;&lt;/pre&gt;
 
-<p>
-<b>Warning</b>
-<code>let</code> and <code>const</code> have hoisting, but unlike var, they are not initialized, causing an
+&lt;p&gt;
+&lt;b&gt;Warning&lt;/b&gt;
+&lt;code&gt;let&lt;/code&gt; and &lt;code&gt;const&lt;/code&gt; have hoisting, but unlike var, they are not initialized, causing an
 exception if we try to read them before the initialization.
-</p>
+&lt;/p&gt;
 
-<pre>console.log(x); <span class="org-comment-delimiter">//</span><span class="org-comment">throw error</span>
-<span class="org-keyword">let</span> <span class="org-variable-name">x</span> = 5;</pre>
-</div>
-</div>
-</div>
-
-<div id="outline-container-org74cd066" class="outline-3">
-<h3 id="org74cd066">functions declaration</h3>
-<div class="outline-text-3" id="text-org74cd066">
-<p>
+&lt;pre&gt;console.log(x); &lt;span class=&quot;org-comment-delimiter&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;throw error
+&lt;/span&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;x&lt;/span&gt; = 5;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org076e874&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org076e874&quot;&gt;functions declaration&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org076e874&quot;&gt;
+&lt;p&gt;
 In JavaScript, you can declare functions in multiple  ways. This is because js
 is a language with First-class functions.
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-keyword">function</span> <span class="org-function-name">standarSyntax</span>() {
-        <span class="org-keyword">return</span> <span class="org-string">"Hello world"</span>
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt; &lt;span class=&quot;org-function-name&quot;&gt;standarSyntax&lt;/span&gt;() {
+        &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;org-string&quot;&gt;&quot;Hello world&quot;&lt;/span&gt;
 }
- <span class="org-keyword">let</span> <span class="org-variable-name">variableSyntax</span> = <span class="org-keyword">function</span>() {
-         <span class="org-keyword">return</span> <span class="org-string">"Hello world"</span>
+ &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;variableSyntax&lt;/span&gt; = &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;() {
+         &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;org-string&quot;&gt;&quot;Hello world&quot;&lt;/span&gt;
  }
 
-<span class="org-keyword">const</span> <span class="org-variable-name">constSyntax</span> = <span class="org-keyword">function</span>() {
-         <span class="org-keyword">return</span> <span class="org-string">"Hello world"</span>
+&lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;constSyntax&lt;/span&gt; = &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;() {
+         &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;org-string&quot;&gt;&quot;Hello world&quot;&lt;/span&gt;
  }
 
 console.log(standarSyntax());
 console.log(variableSyntax());
-console.log(constSyntax());</pre>
-</div>
-</div>
-
-<div id="outline-container-org1f6b6c7" class="outline-3">
-<h3 id="org1f6b6c7">Types in JavaScript:</h3>
-<div class="outline-text-3" id="text-org1f6b6c7">
-<ul class="org-ul">
-<li>Basics types:
-<ul class="org-ul">
-<li><code>bool</code></li>
-<li><code>char/string</code></li>
-<li><code>number</code></li>
-<li><code>null</code></li>
-<li><code>undefined</code></li>
-<li><code>NaN</code></li>
-</ul></li>
-<li>Objects:
-<ul class="org-ul">
-<li><code>Strings</code></li>
-<li><code>Regex</code></li>
-<li><code>Object</code> (dictionary)</li>
-<li><code>Function</code></li>
-<li><code>Symbols</code></li>
-<li><code>Promise</code></li>
-</ul></li>
-</ul>
-</div>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+console.log(constSyntax());&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org96df6c3&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org96df6c3&quot;&gt;Types in JavaScript:&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org96df6c3&quot;&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;Basics types:
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;code&gt;boolean&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;string&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;number&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;null&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;undefined&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Symbols&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;li&gt;Objects:
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;code&gt;Strings&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Regex&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Object&lt;/code&gt; (dictionary)&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Function&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;Promise&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>

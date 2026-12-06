@@ -1,76 +1,87 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 5. Tutorial for DOM manipulation"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>04 JAVASCRIPT DOM ManipulationUI 2023-2024</title></head><body><header class="site-header"><h1>04 JAVASCRIPT DOM Manipulation</h1><p class="date">Date: October  2, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">
-<div id="outline-container-org1191238" class="outline-2">
-<h2 id="org1191238">JavaScript Document Object Model</h2>
-<div class="outline-text-2" id="text-org1191238">
-<p>
-The Document Object Model (DOM) is a model that represents XML or HTML documents
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 5. Tutorial for DOM manipulation"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>04 JAVASCRIPT DOM ManipulationUI 2023-2024</title></head><body><header class="site-header"><h1>04 JAVASCRIPT DOM Manipulation</h1>&lt;p class=&quot;date&quot;&gt;Date: October  2, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-orgcf270b4&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orgcf270b4&quot;&gt;JavaScript Document Object Model&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-orgcf270b4&quot;&gt;
+&lt;p&gt;
+The Document Object Model (DOM) is a programming interface that represents XML and HTML documents
 as tree structure, where each node in the tree is an object representing a part of the
 document.
-</p>
+&lt;/p&gt;
 
-<p>
-The DOM represents a logical tree where each node has its own methods, allowing
-programmers to manipulate the document&rsquo;s structure, style, or
-content. Additionally, events can be attached to any node within the tree.
-</p>
-</div>
+&lt;p&gt;
+The DOM provides methods and properties that allow programmers
+to access and manipulate the document&amp;rsquo;s structure, style and
+content. Event listeners can also be registered on nodes to
+respond to user interactions and other events.
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgc361838&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgc361838&quot;&gt;Browser environment&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orgc361838&quot;&gt;
+&lt;p&gt;
+JavaScript provides several objects through which programmers
+can interact with the browser and the document loaded into it.
+&lt;/p&gt;
 
-<div id="outline-container-orgea340b6" class="outline-3">
-<h3 id="orgea340b6">Parts of the DOM</h3>
-<div class="outline-text-3" id="text-orgea340b6">
-<p>
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;b&gt;WINDOW&lt;/b&gt;: The browser tab that a page is loaded into. We can access it with the
+&lt;code&gt;Window&lt;/code&gt; object. The Window object has its methods, like returning the
+window&amp;rsquo;s size, manipulating the document loaded, and storing data in the
+browser with different mechanisms.&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;NAVIGATOR&lt;/b&gt;: Represent the state and identity of the browser. JavaScript
+represents it with &lt;code&gt;navigator&lt;/code&gt;.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgccb70fb&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgccb70fb&quot;&gt;Parts of the DOM&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orgccb70fb&quot;&gt;
+&lt;p&gt;
 The DOM is composed by three main components
-</p>
+&lt;/p&gt;
 
-<ul class="org-ul">
-<li><b>WINDOW</b>: The browser tab that a page is loaded into. We can access it with the
-<code>Window</code> object. The Window object has its methods, like returning the
-window&rsquo;s size, manipulating the document loaded, and storing data in the
-browser with different mechanisms.</li>
-<li><b>NAVIGATOR</b>: Represent the state and identity of the browser. JavaScript
-represents it with <code>navigator</code>.</li>
-<li><b>DOCUMENT</b>, represented by the DOM. It is the actual page loaded. To access
-it, we use in JavaScript the <code>document</code> keyword.</li>
-</ul>
-</div>
-</div>
-
-<div id="outline-container-orgcb1ec0f" class="outline-3">
-<h3 id="orgcb1ec0f">DOM vs HTML</h3>
-<div class="outline-text-3" id="text-orgcb1ec0f">
-<p>
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;b&gt;DOCUMENT&lt;/b&gt;, represented the document loaded into the browser and provides an
+entry point to its &lt;b&gt;DOM&lt;/b&gt;. It is accessible through the &lt;code&gt;document&lt;/code&gt; object, which
+provides methods and properties for accessing and manipulating the document&amp;rsquo;s nodes.&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org4cfb298&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org4cfb298&quot;&gt;DOM vs HTML&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org4cfb298&quot;&gt;
+&lt;p&gt;
 Consider the following HTML example
-</p>
+&lt;/p&gt;
 
-<pre>&lt;<span class="org-keyword">!DOCTYPE</span> html&gt;
-&lt;<span class="org-function-name">html</span> <span class="org-variable-name">lang</span>=<span class="org-string">"es"</span>&gt;
-        &lt;<span class="org-function-name">head</span>&gt;
-                &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">charset</span>=<span class="org-string">"UTF-8"</span> /&gt;
-                &lt;<span class="org-function-name">title</span>&gt;<span class="org-underline"><span class="org-bold">DOM EXAMPLE</span></span>&lt;/<span class="org-function-name">title</span>&gt;
-        &lt;/<span class="org-function-name">head</span>&gt;
-        &lt;<span class="org-function-name">body</span>&gt;
-                &lt;<span class="org-function-name">section</span>&gt;
-                        &lt;<span class="org-function-name">h2</span>&gt;<span class="org-underline"><span class="org-bold-italic">my tittle</span></span>&lt;/<span class="org-function-name">h2</span>&gt;
-                        &lt;<span class="org-function-name">article</span>&gt;
-                                &lt;<span class="org-function-name">h3</span>&gt;<span class="org-underline"><span class="org-italic">My article title</span></span>&lt;/<span class="org-function-name">h3</span>&gt;
-                                &lt;<span class="org-function-name">p</span>&gt;lorem text&lt;/<span class="org-function-name">p</span>&gt;
-                        &lt;/<span class="org-function-name">article</span>&gt;
-                        &lt;<span class="org-function-name">article</span>&gt;
-                                &lt;<span class="org-function-name">h3</span>&gt;<span class="org-underline"><span class="org-italic">Other article</span></span>&lt;/<span class="org-function-name">h3</span>&gt;
-                                &lt;<span class="org-function-name">img</span> <span class="org-variable-name">src</span>=<span class="org-string">"myimg.png"</span> <span class="org-variable-name">alt</span>=<span class="org-string">"It isn't an image"</span> &gt;
-                                &lt;<span class="org-function-name">p</span>&gt;This text prevent you..&lt;<span class="org-function-name">a</span> <span class="org-variable-name">href</span>=<span class="org-string">"#"</span>&gt;dont move!&lt;/<span class="org-function-name">a</span>&gt; and continue&lt;/<span class="org-function-name">p</span>&gt;
-                        &lt;/<span class="org-function-name">article</span>&gt;
-                &lt;/<span class="org-function-name">section</span>&gt;
-        &lt;/<span class="org-function-name">body</span>&gt;
-&lt;/<span class="org-function-name">html</span>&gt;</pre>
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-keyword&quot;&gt;!DOCTYPE&lt;/span&gt; html&amp;gt;
+&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;lang&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;es&quot;&lt;/span&gt;&amp;gt;
+        &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+                &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;charset&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;UTF-8&quot;&lt;/span&gt; /&amp;gt;
+                &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-bold&quot;&gt;DOM EXAMPLE&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;
+        &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+        &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+                &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;section&lt;/span&gt;&amp;gt;
+                        &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;h2&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-bold-italic&quot;&gt;my tittle&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;h2&lt;/span&gt;&amp;gt;
+                        &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;article&lt;/span&gt;&amp;gt;
+                                &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;h3&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-italic&quot;&gt;My article title&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;h3&lt;/span&gt;&amp;gt;
+                                &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;lorem text&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;
+                        &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;article&lt;/span&gt;&amp;gt;
+                        &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;article&lt;/span&gt;&amp;gt;
+                                &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;h3&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-italic&quot;&gt;Other article&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;h3&lt;/span&gt;&amp;gt;
+                                &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;img&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;src&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;myimg.png&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;alt&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;It isn&apos;t an image&quot;&lt;/span&gt; &amp;gt;
+                                &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;This text prevent you..&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;a&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;href&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;#&quot;&lt;/span&gt;&amp;gt;dont move!&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;a&lt;/span&gt;&amp;gt; and continue&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;
+                        &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;article&lt;/span&gt;&amp;gt;
+                &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;section&lt;/span&gt;&amp;gt;
+        &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt;&amp;gt;&lt;/pre&gt;
 
-<pre class="example">
+&lt;pre class=&quot;example&quot; id=&quot;org7a93a92&quot;&gt;
 |
 |_DOCTYPE: html
 |_HTML
 | |_HEAD
-| | |_META charshet="UTF-8"
+| | |_META charshet=&quot;UTF-8&quot;
 | | |_title
 | | | |_#text:DOM EXAMPLE
 | |_BODY
@@ -85,88 +96,87 @@ Consider the following HTML example
 | | | |_ARTICLE
 | | | | |_H3
 | | | | | |_TEXT
-| | | | |_IMG src="myimg.png" alt="It is't an image"
+| | | | |_IMG src=&quot;myimg.png&quot; alt=&quot;It is&apos;t an image&quot;
 | | | | |_P
 | | | | | |_TEXT (1)
-| | | | | |_A href="#" 
+| | | | | |_A href=&quot;#&quot; 
 | | | | | | |_TEXT (a)
 | | | | | |_TEXT (2)
-</pre>
+&lt;/pre&gt;
 
-<p>
-In the case of the <code>P</code> with an anchor tag inside, the text nodes are
+&lt;p&gt;
+In the case of the &lt;code&gt;P&lt;/code&gt; with an anchor tag inside, the text nodes are
 recursive joined. This means, first, get the text (1), then get the text from the
 anchor tag (1.a), and finally are concatenating with text (2)
-</p>
-</div>
-</div>
-
-<div id="outline-container-orgf56d1aa" class="outline-3">
-<h3 id="orgf56d1aa">Access to node elements</h3>
-<div class="outline-text-3" id="text-orgf56d1aa">
-<p>
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgc769e76&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgc769e76&quot;&gt;Access to node elements&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orgc769e76&quot;&gt;
+&lt;p&gt;
 When you want to store or use an HTML element or a list of elements, you can use the
-document&rsquo;s method. As all nodes are instances of the document, they share some
+document&amp;rsquo;s method. As the document is an instance of a node, they share some
 properties and methods.
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">a</span> = document.querySelector(<span class="org-string">"a"</span>); <span class="org-comment-delimiter">//</span><span class="org-comment">return the first anchor tag</span>
-<span class="org-keyword">let</span> <span class="org-variable-name">p</span> = document.querySelectorAll(<span class="org-string">"p.danger"</span>); <span class="org-comment-delimiter">//</span><span class="org-comment">return all paragraph tags with a danger class</span>
-<span class="org-keyword">let</span> <span class="org-variable-name">main</span> = document.getElementById(<span class="org-string">"main"</span>); <span class="org-comment-delimiter">//</span><span class="org-comment">return the node with this id</span>
-<span class="org-keyword">let</span> <span class="org-variable-name">allP</span> = document.getElementsByTagName(<span class="org-string">"p"</span>); <span class="org-comment-delimiter">//</span><span class="org-comment">return all p group as HTMLCollection</span></pre>
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;a&lt;/span&gt; = document.querySelector(&lt;span class=&quot;org-string&quot;&gt;&quot;a&quot;&lt;/span&gt;); &lt;span class=&quot;org-comment-delimiter&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;return the first anchor tag
+&lt;/span&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;p&lt;/span&gt; = document.querySelectorAll(&lt;span class=&quot;org-string&quot;&gt;&quot;p.danger&quot;&lt;/span&gt;); &lt;span class=&quot;org-comment-delimiter&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;return all paragraph tags with a danger class
+&lt;/span&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;main&lt;/span&gt; = document.getElementById(&lt;span class=&quot;org-string&quot;&gt;&quot;main&quot;&lt;/span&gt;); &lt;span class=&quot;org-comment-delimiter&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;return the node with this id
+&lt;/span&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;allP&lt;/span&gt; = document.getElementsByTagName(&lt;span class=&quot;org-string&quot;&gt;&quot;p&quot;&lt;/span&gt;); &lt;span class=&quot;org-comment-delimiter&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;return all p group as HTMLCollection
+&lt;/span&gt;&lt;/pre&gt;
 
-<p>
+&lt;p&gt;
 You can also use a node to search within it using the same methods.
-</p>
-</div>
-</div>
-
-<div id="outline-container-orge6d209b" class="outline-3">
-<h3 id="orge6d209b">Add or remove nodes</h3>
-<div class="outline-text-3" id="text-orge6d209b">
-<p>
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orge595446&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orge595446&quot;&gt;Add or remove nodes&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orge595446&quot;&gt;
+&lt;p&gt;
 Sometimes, you need to add, remove, or move a node. We provides some methods to
 assist with these tasks.
-</p>
+&lt;/p&gt;
 
-<p>
-To create a new element, we use the method <code>createElement</code>. This method accepts
+&lt;p&gt;
+To create a new element, we use the method &lt;code&gt;createElement&lt;/code&gt;. This method accepts
 the name of the tag as parameter.
-</p>
+&lt;/p&gt;
 
-<p>
+&lt;p&gt;
 After you have created the new element, you need to insert it into the DOC.
 First, select the element where you want to insert and use some of the following methods:
-</p>
+&lt;/p&gt;
 
-<ul class="org-ul">
-<li><code>appendChild</code>,</li>
-<li><code>insertBefore</code></li>
-<li><code>insertAdjacentElement</code></li>
-<li><code>prepend</code></li>
-</ul>
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;code&gt;appendChild&lt;/code&gt;,&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;insertBefore&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;insertAdjacentElement&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;prepend&lt;/code&gt;&lt;/li&gt;
+&lt;/ul&gt;
 
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">newPara</span> = document.createElement(<span class="org-string">"p"</span>);
-<span class="org-comment-delimiter">// </span><span class="org-comment">block of code that manipulates the new paragraph</span>
-body.appendChild(newPara)</pre>
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;newPara&lt;/span&gt; = document.createElement(&lt;span class=&quot;org-string&quot;&gt;&quot;p&quot;&lt;/span&gt;);
+&lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;block of code that manipulates the new paragraph
+&lt;/span&gt;body.appendChild(newPara)&lt;/pre&gt;
 
-<p>
-<code>appendChild</code> will insert the node as a child of the element that calls the
- method. <code>insertBefore</code> needs a second parameter, which is the node that will be used as a
- reference, and <code>insertAdjacentElemsent</code> creates the element as a sibling of the
- current node. <code>prepend</code> inserts a set of nodes before the first element.
-</p>
+&lt;p&gt;
+&lt;code&gt;appendChild&lt;/code&gt; will insert the node as a child of the element that calls the
+ method. &lt;code&gt;insertBefore&lt;/code&gt; needs a second parameter, which is the node that will be used as a
+ reference, and &lt;code&gt;insertAdjacentElemsent&lt;/code&gt; creates the element as a sibling of the
+ current node. &lt;code&gt;prepend&lt;/code&gt; inserts a set of nodes before the first children.
+&lt;/p&gt;
 
-<p>
-To remove nodes, you can use <code>Node.remove</code> if you want to remove the current
-node or <code>Node.removeChild</code> if we want to delete some node inside the node that is
+&lt;p&gt;
+To remove nodes, you can use &lt;code&gt;Node.remove&lt;/code&gt; if you want to remove the current
+node or &lt;code&gt;Node.removeChild&lt;/code&gt; if we want to delete some node inside the node that is
 selected
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">a</span> = document.querySelector(<span class="org-string">"a"</span>); <span class="org-comment-delimiter">//</span><span class="org-comment">return the first anchor tag</span>
-body.remove() <span class="org-comment-delimiter">//</span><span class="org-comment">delete all body</span>
-body.removeChild(a) <span class="org-comment-delimiter">//</span><span class="org-comment">remove the previously selected anchor element</span></pre>
-</div>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;a&lt;/span&gt; = document.querySelector(&lt;span class=&quot;org-string&quot;&gt;&quot;a&quot;&lt;/span&gt;); &lt;span class=&quot;org-comment-delimiter&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;return the first anchor tag
+&lt;/span&gt;body.remove() &lt;span class=&quot;org-comment-delimiter&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;delete all body
+&lt;/span&gt;body.removeChild(a) &lt;span class=&quot;org-comment-delimiter&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;remove the previously selected anchor element&lt;/span&gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>

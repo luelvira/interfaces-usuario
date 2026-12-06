@@ -1,154 +1,146 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description=""/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>Week 3 - CSSUI 2023-2024</title></head><body><header class="site-header"><h1>Week 3 - CSS</h1><p class="date">Date: September 18, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="active">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post"><p>
-:HEADER-ARGS:html: :tangle w3/index.html
-:HEADER-ARGS:css: :tangle w3/css/style.css
-</p>
-
-<div id="outline-container-org77db9ff" class="outline-2">
-<h2 id="org77db9ff">Prepare the structure</h2>
-<div class="outline-text-2" id="text-org77db9ff">
-<p>
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description=""/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>Week 3 - CSSUI 2023-2024</title></head><body><header class="site-header"><h1>Week 3 - CSS</h1>&lt;p class=&quot;date&quot;&gt;Date: September 18, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="active">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-orgde20528&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orgde20528&quot;&gt;Prepare the structure&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-orgde20528&quot;&gt;
+&lt;p&gt;
 As always, first we prepare the folder structure.
-</p>
+&lt;/p&gt;
 
-<pre>mkdir -p w3/{css,js,media}
+&lt;pre&gt;mkdir -p w3/{css,js,media}
 mkdir -p w3/media/{img,video,fonts}
-<span class="org-builtin">cd</span> w3
+&lt;span class=&quot;org-builtin&quot;&gt;cd&lt;/span&gt; w3
 touch index.html
-touch css/style.css</pre>
+touch css/style.css&lt;/pre&gt;
 
 
-<p>
+&lt;p&gt;
 Then we can start with the skeleton of our html file
-</p>
+&lt;/p&gt;
 
-<pre>&lt;<span class="org-keyword">!DOCTYPE</span> html&gt;
-  &lt;<span class="org-function-name">html</span> <span class="org-variable-name">lang</span>=<span class="org-string">"en"</span>&gt;
-    &lt;<span class="org-function-name">head</span>&gt;
-      &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">charset</span>=<span class="org-string">"UTF-8"</span>&gt;
-      &lt;<span class="org-function-name">title</span>&gt;<span class="org-underline"><span class="org-bold">Week 3</span></span>&lt;/<span class="org-function-name">title</span>&gt;
-      &lt;<span class="org-function-name">link</span> <span class="org-variable-name">href</span>=<span class="org-string">"css/style.css"</span> <span class="org-variable-name">rel</span>=<span class="org-string">"stylesheet"</span>&gt;
-      &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">name</span>=<span class="org-string">"viewport"</span> <span class="org-variable-name">content</span>=<span class="org-string">"width=device-width, initial-scale=1"</span>&gt;
-    &lt;/<span class="org-function-name">head</span>&gt;
-    &lt;<span class="org-function-name">body</span>&gt;</pre>
-</div>
-</div>
-
-<div id="outline-container-org6d809eb" class="outline-2">
-<h2 id="org6d809eb">Pseudo-class</h2>
-<div class="outline-text-2" id="text-org6d809eb">
-<p>
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-keyword&quot;&gt;!DOCTYPE&lt;/span&gt; html&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;lang&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;en&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;charset&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;UTF-8&quot;&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-bold&quot;&gt;Week 3&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;link&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;href&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;css/style.css&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;rel&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;stylesheet&quot;&lt;/span&gt;&amp;gt;
+      &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;viewport&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;content&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;width=device-width, initial-scale=1&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org208b445&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org208b445&quot;&gt;Pseudo-class&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org208b445&quot;&gt;
+&lt;p&gt;
 In this example we use a paragraph which will change the color
-</p>
-<pre>&lt;<span class="org-function-name">p</span>&gt;The following words will change the color&lt;/<span class="org-function-name">p</span>&gt;
-&lt;<span class="org-function-name">button</span>&gt;Toggle full screen&lt;/<span class="org-function-name">button</span>&gt;</pre>
+&lt;/p&gt;
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;The following words will change the color&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;
+&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt;&amp;gt;Toggle full screen&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt;&amp;gt;&lt;/pre&gt;
 
-<pre><span class="org-css-selector">body </span>{
-  <span class="org-css-property">background-color</span>: <span class="custom-4">#ffeeee</span>;
-  <span class="org-css-property">font-size</span>: 16px; <span class="org-comment-delimiter">/*</span><span class="org-comment">Default font size </span><span class="org-comment-delimiter">*/</span>
-  <span class="org-css-property">font-family</span>: sans-serif;
+&lt;pre&gt;&lt;span class=&quot;org-css-selector&quot;&gt;body&lt;/span&gt; {
+  &lt;span class=&quot;org-css-property&quot;&gt;background-color&lt;/span&gt;: &lt;span class=&quot;custom-4&quot;&gt;#ffeeee&lt;/span&gt;;
+  &lt;span class=&quot;org-css-property&quot;&gt;font-size&lt;/span&gt;: 16px; &lt;span class=&quot;org-comment-delimiter&quot;&gt;/*&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;Default font size&lt;/span&gt;&lt;span class=&quot;org-comment-delimiter&quot;&gt; */&lt;/span&gt;
+  &lt;span class=&quot;org-css-property&quot;&gt;font-family&lt;/span&gt;: sans-serif;
 }
-<span class="org-css-selector">button </span>{
-  <span class="org-css-property">box-sizing</span>: content-box;
-  <span class="org-css-property">border-radius</span>: 0.2em;
-  <span class="org-css-property">color</span>: <span class="custom-3">white</span>;
-  <span class="org-css-property">background-color</span>: <span class="custom-2">#007bff</span>;
-  <span class="org-css-property">padding</span>: 1%;
-  <span class="org-css-property">border</span>: none;
-  <span class="org-css-property">cursor</span>: pointer;
+&lt;span class=&quot;org-css-selector&quot;&gt;button&lt;/span&gt; {
+  &lt;span class=&quot;org-css-property&quot;&gt;box-sizing&lt;/span&gt;: content-box;
+  &lt;span class=&quot;org-css-property&quot;&gt;border-radius&lt;/span&gt;: 0.2em;
+  &lt;span class=&quot;org-css-property&quot;&gt;color&lt;/span&gt;: &lt;span class=&quot;custom-3&quot;&gt;white&lt;/span&gt;;
+  &lt;span class=&quot;org-css-property&quot;&gt;background-color&lt;/span&gt;: &lt;span class=&quot;custom-2&quot;&gt;#007bff&lt;/span&gt;;
+  &lt;span class=&quot;org-css-property&quot;&gt;padding&lt;/span&gt;: 1%;
+  &lt;span class=&quot;org-css-property&quot;&gt;border&lt;/span&gt;: none;
+  &lt;span class=&quot;org-css-property&quot;&gt;cursor&lt;/span&gt;: pointer;
 }
-<span class="org-css-selector">p </span>{
-  <span class="org-css-property">font-size</span>: 2em;
-  <span class="org-css-property">color</span>: <span class="custom-1">black</span>;
+&lt;span class=&quot;org-css-selector&quot;&gt;p&lt;/span&gt; {
+  &lt;span class=&quot;org-css-property&quot;&gt;font-size&lt;/span&gt;: 2em;
+  &lt;span class=&quot;org-css-property&quot;&gt;color&lt;/span&gt;: &lt;span class=&quot;custom-1&quot;&gt;black&lt;/span&gt;;
 }
-<span class="org-css-property">p</span>:fullscreen {
-  <span class="org-css-property">color</span>: <span class="custom">#55a0ff</span>; 
-}</pre>
+&lt;span class=&quot;org-css-property&quot;&gt;p&lt;/span&gt;:fullscreen {
+  &lt;span class=&quot;org-css-property&quot;&gt;color&lt;/span&gt;: &lt;span class=&quot;custom&quot;&gt;#55a0ff&lt;/span&gt;; 
+}&lt;/pre&gt;
 
-<p>
-This code only works in server with <code>https</code> or localhost, because the browser
+&lt;p&gt;
+This code only works in server with &lt;code&gt;https&lt;/code&gt; or localhost, because the browser
 consider localhost a secure site.
-</p>
+&lt;/p&gt;
 
-<p>
-<code>Disclaimer</code> You can ignore this part. It is used only for enabling the example
-</p>
+&lt;p&gt;
+&lt;code&gt;Disclaimer&lt;/code&gt; You can ignore this part. It is used only for enabling the example
+&lt;/p&gt;
 
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">button</span> = document.querySelector(<span class="org-string">"button"</span>);
- <span class="org-keyword">let</span> <span class="org-variable-name">paragraph</span> = document.querySelector(<span class="org-string">"p"</span>);
- button.addEventListener(<span class="org-string">"click"</span>, () =&gt; {
-!document.fullScreen &amp;&amp; paragraph.requestFullscreen() || document.exitFullscreen();
- });</pre>
-</div>
-
-<div id="outline-container-org459e98d" class="outline-3">
-<h3 id="org459e98d">Status selectors</h3>
-<div class="outline-text-3" id="text-org459e98d">
-<p>
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;button&lt;/span&gt; = document.querySelector(&lt;span class=&quot;org-string&quot;&gt;&quot;button&quot;&lt;/span&gt;);
+ &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;paragraph&lt;/span&gt; = document.querySelector(&lt;span class=&quot;org-string&quot;&gt;&quot;p&quot;&lt;/span&gt;);
+ button.addEventListener(&lt;span class=&quot;org-string&quot;&gt;&quot;click&quot;&lt;/span&gt;, () =&amp;gt; {
+!document.fullScreen &amp;amp;&amp;amp; paragraph.requestFullscreen() || document.exitFullscreen();
+ });&lt;/pre&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org38348b1&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org38348b1&quot;&gt;Status selectors&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org38348b1&quot;&gt;
+&lt;p&gt;
 The status selectors are used to select elements based on the state of the
 element. In this case, we will change the color of the button when it is
 disabled.
-</p>
+&lt;/p&gt;
 
-<pre>&lt;<span class="org-function-name">button</span> <span class="org-variable-name">disabled</span>=<span class="org-string">"true"</span>&gt;Disable&lt;/<span class="org-function-name">button</span>&gt;</pre>
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;disabled&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;true&quot;&lt;/span&gt;&amp;gt;Disable&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt;&amp;gt;&lt;/pre&gt;
 
-<pre><span class="org-css-selector">button:disabled </span>{
-  <span class="org-css-property">color</span>: <span class="custom">red</span>;
-}</pre>
-</div>
-</div>
-
-<div id="outline-container-orgee83e19" class="outline-3">
-<h3 id="orgee83e19">Action pseudo-class</h3>
-<div class="outline-text-3" id="text-orgee83e19">
-<p>
+&lt;pre&gt;&lt;span class=&quot;org-css-selector&quot;&gt;button:disabled&lt;/span&gt; {
+  &lt;span class=&quot;org-css-property&quot;&gt;color&lt;/span&gt;: &lt;span class=&quot;custom&quot;&gt;red&lt;/span&gt;;
+}&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org4f8f5f8&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org4f8f5f8&quot;&gt;Action pseudo-class&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org4f8f5f8&quot;&gt;
+&lt;p&gt;
 The action pseudo-class is used to select and style elements that are the target
 of and action of the user.
-</p>
+&lt;/p&gt;
 
-<pre>&lt;<span class="org-function-name">button</span> <span class="org-variable-name">id</span>=<span class="org-string">"hover-button"</span>&gt;Hover over me&lt;/<span class="org-function-name">button</span>&gt;</pre>
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;id&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;hover-button&quot;&lt;/span&gt;&amp;gt;Hover over me&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt;&amp;gt;&lt;/pre&gt;
 
-<p>
+&lt;p&gt;
 With the following CSS we apply three states to the last button. The normal
 state has a default shadow outside it. The second state, when we pass the mouse
 over the button, it will lost the shadow and while we push it, the button get a
 inner shadow.
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-css-selector">#hover-button </span>{
-    <span class="org-css-property">display</span>: block;
-  <span class="org-css-property">box-shadow</span>: 2px 2px 2px 2px <span class="custom-1">#888888</span>, inset 0px 0px 0px <span class="custom-1">#888888</span>;
-  <span class="org-css-property">margin</span>: 2% 0%;
-  <span class="org-css-property">transition-property</span>: box-shadow;
-  <span class="org-css-property">transition-duration</span>: 0.5s;
+&lt;pre&gt;&lt;span class=&quot;org-css-selector&quot;&gt;#hover-button&lt;/span&gt; {
+    &lt;span class=&quot;org-css-property&quot;&gt;display&lt;/span&gt;: block;
+  &lt;span class=&quot;org-css-property&quot;&gt;box-shadow&lt;/span&gt;: 2px 2px 2px 2px &lt;span class=&quot;custom-1&quot;&gt;#888888&lt;/span&gt;, inset 0px 0px 0px &lt;span class=&quot;custom-1&quot;&gt;#888888&lt;/span&gt;;
+  &lt;span class=&quot;org-css-property&quot;&gt;margin&lt;/span&gt;: 2% 0%;
+  &lt;span class=&quot;org-css-property&quot;&gt;transition-property&lt;/span&gt;: box-shadow;
+  &lt;span class=&quot;org-css-property&quot;&gt;transition-duration&lt;/span&gt;: 0.5s;
 }
-<span class="org-css-selector">#hover-button:active </span>{<span class="org-css-property">box-shadow</span>: 0px 0px 0px <span class="custom-1">#888888</span>, inset 4px 4px 5px <span class="custom">#ffffff</span>;}
-<span class="org-css-selector">#hover-button:hover </span>{<span class="org-css-property">box-shadow</span>: 0px 0px 0px <span class="custom-1">#888888</span>, inset 0px 0px 0px <span class="custom">#ffffff</span>;}</pre>
+&lt;span class=&quot;org-css-selector&quot;&gt;#hover-button:active&lt;/span&gt; {&lt;span class=&quot;org-css-property&quot;&gt;box-shadow&lt;/span&gt;: 0px 0px 0px &lt;span class=&quot;custom-1&quot;&gt;#888888&lt;/span&gt;, inset 4px 4px 5px &lt;span class=&quot;custom&quot;&gt;#ffffff&lt;/span&gt;;}
+&lt;span class=&quot;org-css-selector&quot;&gt;#hover-button:hover&lt;/span&gt; {&lt;span class=&quot;org-css-property&quot;&gt;box-shadow&lt;/span&gt;: 0px 0px 0px &lt;span class=&quot;custom-1&quot;&gt;#888888&lt;/span&gt;, inset 0px 0px 0px &lt;span class=&quot;custom&quot;&gt;#ffffff&lt;/span&gt;;}&lt;/pre&gt;
 
-<p>
+&lt;p&gt;
 And the end of the file
-</p>
-</div>
-</div>
-</div>
-<div id="outline-container-orgfb7ae1e" class="outline-2">
-<h2 id="orgfb7ae1e">EOF</h2>
-<div class="outline-text-2" id="text-orgfb7ae1e">
-<pre>&lt;<span class="org-function-name">script</span> <span class="org-variable-name">src</span>=<span class="org-string">"js/main.js"</span>&gt;&lt;/<span class="org-function-name">script</span>&gt;
-&lt;/<span class="org-function-name">body</span>&gt;
-&lt;/<span class="org-function-name">html</span>&gt;</pre>
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orga15088c&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orga15088c&quot;&gt;EOF&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-orga15088c&quot;&gt;
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;src&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;js/main.js&quot;&lt;/span&gt;&amp;gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt;&amp;gt;&lt;/pre&gt;
 
-<hr />
-<p>
+&lt;hr /&gt;
+&lt;p&gt;
 The resulting code can be found in:
-</p>
-<ul class="org-ul">
-<li><a href="https://github.com/luelvira/interfaces-usuario/blob/44a95126a535d063b6ed5962b7ff8e25d1c0371a/content/practice/w3/index.html">index.html</a></li>
-<li><a href="https://github.com/luelvira/interfaces-usuario/blob/44a95126a535d063b6ed5962b7ff8e25d1c0371a/content/practice/w3/css/style.css">style.css</a></li>
-</ul>
-<p>
--<a href="https://github.com/luelvira/interfaces-usuario/blob/44a95126a535d063b6ed5962b7ff8e25d1c0371a/content/practice/w3/js/main.js">main.js</a> 
-</p>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+&lt;/p&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/luelvira/interfaces-usuario/blob/44a95126a535d063b6ed5962b7ff8e25d1c0371a/content/practice/w3/index.html&quot;&gt;index.html&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://github.com/luelvira/interfaces-usuario/blob/44a95126a535d063b6ed5962b7ff8e25d1c0371a/content/practice/w3/css/style.css&quot;&gt;style.css&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;
+-&lt;a href=&quot;https://github.com/luelvira/interfaces-usuario/blob/44a95126a535d063b6ed5962b7ff8e25d1c0371a/content/practice/w3/js/main.js&quot;&gt;main.js&lt;/a&gt; 
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>

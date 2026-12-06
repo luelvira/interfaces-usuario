@@ -1,92 +1,89 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 5. A short instroduction to js"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>04  JAVASCRIPT INTRODUCTIONUI 2023-2024</title></head><body><header class="site-header"><h1>04  JAVASCRIPT INTRODUCTION</h1><p class="date">Date: October  2, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">
-<div id="outline-container-orga7dfdc9" class="outline-2">
-<h2 id="orga7dfdc9">What is JavaScript</h2>
-<div class="outline-text-2" id="text-orga7dfdc9">
-</div>
-<div id="outline-container-orge23c5a3" class="outline-3">
-<h3 id="orge23c5a3">History</h3>
-<div class="outline-text-3" id="text-orge23c5a3">
-<p>
-JavaScript, a scripting programming language, was originally created by <b>Brendam
-Eich</b> in just 10 days. It plays a fundamental role in the technologies of the <a href="../01-introduction.html">WWW</a>. In 2022,
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 5. A short instroduction to js"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>04  JAVASCRIPT INTRODUCTIONUI 2023-2024</title></head><body><header class="site-header"><h1>04  JAVASCRIPT INTRODUCTION</h1>&lt;p class=&quot;date&quot;&gt;Date: October  2, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-org38a699c&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org38a699c&quot;&gt;What is JavaScript&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org38a699c&quot;&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org013cc39&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org013cc39&quot;&gt;History&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org013cc39&quot;&gt;
+&lt;p&gt;
+JavaScript, a scripting programming language, was originally created by &lt;b&gt;Brendam
+Eich&lt;/b&gt; in just 10 days. It plays a fundamental role in the technologies of the &lt;a href=&quot;../01-introduction.html&quot;&gt;WWW&lt;/a&gt;. In 2022,
 98% of websites use JavaScript. It is a high-level (just-in-time compiled)
 language. JavaScript conforms the EcmaScript standards.
-</p>
-</div>
-</div>
-
-<div id="outline-container-orgac31eb8" class="outline-3">
-<h3 id="orgac31eb8">Characteristics</h3>
-<div class="outline-text-3" id="text-orgac31eb8">
-<p>
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org0810bf0&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org0810bf0&quot;&gt;Characteristics&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org0810bf0&quot;&gt;
+&lt;p&gt;
 Some of the most relevant characteristics of the language are:
-</p>
-<ol class="org-ol">
-<li>Dynamic and weakly typing</li>
-<li>prototype-bases object orientation</li>
-<li>First class functions</li>
-</ol>
+&lt;/p&gt;
+&lt;ol class=&quot;org-ol&quot;&gt;
+&lt;li&gt;Dynamic and weakly typing&lt;/li&gt;
+&lt;li&gt;prototype-bases object orientation&lt;/li&gt;
+&lt;li&gt;First class functions&lt;/li&gt;
+&lt;/ol&gt;
 
-<p>
+&lt;p&gt;
 Moreover, JavaScript is versatile in terms of programming paradigms. It can be
 used in various styles:
-</p>
-<ol class="org-ol">
-<li>Event-driven</li>
-<li>functional</li>
-<li>Imperative</li>
-<li>Programming Object-Oriented (more or less)</li>
-<li>Prototype-based programming</li>
-</ol>
+&lt;/p&gt;
+&lt;ol class=&quot;org-ol&quot;&gt;
+&lt;li&gt;Event-driven&lt;/li&gt;
+&lt;li&gt;functional&lt;/li&gt;
+&lt;li&gt;Imperative&lt;/li&gt;
+&lt;li&gt;Programming Object-Oriented (more or less)&lt;/li&gt;
+&lt;li&gt;Prototype-based programming&lt;/li&gt;
+&lt;/ol&gt;
 
-<p>
-<b>IMPORTANT</b>
-JavaScript doesn&rsquo;t support I/O operations by itself. It requires the runtime
+&lt;p&gt;
+&lt;b&gt;IMPORTANT&lt;/b&gt;
+JavaScript doesn&amp;rsquo;t support I/O operations by itself. It requires the runtime
 system provide this functionality.
-</p>
-</div>
-</div>
-
-<div id="outline-container-orgaa10014" class="outline-3">
-<h3 id="orgaa10014">Other uses</h3>
-<div class="outline-text-3" id="text-orgaa10014">
-<p>
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org841222f&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org841222f&quot;&gt;Other uses&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org841222f&quot;&gt;
+&lt;p&gt;
 JavaScript has application in diverse domains:
-</p>
+&lt;/p&gt;
 
-<ol class="org-ol">
-<li><b>Web Browser</b></li>
-<li><b>Server side</b> (node.js, bun.sh, deno)</li>
-<li><b>Multi-plataform</b> JavaScript is employed in building desktop and mobile
+&lt;ol class=&quot;org-ol&quot;&gt;
+&lt;li&gt;&lt;b&gt;Web Browser&lt;/b&gt;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Server side&lt;/b&gt; (node.js, bun.sh, deno)&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Multi-plataform&lt;/b&gt; JavaScript is employed in building desktop and mobile
 applications with frameworks such:
-<ul class="org-ul">
-<li>Desktop:
-<ul class="org-ul">
-<li>Electron</li>
-</ul></li>
-<li>Mobile:
-<ul class="org-ul">
-<li>Cordoba/ionic</li>
-<li>React Native</li>
-</ul></li>
-</ul></li>
-<li>Specific desktop applications:
-<ul class="org-ul">
-<li>Gnome-shell</li>
-<li>Some LSP (language server protocol)</li>
-</ul></li>
-</ol>
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;Desktop:
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;Electron&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;li&gt;Mobile:
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;Cordoba/ionic&lt;/li&gt;
+&lt;li&gt;React Native&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;li&gt;Specific desktop applications:
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;Gnome-shell&lt;/li&gt;
+&lt;li&gt;Some LSP (language server protocol)&lt;/li&gt;
+&lt;/ul&gt;&lt;/li&gt;
+&lt;/ol&gt;
 
-<hr />
-<p>
+&lt;hr /&gt;
+&lt;p&gt;
 Reference links:
-</p>
-<ul class="org-ul">
-<li><a href="https://en.wikipedia.org/wiki/JavaScript">Wikipedia JavaScript</a></li>
-<li><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript">mdn JavaScript</a></li>
-</ul>
-</div>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+&lt;/p&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;a href=&quot;https://en.wikipedia.org/wiki/JavaScript&quot;&gt;Wikipedia JavaScript&lt;/a&gt;&lt;/li&gt;
+&lt;li&gt;&lt;a href=&quot;https://developer.mozilla.org/en-US/docs/Web/JavaScript&quot;&gt;mdn JavaScript&lt;/a&gt;&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>

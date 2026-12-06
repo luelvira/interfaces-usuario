@@ -1,275 +1,256 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description=""/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>Session 6 and 7UI 2023-2024</title></head><body><header class="site-header"><h1>Session 6 and 7</h1><p class="date">Date: October 16, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="active">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post"><p>
-:HEADER-ARGS:html: :tangle w06/index.html
-:HEADER-ARGS:css: :tangle w06/css/style.css
-:HEADER-ARGS:js: :tangle w06/js/main.js
-</p>
-<div id="outline-container-orgbf11396" class="outline-2">
-<h2 id="orgbf11396">Prepare the environment</h2>
-<div class="outline-text-2" id="text-orgbf11396">
-<p>
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description=""/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>Session 6 and 7UI 2023-2024</title></head><body><header class="site-header"><h1>Session 6 and 7</h1>&lt;p class=&quot;date&quot;&gt;Date: October 16, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="active">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-org2430ab4&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org2430ab4&quot;&gt;Prepare the environment&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org2430ab4&quot;&gt;
+&lt;p&gt;
 As always, we create all the essential files
-</p>
-<pre>mkdir -p w06/{css,js}
+&lt;/p&gt;
+&lt;pre&gt;mkdir -p w06/{css,js}
 touch w06/index.html
-touch w06/js/main.js</pre>
-</div>
-</div>
-
-<div id="outline-container-org8641b3a" class="outline-2">
-<h2 id="org8641b3a">Create the template</h2>
-<div class="outline-text-2" id="text-org8641b3a">
-<pre>&lt;<span class="org-keyword">!DOCTYPE</span> html&gt;
-&lt;<span class="org-function-name">html</span> <span class="org-variable-name">lang</span>=<span class="org-string">"en"</span>&gt;
-  &lt;<span class="org-function-name">head</span>&gt;
-    &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">charset</span>=<span class="org-string">"UTF-8"</span>/&gt;
-    &lt;<span class="org-function-name">title</span>&gt;<span class="org-underline"><span class="org-bold">Document</span></span>&lt;/<span class="org-function-name">title</span>&gt;
-    &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">name</span>=<span class="org-string">"viewport"</span> <span class="org-variable-name">content</span>=<span class="org-string">"width=device-width, initial-scale=1.0"</span>&gt;
-    &lt;<span class="org-function-name">link</span> <span class="org-variable-name">rel</span>=<span class="org-string">"stylesheet"</span> <span class="org-variable-name">href</span>=<span class="org-string">"css/style.css"</span> <span class="org-variable-name">type</span>=<span class="org-string">"text/css"</span> <span class="org-variable-name">media</span>=<span class="org-string">"screen"</span>&gt;
-  &lt;/<span class="org-function-name">head</span>&gt;
-  &lt;<span class="org-function-name">body</span>&gt;</pre>
-</div>
-
-<div id="outline-container-org49fba42" class="outline-3">
-<h3 id="org49fba42">Insert the javascript file</h3>
-<div class="outline-text-3" id="text-org49fba42">
-<p>
+touch w06/js/main.js&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgdaf59c7&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orgdaf59c7&quot;&gt;Create the template&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-orgdaf59c7&quot;&gt;
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-keyword&quot;&gt;!DOCTYPE&lt;/span&gt; html&amp;gt;
+&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;lang&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;en&quot;&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;charset&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;UTF-8&quot;&lt;/span&gt;/&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-bold&quot;&gt;Document&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;viewport&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;content&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;width=device-width, initial-scale=1.0&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;link&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;rel&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;stylesheet&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;href&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;css/style.css&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;type&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;text/css&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;media&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;screen&quot;&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgb1eb646&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgb1eb646&quot;&gt;Insert the javascript file&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orgb1eb646&quot;&gt;
+&lt;p&gt;
 We add the js file at the end of the body in order of get available all the DOM
 elements
-</p>
+&lt;/p&gt;
 
-<pre>&lt;<span class="org-function-name">script</span> <span class="org-variable-name">src</span>=<span class="org-string">"js/main.js"</span>&gt;&lt;/<span class="org-function-name">script</span>&gt;
-&lt;/<span class="org-function-name">body</span>&gt;
-&lt;/<span class="org-function-name">html</span>&gt;</pre>
-</div>
-</div>
-</div>
-
-<div id="outline-container-orgc323e2c" class="outline-2">
-<h2 id="orgc323e2c">Working with the storage of the browser</h2>
-<div class="outline-text-2" id="text-orgc323e2c">
-</div>
-<div id="outline-container-orgac0dd3a" class="outline-3">
-<h3 id="orgac0dd3a">localStorage/sessionStorage vs Cookies</h3>
-<div class="outline-text-3" id="text-orgac0dd3a">
-<p>
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;src&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;js/main.js&quot;&lt;/span&gt;&amp;gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt;&amp;gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org97d88f4&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org97d88f4&quot;&gt;Working with the storage of the browser&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org97d88f4&quot;&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgeebe8dd&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgeebe8dd&quot;&gt;localStorage/sessionStorage vs Cookies&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orgeebe8dd&quot;&gt;
+&lt;p&gt;
 Both are data that the user browser stores for some time so we can access them
 in other sessions. The data are shared in all the pages within the same domain
-</p>
-</div>
-
-<div id="outline-container-org685af6e" class="outline-4">
-<h4 id="org685af6e">localStorage/sessionStorage</h4>
-<div class="outline-text-4" id="text-org685af6e">
-<p>
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org532d302&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;org532d302&quot;&gt;localStorage/sessionStorage&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-org532d302&quot;&gt;
+&lt;p&gt;
 The localStorage is a data structure on the browser that allows us to store some
 text as key-value. This structure offers the following methods
-</p>
+&lt;/p&gt;
 
-<ul class="org-ul">
-<li><code>localStorage.getItem(key)</code>: If the key exists, return the value
-associated. Otherwise, return <code>undefined</code>.</li>
-<li><code>localStorage.setItem(key, value)</code>: Append a new key with the value
-associated. If this key, already exists, replace it.</li>
-<li><code>localStorage.removeItem(key)</code>: This method removes the item associated with the key passed.</li>
-<li><code>localStorage.clear()</code>: Remove all the values stored</li>
-</ul>
-</div>
-</div>
-
-<div id="outline-container-org29a403a" class="outline-4">
-<h4 id="org29a403a">Cookies</h4>
-<div class="outline-text-4" id="text-org29a403a">
-<p>
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;code&gt;localStorage.getItem(key)&lt;/code&gt;: If the key exists, return the value
+associated. Otherwise, return &lt;code&gt;undefined&lt;/code&gt;.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;localStorage.setItem(key, value)&lt;/code&gt;: Append a new key with the value
+associated. If this key, already exists, replace it.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;localStorage.removeItem(key)&lt;/code&gt;: This method removes the item associated with the key passed.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;localStorage.clear()&lt;/code&gt;: Remove all the values stored&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org93934f9&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;org93934f9&quot;&gt;Cookies&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-org93934f9&quot;&gt;
+&lt;p&gt;
 The cookies are a string stored in the browser. To access it, we use the
-<code>document.cookie</code> property. This string is stored as a key-value, separated by a
+&lt;code&gt;document.cookie&lt;/code&gt; property. This string is stored as a key-value, separated by a
 ~; ~ string. This separator works also for the properties of the cookies.
-</p>
+&lt;/p&gt;
 
-<p>
-Example from <a href="https://www.w3schools.com/js/js_cookies.asp">w3school js cookies</a>
-</p>
-<pre class="example">
-document.cookie = "username=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;";
-</pre>
-</div>
-</div>
-
-<div id="outline-container-org6d6db1c" class="outline-4">
-<h4 id="org6d6db1c">Implement the API of the localStorage for the cookies</h4>
-<div class="outline-text-4" id="text-org6d6db1c">
-<p>
+&lt;p&gt;
+Example from &lt;a href=&quot;https://www.w3schools.com/js/js_cookies.asp&quot;&gt;w3school js cookies&lt;/a&gt;
+&lt;/p&gt;
+&lt;pre class=&quot;example&quot; id=&quot;org5d95d83&quot;&gt;
+document.cookie = &quot;username=; expires=Thu, 01 Jan 1970 00:00:00 UTC; path=/;&quot;;
+&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org7d50794&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;org7d50794&quot;&gt;Implement the API of the localStorage for the cookies&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-org7d50794&quot;&gt;
+&lt;p&gt;
 We have viewed two approaches to create an Object available to do it. (one
 different in each group). With the Object notation, we saw how to create an
 Object, define its properties, and access them. This method is more clean if we
 only need an instance, like in this case. However, the function notation allows
 us to describe the process more clearly.
-</p>
-</div>
-
-
-<div id="outline-container-orgf791960" class="outline-5">
-<h5 id="orgf791960">Function process</h5>
-<div class="outline-text-5" id="text-orgf791960">
-<p>
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org8735243&quot; class=&quot;outline-5&quot;&gt;
+&lt;h5 id=&quot;org8735243&quot;&gt;Function process&lt;/h5&gt;
+&lt;div class=&quot;outline-text-5&quot; id=&quot;text-org8735243&quot;&gt;
+&lt;p&gt;
 In this example, we use a function as a constructor. To do it, when we call to
-it, we have to add the <code>new</code> keyword before the function name.
-</p>
+it, we have to add the &lt;code&gt;new&lt;/code&gt; keyword before the function name.
+&lt;/p&gt;
 
-<pre><span class="org-keyword">function</span> <span class="org-function-name">MyLocalStorage</span>() {
-    <span class="org-constant">this</span>.myStorage = {};
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt; &lt;span class=&quot;org-function-name&quot;&gt;MyLocalStorage&lt;/span&gt;() {
+    &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.myStorage = {};
 };
-<span class="org-keyword">let</span> <span class="org-variable-name">myLocalStorage</span> = <span class="org-keyword">new</span> <span class="org-type">MyLocalStorage</span>();</pre>
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;myLocalStorage&lt;/span&gt; = &lt;span class=&quot;org-keyword&quot;&gt;new&lt;/span&gt; &lt;span class=&quot;org-type&quot;&gt;MyLocalStorage&lt;/span&gt;();&lt;/pre&gt;
 
-<p>
+&lt;p&gt;
 Now we add the four methods with the prototype syntax. The first method we add
 is the get item. This method checks if it has the key stored in an auxiliary
 data structure. Otherwise, update this structure with the cookies and check
 again if the key exists. If not, return the default value.
-</p>
-</div>
-
-<ul class="org-ul">
-<li><a id="orge9c75e4"></a>Get Item<br />
-<div class="outline-text-6" id="text-orge9c75e4">
-<p>
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;ul class=&quot;org-ul&quot;&gt;
+&lt;li&gt;&lt;a id=&quot;orgd9cc3ee&quot;&gt;&lt;/a&gt;Get Item&lt;br /&gt;
+&lt;div class=&quot;outline-text-6&quot; id=&quot;text-orgd9cc3ee&quot;&gt;
+&lt;p&gt;
 The process to convert the string into and key-value hashmap is the following:
-</p>
-<ol class="org-ol">
-<li>First, convert the string into an Array with the split method</li>
-<li>Second, convert the Array into a matrix with dimensions Nx2. This matrix has
-the key value tuple in each row.</li>
-<li>Finally, Convert the matrix into an Object with the <code>Object.fromEntries</code> method</li>
-</ol>
+&lt;/p&gt;
+&lt;ol class=&quot;org-ol&quot;&gt;
+&lt;li&gt;First, convert the string into an Array with the split method&lt;/li&gt;
+&lt;li&gt;Second, convert the Array into a matrix with dimensions Nx2. This matrix has
+the key value tuple in each row.&lt;/li&gt;
+&lt;li&gt;Finally, Convert the matrix into an Object with the &lt;code&gt;Object.fromEntries&lt;/code&gt; method&lt;/li&gt;
+&lt;/ol&gt;
 
 
-<pre>MyLocalStorage.<span class="org-constant">prototype</span>.getItem = <span class="org-keyword">function</span>(<span class="org-variable-name">key</span>, <span class="org-variable-name">defaultValue</span>) {
-    <span class="org-comment-delimiter">// </span><span class="org-comment">Check if we have the item</span>
-    <span class="org-keyword">if</span> (<span class="org-constant">this</span>.myStorage[key]) <span class="org-keyword">return</span> <span class="org-constant">this</span>.myStorage[key];
-    <span class="org-constant">this</span>.myStorage = Object.fromEntries(
-        document.cookie.split(<span class="org-string">"; "</span>) <span class="org-comment-delimiter">// </span><span class="org-comment">return the first array</span>
-            .map(cookie =&gt; cookie.split(<span class="org-string">"="</span>)) <span class="org-comment-delimiter">// </span><span class="org-comment">convert the array into the matrix</span>
-        );
-    <span class="org-keyword">return</span> <span class="org-constant">this</span>.myStorage[key] || defaultValue;
-};</pre>
-</div>
-</li>
-
-<li><a id="org798573a"></a>Set item<br />
-<div class="outline-text-6" id="text-org798573a">
-<p>
+&lt;pre&gt;MyLocalStorage.&lt;span class=&quot;org-constant&quot;&gt;prototype&lt;/span&gt;.getItem = &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;key&lt;/span&gt;, &lt;span class=&quot;org-variable-name&quot;&gt;defaultValue&lt;/span&gt;) {
+    &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;Check if we have the item
+&lt;/span&gt;    &lt;span class=&quot;org-keyword&quot;&gt;if&lt;/span&gt; (&lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.myStorage[key]) &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.myStorage[key];
+    &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.myStorage = Object.fromEntries(
+        document.cookie.split(&lt;span class=&quot;org-string&quot;&gt;&quot;; &quot;&lt;/span&gt;) &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;return the first array
+&lt;/span&gt;            .map(cookie =&amp;gt; cookie.split(&lt;span class=&quot;org-string&quot;&gt;&quot;=&quot;&lt;/span&gt;)) &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;convert the array into the matrix
+&lt;/span&gt;        );
+    &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.myStorage[key] || defaultValue;
+};&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a id=&quot;org7eb47a7&quot;&gt;&lt;/a&gt;Set item&lt;br /&gt;
+&lt;div class=&quot;outline-text-6&quot; id=&quot;text-org7eb47a7&quot;&gt;
+&lt;p&gt;
 To add a new Item, we append it to our data structure and create the respective
 cookie
-</p>
+&lt;/p&gt;
 
-<pre>MyLocalStorage.<span class="org-constant">prototype</span>.setItem = <span class="org-keyword">function</span>(<span class="org-variable-name">key</span>, <span class="org-variable-name">value</span>) {
-      <span class="org-constant">this</span>.myStorage[key] = value;
-      document.cookie = <span class="org-string">`${key}=${value}`</span>;
-};</pre>
-</div>
-</li>
-
-<li><a id="orgf08d94c"></a>Remove item<br />
-<div class="outline-text-6" id="text-orgf08d94c">
-<p>
+&lt;pre&gt;MyLocalStorage.&lt;span class=&quot;org-constant&quot;&gt;prototype&lt;/span&gt;.setItem = &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;key&lt;/span&gt;, &lt;span class=&quot;org-variable-name&quot;&gt;value&lt;/span&gt;) {
+        &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.myStorage[key] = value;
+        document.cookie = &lt;span class=&quot;org-string&quot;&gt;`${key}=${value}`&lt;/span&gt;;
+};&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a id=&quot;org4cb491a&quot;&gt;&lt;/a&gt;Remove item&lt;br /&gt;
+&lt;div class=&quot;outline-text-6&quot; id=&quot;text-org4cb491a&quot;&gt;
+&lt;p&gt;
 To remove a cookie we need to set the expiration date to a moment before the
 current one. I used to create a Date instance and set the timestamp to 0
-</p>
+&lt;/p&gt;
 
-<pre>MyLocalStorage.<span class="org-constant">prototype</span>.removeItem = <span class="org-keyword">function</span>(<span class="org-variable-name">key</span>) {
-    <span class="org-keyword">let</span> <span class="org-variable-name">date</span> = <span class="org-keyword">new</span> <span class="org-type">Date</span>(0);
+&lt;pre&gt;MyLocalStorage.&lt;span class=&quot;org-constant&quot;&gt;prototype&lt;/span&gt;.removeItem = &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;key&lt;/span&gt;) {
+    &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;date&lt;/span&gt; = &lt;span class=&quot;org-keyword&quot;&gt;new&lt;/span&gt; &lt;span class=&quot;org-type&quot;&gt;Date&lt;/span&gt;(0);
     date = date.toUTCString();
-      document.cookie = <span class="org-string">`${key}=null;expires=${date}`</span>;
-      <span class="org-keyword">delete</span> myLocalStorage[key];
-};</pre>
-</div>
-</li>
+        document.cookie = &lt;span class=&quot;org-string&quot;&gt;`${key}=null;expires=${date}`&lt;/span&gt;;
+        &lt;span class=&quot;org-keyword&quot;&gt;delete&lt;/span&gt; myLocalStorage[key];
+};&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a id=&quot;org72c9c8d&quot;&gt;&lt;/a&gt;Clear&lt;br /&gt;
+&lt;div class=&quot;outline-text-6&quot; id=&quot;text-org72c9c8d&quot;&gt;
+&lt;p&gt;
+To remove all the elements, we can iter over our Object and call the &lt;code&gt;removeItem&lt;/code&gt; method
+&lt;/p&gt;
 
-<li><a id="org34b69e4"></a>Clear<br />
-<div class="outline-text-6" id="text-org34b69e4">
-<p>
-To remove all the elements, we can iter over our Object and call the <code>removeItem</code> method
-</p>
+&lt;pre&gt;MyLocalStorage.&lt;span class=&quot;org-constant&quot;&gt;prototype&lt;/span&gt;.clear = &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;() {
+    &lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;key&lt;/span&gt; &lt;span class=&quot;org-keyword&quot;&gt;of&lt;/span&gt; Object.keys(&lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.myStorage))
+        &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.removeItem(key);
+};&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;li&gt;&lt;a id=&quot;org49e6da1&quot;&gt;&lt;/a&gt;All together&lt;br /&gt;
+&lt;div class=&quot;outline-text-6&quot; id=&quot;text-org49e6da1&quot;&gt;
+&lt;p&gt;
+We can use the &lt;a href=&quot;https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures&quot;&gt;clousure&lt;/a&gt; technique to simulate to have a private attribute
+&lt;/p&gt;
 
-<pre>MyLocalStorage.<span class="org-constant">prototype</span>.clear = <span class="org-keyword">function</span>() {
-    <span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">key</span> of Object.keys(<span class="org-constant">this</span>.myStorage))
-        <span class="org-constant">this</span>.removeItem(key);
-};</pre>
-</div>
-</li>
-
-<li><a id="org48014f7"></a>All together<br />
-<div class="outline-text-6" id="text-org48014f7">
-<p>
-We can use the <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures">clousure</a> technique to simulate to have a private attribute
-</p>
-
-<pre><span class="org-keyword">function</span> <span class="org-function-name">MyLocalStorage2</span>() {
-    <span class="org-keyword">const</span> <span class="org-variable-name">update</span> = () =&gt; Object.fromEntries(document.cookie.split(<span class="org-string">"; "</span>).map(s =&gt; s.split(<span class="org-string">"="</span>)));
-    <span class="org-keyword">let</span> <span class="org-variable-name">myStorage</span> = update();
-    <span class="org-constant">this</span>.getItem = <span class="org-keyword">function</span>(<span class="org-variable-name">key</span>, <span class="org-variable-name">defaultValue</span>) {
-        <span class="org-keyword">if</span> (key <span class="org-keyword">in</span> myStorage) <span class="org-keyword">return</span> myStorage[key];
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt; &lt;span class=&quot;org-function-name&quot;&gt;MyLocalStorage2&lt;/span&gt;() {
+    &lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;update&lt;/span&gt; = () =&amp;gt; Object.fromEntries(document.cookie.split(&lt;span class=&quot;org-string&quot;&gt;&quot;; &quot;&lt;/span&gt;).map(s =&amp;gt; s.split(&lt;span class=&quot;org-string&quot;&gt;&quot;=&quot;&lt;/span&gt;)));
+    &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;myStorage&lt;/span&gt; = update();
+    &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.getItem = &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;key&lt;/span&gt;, &lt;span class=&quot;org-variable-name&quot;&gt;defaultValue&lt;/span&gt;) {
+        &lt;span class=&quot;org-keyword&quot;&gt;if&lt;/span&gt; (key &lt;span class=&quot;org-keyword&quot;&gt;in&lt;/span&gt; myStorage) &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; myStorage[key];
         myStorage = update();
-        <span class="org-keyword">return</span> myStorage[key] || defaultValue;
+        &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; myStorage[key] || defaultValue;
     };
 
-    <span class="org-constant">this</span>.setItem = <span class="org-keyword">function</span>(<span class="org-variable-name">key</span>, <span class="org-variable-name">value</span>) {
+    &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.setItem = &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;key&lt;/span&gt;, &lt;span class=&quot;org-variable-name&quot;&gt;value&lt;/span&gt;) {
         myStorage[key] = value;
-        document.cookie = <span class="org-string">`${key}=${value}`</span>;
+        document.cookie = &lt;span class=&quot;org-string&quot;&gt;`${key}=${value}`&lt;/span&gt;;
     };
 
-    <span class="org-constant">this</span>.removeItem = <span class="org-keyword">function</span>(<span class="org-variable-name">key</span>) {
-        <span class="org-keyword">let</span> <span class="org-variable-name">date</span> = <span class="org-keyword">new</span> <span class="org-type">Date</span>(0);
+    &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.removeItem = &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;key&lt;/span&gt;) {
+        &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;date&lt;/span&gt; = &lt;span class=&quot;org-keyword&quot;&gt;new&lt;/span&gt; &lt;span class=&quot;org-type&quot;&gt;Date&lt;/span&gt;(0);
         date.toUTCString();
-        document.cookie = <span class="org-string">`${key}=null;expires=${date}`</span>;
-        <span class="org-keyword">delete</span> myLocalStorage[key];
+        document.cookie = &lt;span class=&quot;org-string&quot;&gt;`${key}=null;expires=${date}`&lt;/span&gt;;
+        &lt;span class=&quot;org-keyword&quot;&gt;delete&lt;/span&gt; myLocalStorage[key];
     }
-    <span class="org-constant">this</span>.clear = <span class="org-keyword">function</span>() {
-        <span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">key</span> of Object.keys(myStorage)) {
-            <span class="org-constant">this</span>.removeItem(key);
+    &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.clear = &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;() {
+        &lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;key&lt;/span&gt; &lt;span class=&quot;org-keyword&quot;&gt;of&lt;/span&gt; Object.keys(myStorage)) {
+            &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.removeItem(key);
         }
     }
 };
 
-<span class="org-keyword">let</span> <span class="org-variable-name">myLocalStorage2</span> = <span class="org-keyword">new</span> <span class="org-type">MyLocalStorage2</span>();</pre>
-</div>
-</li>
-</ul>
-</div>
-
-<div id="outline-container-org0efcd13" class="outline-5">
-<h5 id="org0efcd13">With the Object notation</h5>
-<div class="outline-text-5" id="text-org0efcd13">
-<pre><span class="org-keyword">const</span> <span class="org-variable-name">cookiesOperations</span> = {
-    listOfCookies: Object.fromEntries(document.cookie.split(<span class="org-string">"; "</span>).map(co =&gt; co.split(<span class="org-string">"="</span>))),
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;myLocalStorage2&lt;/span&gt; = &lt;span class=&quot;org-keyword&quot;&gt;new&lt;/span&gt; &lt;span class=&quot;org-type&quot;&gt;MyLocalStorage2&lt;/span&gt;();&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/li&gt;
+&lt;/ul&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org1231814&quot; class=&quot;outline-5&quot;&gt;
+&lt;h5 id=&quot;org1231814&quot;&gt;With the Object notation&lt;/h5&gt;
+&lt;div class=&quot;outline-text-5&quot; id=&quot;text-org1231814&quot;&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;cookiesOperations&lt;/span&gt; = {
+    listOfCookies: Object.fromEntries(document.cookie.split(&lt;span class=&quot;org-string&quot;&gt;&quot;; &quot;&lt;/span&gt;).map(co =&amp;gt; co.split(&lt;span class=&quot;org-string&quot;&gt;&quot;=&quot;&lt;/span&gt;))),
 
     setItem(key, value) {
-        <span class="org-constant">this</span>.listOfCookies[key] = value;
-        document.cookie = <span class="org-string">`${key}=${value}`</span>;
+        &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.listOfCookies[key] = value;
+        document.cookie = &lt;span class=&quot;org-string&quot;&gt;`${key}=${value}`&lt;/span&gt;;
     },
 
     getItem(key, defaultValue) {
-        <span class="org-comment-delimiter">// </span><span class="org-comment">return this.listOfCookies[key] if this.listOfCookies[key] else defaultValue</span>
-        <span class="org-keyword">return</span> <span class="org-constant">this</span>.listOfCookies[key] ? <span class="org-constant">this</span>.listOfCookies[key] : defaultValue;
+        &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;return this.listOfCookies[key] if this.listOfCookies[key] else defaultValue
+&lt;/span&gt;        &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.listOfCookies[key] ? &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.listOfCookies[key] : defaultValue;
     },
 
     remove(key) {
-        <span class="org-keyword">delete</span> <span class="org-constant">this</span>.listOfCookies[key];
-        document.cookie = <span class="org-string">`${key}=null; expires=${(() =&gt; new Date(0))().toUTCString()}`</span>;
+        &lt;span class=&quot;org-keyword&quot;&gt;delete&lt;/span&gt; &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.listOfCookies[key];
+        document.cookie = &lt;span class=&quot;org-string&quot;&gt;`${key}=null; expires=${(() =&amp;gt; new Date(0))().toUTCString()}`&lt;/span&gt;;
     },
 
     clear() {
-        <span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">key</span> <span class="org-keyword">in</span> <span class="org-constant">this</span>.listOfCookies)
-             <span class="org-constant">this</span>.remove(key);
+        &lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;key&lt;/span&gt; &lt;span class=&quot;org-keyword&quot;&gt;in&lt;/span&gt; &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.listOfCookies)
+             &lt;span class=&quot;org-constant&quot;&gt;this&lt;/span&gt;.remove(key);
     },
-}</pre>
+}&lt;/pre&gt;
 
-<p>
-But&#x2026; What happens if the cookie has some properties?
-</p>
-</div>
-</div>
-</div>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+&lt;p&gt;
+But&amp;#x2026; What happens if the cookie has some properties?
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>

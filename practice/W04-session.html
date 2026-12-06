@@ -1,308 +1,292 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description=""/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>Week 5 - Introduction to JSUI 2023-2024</title></head><body><header class="site-header"><h1>Week 5 - Introduction to JS</h1><p class="date">Date: October  2, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="active">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post"><p>
-:HEADER-ARGS:html: :tangle w04/index.html
-:HEADER-ARGS:css: :tangle w04/css/style.css
-:HEADER-ARGS:js: :tangle w04/js/main.js
-</p>
-
-<div id="outline-container-orgfc3f202" class="outline-2">
-<h2 id="orgfc3f202">Prepare the environment</h2>
-<div class="outline-text-2" id="text-orgfc3f202">
-<pre>mkdir -p w04/{css,js,media}
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description=""/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>Week 5 - Introduction to JSUI 2023-2024</title></head><body><header class="site-header"><h1>Week 5 - Introduction to JS</h1>&lt;p class=&quot;date&quot;&gt;Date: October  2, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="active">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-org6c4ffc5&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org6c4ffc5&quot;&gt;Prepare the environment&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org6c4ffc5&quot;&gt;
+&lt;pre&gt;mkdir -p w04/{css,js,media}
 mkdir -p w04/media/{img,video,fonts}
 touch w04/index.html
 touch w04/css/style.css
-touch w04/js/main.js</pre>
-</div>
-</div>
-
-<div id="outline-container-orgd4e1176" class="outline-2">
-<h2 id="orgd4e1176">Prepare the index html file</h2>
-<div class="outline-text-2" id="text-orgd4e1176">
-</div>
-<div id="outline-container-org12cbb1e" class="outline-3">
-<h3 id="org12cbb1e">Include the Javascript</h3>
-<div class="outline-text-3" id="text-org12cbb1e">
-<p>
+touch w04/js/main.js&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgd50d1b1&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orgd50d1b1&quot;&gt;Prepare the index html file&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-orgd50d1b1&quot;&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgac354dd&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgac354dd&quot;&gt;Include the Javascript&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orgac354dd&quot;&gt;
+&lt;p&gt;
 Consider the distinctions between placing the script tag at the end of the body or at the
 begin (or within the head tag). When you intend to select specific elements in
-the DOM, it&rsquo;s crucial to be sure that the DOM nodes are fully rendered. To
+the DOM, it&amp;rsquo;s crucial to be sure that the DOM nodes are fully rendered. To
 archive this, you have two options:
-</p>
-<ol class="org-ol">
-<li><b>Set the script tag at the end of the body</b></li>
-<li><b>Wrap the code into a function and call it when the web-site is fully loaded</b></li>
-</ol>
-</div>
+&lt;/p&gt;
+&lt;ol class=&quot;org-ol&quot;&gt;
+&lt;li&gt;&lt;b&gt;Set the script tag at the end of the body&lt;/b&gt;&lt;/li&gt;
+&lt;li&gt;&lt;b&gt;Wrap the code into a function and call it when the web-site is fully loaded&lt;/b&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org8634f0d&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;org8634f0d&quot;&gt;First option&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-org8634f0d&quot;&gt;
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-keyword&quot;&gt;!DOCTYPE&lt;/span&gt; html&amp;gt;
+&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;lang&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;en&quot;&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;charset&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;UTF-8&quot;&lt;/span&gt;/&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-bold&quot;&gt;Document&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;La madre de Beth tiene tres hijas. La mayor se llama Clara, la peque&amp;#241;a Sara. &amp;#191;C&amp;#243;mo se llama la mediana?&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt;&amp;gt;Show answer&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;src&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;js/example1.js&quot;&lt;/span&gt;&amp;gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt;&amp;gt;&lt;/pre&gt;
 
-<div id="outline-container-orgc59d8e8" class="outline-4">
-<h4 id="orgc59d8e8">First option</h4>
-<div class="outline-text-4" id="text-orgc59d8e8">
-<pre>&lt;<span class="org-keyword">!DOCTYPE</span> html&gt;
-&lt;<span class="org-function-name">html</span> <span class="org-variable-name">lang</span>=<span class="org-string">"en"</span>&gt;
-  &lt;<span class="org-function-name">head</span>&gt;
-    &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">charset</span>=<span class="org-string">"UTF-8"</span>/&gt;
-    &lt;<span class="org-function-name">title</span>&gt;<span class="org-underline"><span class="org-bold">Document</span></span>&lt;/<span class="org-function-name">title</span>&gt;
-  &lt;/<span class="org-function-name">head</span>&gt;
-  &lt;<span class="org-function-name">body</span>&gt;
-    &lt;<span class="org-function-name">p</span>&gt;La madre de Beth tiene tres hijas. La mayor se llama Clara, la peque&#241;a Sara. &#191;C&#243;mo se llama la mediana?&lt;/<span class="org-function-name">p</span>&gt;
-    &lt;<span class="org-function-name">button</span>&gt;Show answer&lt;/<span class="org-function-name">button</span>&gt;
-    &lt;<span class="org-function-name">script</span> <span class="org-variable-name">src</span>=<span class="org-string">"js/example1.js"</span>&gt;&lt;/<span class="org-function-name">script</span>&gt;
-  &lt;/<span class="org-function-name">body</span>&gt;
-&lt;/<span class="org-function-name">html</span>&gt;</pre>
-
-<p>
+&lt;p&gt;
 And the js:
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">paragraph</span> = document.querySelector(<span class="org-string">"p"</span>),
-      button = document.querySelector(<span class="org-string">"button"</span>),
-      texts = [<span class="org-string">"Beth"</span>];
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;paragraph&lt;/span&gt; = document.querySelector(&lt;span class=&quot;org-string&quot;&gt;&quot;p&quot;&lt;/span&gt;),
+      button = document.querySelector(&lt;span class=&quot;org-string&quot;&gt;&quot;button&quot;&lt;/span&gt;),
+      texts = [&lt;span class=&quot;org-string&quot;&gt;&quot;Beth&quot;&lt;/span&gt;];
 
-button.addEventListener(<span class="org-string">"click"</span>, <span class="org-keyword">function</span>(<span class="org-variable-name">e</span>) {
-    <span class="org-keyword">if</span> (<span class="org-keyword">typeof</span>(button.dataset.isShow) === <span class="org-string">"undefined"</span>) { 
-        texts.push(paragraph.innerText); <span class="org-comment-delimiter">// </span><span class="org-comment">insert the text of the paragraph as a new entry in the array</span>
-        button.dataset.isShow = 0;
+button.addEventListener(&lt;span class=&quot;org-string&quot;&gt;&quot;click&quot;&lt;/span&gt;, &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;e&lt;/span&gt;) {
+    &lt;span class=&quot;org-keyword&quot;&gt;if&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;typeof&lt;/span&gt;(button.dataset.isShow) === &lt;span class=&quot;org-string&quot;&gt;&quot;undefined&quot;&lt;/span&gt;) { 
+        texts.push(paragraph.innerText); &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;insert the text of the paragraph as a new entry in the array
+&lt;/span&gt;        button.dataset.isShow = 0;
     } 
     paragraph.innerText = texts[button.dataset.isShow++];
     button.dataset.isShow %= 2;
-});</pre>
-</div>
-</div>
+});&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org04f2a67&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;org04f2a67&quot;&gt;Second Option&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-org04f2a67&quot;&gt;
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-keyword&quot;&gt;!DOCTYPE&lt;/span&gt; html&amp;gt;
+&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;lang&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;en&quot;&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;charset&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;UTF-8&quot;&lt;/span&gt;/&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;&lt;span class=&quot;org-underline&quot;&gt;&lt;span class=&quot;org-bold&quot;&gt;Document&lt;/span&gt;&lt;/span&gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;title&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;La madre de Beth tiene tres hijas. La mayor se llama Clara, la peque&amp;#241;a Sara. &amp;#191;C&amp;#243;mo se llama la mediana?&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt;&amp;gt;Show answer&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;src&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;js/example2.js&quot;&lt;/span&gt;&amp;gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt;&amp;gt;&lt;/pre&gt;
 
-<div id="outline-container-org59c8413" class="outline-4">
-<h4 id="org59c8413">Second Option</h4>
-<div class="outline-text-4" id="text-org59c8413">
-<pre>&lt;<span class="org-keyword">!DOCTYPE</span> html&gt;
-&lt;<span class="org-function-name">html</span> <span class="org-variable-name">lang</span>=<span class="org-string">"en"</span>&gt;
-  &lt;<span class="org-function-name">head</span>&gt;
-    &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">charset</span>=<span class="org-string">"UTF-8"</span>/&gt;
-    &lt;<span class="org-function-name">title</span>&gt;<span class="org-underline"><span class="org-bold">Document</span></span>&lt;/<span class="org-function-name">title</span>&gt;
-  &lt;/<span class="org-function-name">head</span>&gt;
-  &lt;<span class="org-function-name">body</span>&gt;
-    &lt;<span class="org-function-name">p</span>&gt;La madre de Beth tiene tres hijas. La mayor se llama Clara, la peque&#241;a Sara. &#191;C&#243;mo se llama la mediana?&lt;/<span class="org-function-name">p</span>&gt;
-    &lt;<span class="org-function-name">button</span>&gt;Show answer&lt;/<span class="org-function-name">button</span>&gt;
-    &lt;<span class="org-function-name">script</span> <span class="org-variable-name">src</span>=<span class="org-string">"js/example2.js"</span>&gt;&lt;/<span class="org-function-name">script</span>&gt;
-  &lt;/<span class="org-function-name">body</span>&gt;
-&lt;/<span class="org-function-name">html</span>&gt;</pre>
-
-<p>
+&lt;p&gt;
 The js/example2.js file 
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-comment-delimiter">//</span><span class="org-comment">The function passes as argument, receives another arguments with the Event object</span>
-document.addEventListener(<span class="org-string">"DOMContentLoaded"</span>, <span class="org-keyword">function</span>(<span class="org-variable-name">event</span>) {
-     <span class="org-keyword">let</span> <span class="org-variable-name">paragraph</span> = document.querySelector(<span class="org-string">"p"</span>),
-         button = document.querySelector(<span class="org-string">"button"</span>),
-         texts = [<span class="org-string">"Beth"</span>];
+&lt;pre&gt;&lt;span class=&quot;org-comment-delimiter&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;The function passes as argument, receives another arguments with the Event object
+&lt;/span&gt;document.addEventListener(&lt;span class=&quot;org-string&quot;&gt;&quot;DOMContentLoaded&quot;&lt;/span&gt;, &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;event&lt;/span&gt;) {
+     &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;paragraph&lt;/span&gt; = document.querySelector(&lt;span class=&quot;org-string&quot;&gt;&quot;p&quot;&lt;/span&gt;),
+         button = document.querySelector(&lt;span class=&quot;org-string&quot;&gt;&quot;button&quot;&lt;/span&gt;),
+         texts = [&lt;span class=&quot;org-string&quot;&gt;&quot;Beth&quot;&lt;/span&gt;];
 
-     button.addEventListener(<span class="org-string">"click"</span>, <span class="org-keyword">function</span>(<span class="org-variable-name">event</span>) {
-         <span class="org-keyword">if</span> (<span class="org-keyword">typeof</span>(button.dataset.isShow) === <span class="org-string">"undefined"</span>) { 
-             texts.push(paragraph.innerText); <span class="org-comment-delimiter">// </span><span class="org-comment">insert the text of the paragraph as a new entry in the array</span>
-             button.dataset.isShow = 0;
+     button.addEventListener(&lt;span class=&quot;org-string&quot;&gt;&quot;click&quot;&lt;/span&gt;, &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;event&lt;/span&gt;) {
+         &lt;span class=&quot;org-keyword&quot;&gt;if&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;typeof&lt;/span&gt;(button.dataset.isShow) === &lt;span class=&quot;org-string&quot;&gt;&quot;undefined&quot;&lt;/span&gt;) { 
+             texts.push(paragraph.innerText); &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;insert the text of the paragraph as a new entry in the array
+&lt;/span&gt;             button.dataset.isShow = 0;
          } 
          paragraph.innerText = texts[button.dataset.isShow++];
          button.dataset.isShow %= 2;
      });
- });</pre>
+ });&lt;/pre&gt;
 
-<p>
-For more information about the DOMContentLoaded event, go to <a href="https://developer.mozilla.org/en-US/docs/Web/API/Document/DOMContentLoaded_event">MDN documentation</a>
-</p>
-</div>
-</div>
-</div>
-
-<div id="outline-container-org2a6686a" class="outline-3">
-<h3 id="org2a6686a">Prepare the HTML</h3>
-<div class="outline-text-3" id="text-org2a6686a">
-<p>
+&lt;p&gt;
+For more information about the DOMContentLoaded event, go to &lt;a href=&quot;https://developer.mozilla.org/en-US/docs/Web/API/Document/DOMContentLoaded_event&quot;&gt;MDN documentation&lt;/a&gt;
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orga1c23f0&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orga1c23f0&quot;&gt;Prepare the HTML&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orga1c23f0&quot;&gt;
+&lt;p&gt;
 For the moment, we continue with the basic example
-</p>
-<pre>&lt;<span class="org-keyword">!DOCTYPE</span> html&gt;
-&lt;<span class="org-function-name">html</span> <span class="org-variable-name">lang</span>=<span class="org-string">"es"</span>&gt;
-  &lt;<span class="org-function-name">head</span>&gt;
-    &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">charset</span>=<span class="org-string">"UTF-8"</span>&gt;
-    &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">name</span>=<span class="org-string">"viewport"</span> <span class="org-variable-name">content</span>=<span class="org-string">"width=device-width, initial-scale=1.0"</span>&gt;
-    &lt;<span class="org-function-name">link</span> <span class="org-variable-name">href</span>=<span class="org-string">"css/style.css"</span> <span class="org-variable-name">rel</span>=<span class="org-string">"stylesheet"</span>&gt;
-  &lt;/<span class="org-function-name">head</span>&gt;
-  &lt;<span class="org-function-name">body</span>&gt;
-    &lt;<span class="org-function-name">p</span>&gt;This is the default text&lt;/<span class="org-function-name">p</span>&gt;
-    &lt;<span class="org-function-name">script</span> <span class="org-variable-name">src</span>=<span class="org-string">"js/main.js"</span>&gt;&lt;/<span class="org-function-name">script</span>&gt;
-  &lt;/<span class="org-function-name">body</span>&gt;
-&lt;/<span class="org-function-name">html</span>&gt;</pre>
-</div>
-</div>
-</div>
-
-
-<div id="outline-container-orgddfb989" class="outline-2">
-<h2 id="orgddfb989">Play with js</h2>
-<div class="outline-text-2" id="text-orgddfb989">
-</div>
-<div id="outline-container-orgaa13c0c" class="outline-3">
-<h3 id="orgaa13c0c">Why is important the use of semicolon <code>;</code></h3>
-<div class="outline-text-3" id="text-orgaa13c0c">
-<p>
+&lt;/p&gt;
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-keyword&quot;&gt;!DOCTYPE&lt;/span&gt; html&amp;gt;
+&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;lang&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;es&quot;&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;charset&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;UTF-8&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;viewport&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;content&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;width=device-width, initial-scale=1.0&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;link&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;href&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;css/style.css&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;rel&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;stylesheet&quot;&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;This is the default text&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;src&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;js/main.js&quot;&lt;/span&gt;&amp;gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt;&amp;gt;&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgeaec0d3&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;orgeaec0d3&quot;&gt;Play with js&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-orgeaec0d3&quot;&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgf1b6c3a&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgf1b6c3a&quot;&gt;Why is important the use of semicolon &lt;code&gt;;&lt;/code&gt;&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orgf1b6c3a&quot;&gt;
+&lt;p&gt;
 You can run the following code, and compare the results before and after removing the semicolon from line 7;
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-keyword">function</span> <span class="org-function-name">sayHello</span> (<span class="org-variable-name">name</span>) {
-    console.log(<span class="org-string">"Hola "</span> + name );
-    <span class="org-keyword">return</span> name;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt; &lt;span class=&quot;org-function-name&quot;&gt;sayHello&lt;/span&gt; (&lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;) {
+    console.log(&lt;span class=&quot;org-string&quot;&gt;&quot;Hola &quot;&lt;/span&gt; + name );
+    &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; name;
 }
 
-  sayHello(<span class="org-string">"Pepe"</span>);
-  <span class="org-keyword">const</span> <span class="org-variable-name">greeter</span> = sayHello;
-  (<span class="org-keyword">function</span> pow(<span class="org-variable-name">base</span>, <span class="org-variable-name">exp</span>) {
+  sayHello(&lt;span class=&quot;org-string&quot;&gt;&quot;Pepe&quot;&lt;/span&gt;);
+  &lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;greeter&lt;/span&gt; = sayHello;
+  (&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt; pow(&lt;span class=&quot;org-variable-name&quot;&gt;base&lt;/span&gt;, &lt;span class=&quot;org-variable-name&quot;&gt;exp&lt;/span&gt;) {
       console.log(base**exp);
-      <span class="org-keyword">return</span> pow;
+      &lt;span class=&quot;org-keyword&quot;&gt;return&lt;/span&gt; pow;
   })(2, 6)
-greeter(6, 6);</pre>
-</div>
-</div>
-
-<div id="outline-container-orgbb6138d" class="outline-3">
-<h3 id="orgbb6138d">Select elements from the DOM</h3>
-<div class="outline-text-3" id="text-orgbb6138d">
-<p>
-As we have viewed in <a href="file:///home/runner/Documents/uc3m/doctorado/curso23_24/interfaces-usuario/content/sessions/04-javascript-dom-manipulation.html">DOM Manipulation</a>, there are many ways to select elements
+greeter(6, 6);&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org7503112&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org7503112&quot;&gt;Select elements from the DOM&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org7503112&quot;&gt;
+&lt;p&gt;
+As we have viewed in &lt;a href=&quot;file:///home/runner/Documents/uc3m/doctorado/curso23_24/interfaces-usuario/content/sessions/04-javascript-dom-manipulation.html&quot;&gt;DOM Manipulation&lt;/a&gt;, there are many ways to select elements
 and manipulate them. In this example we will change  a image src when user click
 the button
-</p>
-</div>
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org45d651a&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;org45d651a&quot;&gt;Manipulate attributes&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-org45d651a&quot;&gt;
+&lt;pre&gt;&amp;lt;&lt;span class=&quot;org-keyword&quot;&gt;!DOCTYPE&lt;/span&gt; html&amp;gt;
+&amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;lang&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;es&quot;&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;charset&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;UTF-8&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;meta&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;name&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;viewport&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;content&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;width=device-width, initial-scale=1.0&quot;&lt;/span&gt;&amp;gt;
+    &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;link&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;href&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;css/style.css&quot;&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;rel&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;stylesheet&quot;&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;head&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;img&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;src&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;https://www.divinacocina.es/wp-content/uploads/2022/03/filetes-empanados-1.jpg.webp&quot;&lt;/span&gt; &amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;id&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;changeMe&quot;&lt;/span&gt;&amp;gt;Cambia&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;hr&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;La madre de Beth tiene tres hijas. La mayor se llama Clara, la peque&amp;#241;a Sara. &amp;#191;C&amp;#243;mo se llama la mediana?&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;p&lt;/span&gt;&amp;gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;id&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;answer&quot;&lt;/span&gt;&amp;gt;Show answer&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;button&lt;/span&gt;&amp;gt;
 
-<div id="outline-container-org5aeaef0" class="outline-4">
-<h4 id="org5aeaef0">Manipulate attributes</h4>
-<div class="outline-text-4" id="text-org5aeaef0">
-<pre>&lt;<span class="org-keyword">!DOCTYPE</span> html&gt;
-&lt;<span class="org-function-name">html</span> <span class="org-variable-name">lang</span>=<span class="org-string">"es"</span>&gt;
-  &lt;<span class="org-function-name">head</span>&gt;
-    &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">charset</span>=<span class="org-string">"UTF-8"</span>&gt;
-    &lt;<span class="org-function-name">meta</span> <span class="org-variable-name">name</span>=<span class="org-string">"viewport"</span> <span class="org-variable-name">content</span>=<span class="org-string">"width=device-width, initial-scale=1.0"</span>&gt;
-    &lt;<span class="org-function-name">link</span> <span class="org-variable-name">href</span>=<span class="org-string">"css/style.css"</span> <span class="org-variable-name">rel</span>=<span class="org-string">"stylesheet"</span>&gt;
-  &lt;/<span class="org-function-name">head</span>&gt;
-  &lt;<span class="org-function-name">body</span>&gt;
-  &lt;<span class="org-function-name">img</span> <span class="org-variable-name">src</span>=<span class="org-string">"https://www.divinacocina.es/wp-content/uploads/2022/03/filetes-empanados-1.jpg.webp"</span> &gt;
-  &lt;<span class="org-function-name">button</span> <span class="org-variable-name">id</span>=<span class="org-string">"changeMe"</span>&gt;Cambia&lt;/<span class="org-function-name">button</span>&gt;
-  &lt;<span class="org-function-name">hr</span>&gt;
-  &lt;<span class="org-function-name">p</span>&gt;La madre de Beth tiene tres hijas. La mayor se llama Clara, la peque&#241;a Sara. &#191;C&#243;mo se llama la mediana?&lt;/<span class="org-function-name">p</span>&gt;
-  &lt;<span class="org-function-name">button</span> <span class="org-variable-name">id</span>=<span class="org-string">"answer"</span>&gt;Show answer&lt;/<span class="org-function-name">button</span>&gt;
+  &amp;lt;&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;src&lt;/span&gt;=&lt;span class=&quot;org-string&quot;&gt;&quot;js/main.js&quot;&lt;/span&gt;&amp;gt;&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;script&lt;/span&gt;&amp;gt;
+  &amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;body&lt;/span&gt;&amp;gt;
+&amp;lt;/&lt;span class=&quot;org-function-name&quot;&gt;html&lt;/span&gt;&amp;gt;&lt;/pre&gt;
 
-  &lt;<span class="org-function-name">script</span> <span class="org-variable-name">src</span>=<span class="org-string">"js/main.js"</span>&gt;&lt;/<span class="org-function-name">script</span>&gt;
-  &lt;/<span class="org-function-name">body</span>&gt;
-&lt;/<span class="org-function-name">html</span>&gt;</pre>
-
-<p>
+&lt;p&gt;
 And the javascript code
-</p>
+&lt;/p&gt;
 
-<pre><span class="org-comment-delimiter">// </span><span class="org-comment">define some vars</span>
-  <span class="org-keyword">let</span> <span class="org-variable-name">img</span> = document.querySelector(<span class="org-string">"img"</span>);
-  <span class="org-keyword">let</span> <span class="org-variable-name">routes</span> = [<span class="org-string">"https://recetasdecocina.elmundo.es/wp-content/uploads/2023/09/patatas-fritas-perfectas.jpg"</span>, <span class="org-string">"https://www.divinacocina.es/wp-content/uploads/2022/03/filetes-empanados-1.jpg.webp"</span>];
-  <span class="org-keyword">let</span> <span class="org-variable-name">pos</span> = 1;
-<span class="org-comment-delimiter">//</span><span class="org-comment">define a simple function to change the src</span>
-  <span class="org-keyword">function</span> <span class="org-function-name">changes</span>() {
+&lt;pre&gt;&lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;define some vars
+&lt;/span&gt;  &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;img&lt;/span&gt; = document.querySelector(&lt;span class=&quot;org-string&quot;&gt;&quot;img&quot;&lt;/span&gt;);
+  &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;routes&lt;/span&gt; = [&lt;span class=&quot;org-string&quot;&gt;&quot;https://recetasdecocina.elmundo.es/wp-content/uploads/2023/09/patatas-fritas-perfectas.jpg&quot;&lt;/span&gt;, &lt;span class=&quot;org-string&quot;&gt;&quot;https://www.divinacocina.es/wp-content/uploads/2022/03/filetes-empanados-1.jpg.webp&quot;&lt;/span&gt;];
+  &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;pos&lt;/span&gt; = 1;
+&lt;span class=&quot;org-comment-delimiter&quot;&gt;//&lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;define a simple function to change the src
+&lt;/span&gt;  &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt; &lt;span class=&quot;org-function-name&quot;&gt;changes&lt;/span&gt;() {
       pos = ++pos%2;
-      img.setAttribute(<span class="org-string">"src"</span>, routes[pos]);
-      console.log(<span class="org-string">"The current value is "</span> + img.getAttribute(<span class="org-string">"src"</span>));
+      img.setAttribute(&lt;span class=&quot;org-string&quot;&gt;&quot;src&quot;&lt;/span&gt;, routes[pos]);
+      console.log(&lt;span class=&quot;org-string&quot;&gt;&quot;The current value is &quot;&lt;/span&gt; + img.getAttribute(&lt;span class=&quot;org-string&quot;&gt;&quot;src&quot;&lt;/span&gt;));
   }
 
-<span class="org-comment-delimiter">// </span><span class="org-comment">Select the button by the ID and add the event onclick</span>
-<span class="org-keyword">let</span> <span class="org-variable-name">changeMe</span> = document.getElementById(<span class="org-string">"changeMe"</span>);
-changeMe.addEventListener(<span class="org-string">"click"</span>, changes);</pre>
+&lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;Select the button by the ID and add the event onclick
+&lt;/span&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;changeMe&lt;/span&gt; = document.getElementById(&lt;span class=&quot;org-string&quot;&gt;&quot;changeMe&quot;&lt;/span&gt;);
+changeMe.addEventListener(&lt;span class=&quot;org-string&quot;&gt;&quot;click&quot;&lt;/span&gt;, changes);&lt;/pre&gt;
 
-<p>
-If we want to ask for the current value, we can use the method <code>getAttribute</code>
-</p>
-</div>
-</div>
-
-<div id="outline-container-org24829be" class="outline-4">
-<h4 id="org24829be">Manipulate text</h4>
-<div class="outline-text-4" id="text-org24829be">
-<p>
+&lt;p&gt;
+If we want to ask for the current value, we can use the method &lt;code&gt;getAttribute&lt;/code&gt;
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org47d6f87&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;org47d6f87&quot;&gt;Manipulate text&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-org47d6f87&quot;&gt;
+&lt;p&gt;
 In the first example, we can see the process following to change the text inside
 a paragraph. But this process could be used with any other tag
-</p>
+&lt;/p&gt;
 
-<p>
+&lt;p&gt;
 At the beginning of the course, we talked about the attributes of  the tags, and I
-emphasized the fact that we can create and use our own attributes, <b>But we
-have to prepend it with the <code>data-</code> strings</b>
-</p>
+emphasized the fact that we can create and use our own attributes, &lt;b&gt;But we
+have to prepend it with the &lt;code&gt;data-&lt;/code&gt; strings&lt;/b&gt;
+&lt;/p&gt;
 
-<p>
-Now we can see why. All the attributes that begin with <code>data-</code> are accessible by
-the <code>dataset</code> attribute of any node.
-</p>
+&lt;p&gt;
+Now we can see why. All the attributes that begin with &lt;code&gt;data-&lt;/code&gt; are accessible by
+the &lt;code&gt;dataset&lt;/code&gt; attribute of any node.
+&lt;/p&gt;
 
-<p>
-In this example, I will use the <code>data-is-show</code> attribute from the button. You
+&lt;p&gt;
+In this example, I will use the &lt;code&gt;data-is-show&lt;/code&gt; attribute from the button. You
 can see who the button is changing the value from the developer tool of the browser.
-</p>
-<pre><span class="org-keyword">let</span> <span class="org-variable-name">paragraph</span> = document.querySelector(<span class="org-string">"p"</span>);
-<span class="org-keyword">let</span> <span class="org-variable-name">answer</span> = document.getElementById(<span class="org-string">"answer"</span>);
-<span class="org-keyword">let</span> <span class="org-variable-name">texts</span> = [<span class="org-string">"Beth"</span>];
+&lt;/p&gt;
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;paragraph&lt;/span&gt; = document.querySelector(&lt;span class=&quot;org-string&quot;&gt;&quot;p&quot;&lt;/span&gt;);
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;answer&lt;/span&gt; = document.getElementById(&lt;span class=&quot;org-string&quot;&gt;&quot;answer&quot;&lt;/span&gt;);
+&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;texts&lt;/span&gt; = [&lt;span class=&quot;org-string&quot;&gt;&quot;Beth&quot;&lt;/span&gt;];
 
-answer.addEventListener(<span class="org-string">"click"</span>, <span class="org-keyword">function</span>(<span class="org-variable-name">e</span>) {
-    <span class="org-keyword">if</span> (<span class="org-keyword">typeof</span>(answer.dataset.isShow) === <span class="org-string">"undefined"</span>) { 
-        texts.push(paragraph.innerText); <span class="org-comment-delimiter">// </span><span class="org-comment">insert the text of the paragraph as a new entry in the array</span>
-        answer.dataset.isShow = 0;
+answer.addEventListener(&lt;span class=&quot;org-string&quot;&gt;&quot;click&quot;&lt;/span&gt;, &lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt;(&lt;span class=&quot;org-variable-name&quot;&gt;e&lt;/span&gt;) {
+    &lt;span class=&quot;org-keyword&quot;&gt;if&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;typeof&lt;/span&gt;(answer.dataset.isShow) === &lt;span class=&quot;org-string&quot;&gt;&quot;undefined&quot;&lt;/span&gt;) { 
+        texts.push(paragraph.innerText); &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;insert the text of the paragraph as a new entry in the array
+&lt;/span&gt;        answer.dataset.isShow = 0;
     } 
     paragraph.innerText = texts[answer.dataset.isShow++];
     answer.dataset.isShow %= 2;
-});</pre>
-</div>
-</div>
-
-<div id="outline-container-org514a211" class="outline-4">
-<h4 id="org514a211">Insert new node</h4>
-<div class="outline-text-4" id="text-org514a211">
-<p>
+});&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org5f197a1&quot; class=&quot;outline-4&quot;&gt;
+&lt;h4 id=&quot;org5f197a1&quot;&gt;Insert new node&lt;/h4&gt;
+&lt;div class=&quot;outline-text-4&quot; id=&quot;text-org5f197a1&quot;&gt;
+&lt;p&gt;
 If we want to insert a new node or remove another, there are a few steps we have
 to follow. First the node must be created, then we modify it as needed, and
 finally we insert it into the node which will be its parents. The process could
 be repeated as many times as we needed.
-</p>
+&lt;/p&gt;
 
-<p>
-Look the difference between <code>appendChild</code> and <code>insertBefore</code>
-</p>
+&lt;p&gt;
+Look the difference between &lt;code&gt;appendChild&lt;/code&gt; and &lt;code&gt;insertBefore&lt;/code&gt;
+&lt;/p&gt;
 
-<pre><span class="org-keyword">function</span> <span class="org-function-name">appendWeirdText</span>() {
-    <span class="org-keyword">let</span> <span class="org-variable-name">numberOfSections</span> = 3,
+&lt;pre&gt;&lt;span class=&quot;org-keyword&quot;&gt;function&lt;/span&gt; &lt;span class=&quot;org-function-name&quot;&gt;appendWeirdText&lt;/span&gt;() {
+    &lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;numberOfSections&lt;/span&gt; = 3,
         numberOfArticles = 4,
         numberOfParagraphs = 12;
 
-    <span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">i</span> = 0; i &lt; numberOfSections; ++i) {
-        <span class="org-keyword">const</span> <span class="org-variable-name">section</span> = document.createElement(<span class="org-string">"section"</span>);
-        <span class="org-keyword">const</span> <span class="org-variable-name">title</span> = document.createElement(<span class="org-string">"h2"</span>);
-        title.innerText = <span class="org-string">"Soy la secci&#243;n "</span> + i;
+    &lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;i&lt;/span&gt; = 0; i &amp;lt; numberOfSections; ++i) {
+        &lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;section&lt;/span&gt; = document.createElement(&lt;span class=&quot;org-string&quot;&gt;&quot;section&quot;&lt;/span&gt;);
+        &lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;title&lt;/span&gt; = document.createElement(&lt;span class=&quot;org-string&quot;&gt;&quot;h2&quot;&lt;/span&gt;);
+        title.innerText = &lt;span class=&quot;org-string&quot;&gt;&quot;Soy la secci&amp;#243;n &quot;&lt;/span&gt; + i;
         section.appendChild(title);
-        <span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">j</span> = 0; j &lt; numberOfArticles; ++j) {
-            <span class="org-keyword">const</span> <span class="org-variable-name">article</span> = document.createElement(<span class="org-string">"article"</span>);
-            <span class="org-keyword">const</span> <span class="org-variable-name">subtitle</span> = document.createElement(<span class="org-string">"h3"</span>);
-            subtitle.innerText = <span class="org-string">"Soy el art&#237;culo "</span> + j + <span class="org-string">" en la secci&#243;n "</span> + i;
+        &lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;j&lt;/span&gt; = 0; j &amp;lt; numberOfArticles; ++j) {
+            &lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;article&lt;/span&gt; = document.createElement(&lt;span class=&quot;org-string&quot;&gt;&quot;article&quot;&lt;/span&gt;);
+            &lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;subtitle&lt;/span&gt; = document.createElement(&lt;span class=&quot;org-string&quot;&gt;&quot;h3&quot;&lt;/span&gt;);
+            subtitle.innerText = &lt;span class=&quot;org-string&quot;&gt;&quot;Soy el art&amp;#237;culo &quot;&lt;/span&gt; + j + &lt;span class=&quot;org-string&quot;&gt;&quot; en la secci&amp;#243;n &quot;&lt;/span&gt; + i;
             article.appendChild(subtitle);
-            <span class="org-keyword">for</span> (<span class="org-keyword">let</span> <span class="org-variable-name">k</span> = 0; k &lt; numberOfParagraphs; ++k) {
-                <span class="org-keyword">const</span> <span class="org-variable-name">paragraph</span> = document.createElement(<span class="org-string">"p"</span>);
-                paragraph.innerText = <span class="org-string">"Soy el parrafo "</span> + k + <span class="org-string">" en el art&#237;culo "</span> + j + <span class="org-string">" y la secci&#243;n "</span> + i;
+            &lt;span class=&quot;org-keyword&quot;&gt;for&lt;/span&gt; (&lt;span class=&quot;org-keyword&quot;&gt;let&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;k&lt;/span&gt; = 0; k &amp;lt; numberOfParagraphs; ++k) {
+                &lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;paragraph&lt;/span&gt; = document.createElement(&lt;span class=&quot;org-string&quot;&gt;&quot;p&quot;&lt;/span&gt;);
+                paragraph.innerText = &lt;span class=&quot;org-string&quot;&gt;&quot;Soy el parrafo &quot;&lt;/span&gt; + k + &lt;span class=&quot;org-string&quot;&gt;&quot; en el art&amp;#237;culo &quot;&lt;/span&gt; + j + &lt;span class=&quot;org-string&quot;&gt;&quot; y la secci&amp;#243;n &quot;&lt;/span&gt; + i;
                 article.appendChild(paragraph);
             }
-            <span class="org-comment-delimiter">// </span><span class="org-comment">When the article wont be updated more, add it to the section</span>
-            section.appendChild(article);
+            &lt;span class=&quot;org-comment-delimiter&quot;&gt;// &lt;/span&gt;&lt;span class=&quot;org-comment&quot;&gt;When the article wont be updated more, add it to the section
+&lt;/span&gt;            section.appendChild(article);
         }
-        document.body.insertBefore(section, document.getElementsByTagName(<span class="org-string">"script"</span>)[0]);
+        document.body.insertBefore(section, document.getElementsByTagName(&lt;span class=&quot;org-string&quot;&gt;&quot;script&quot;&lt;/span&gt;)[0]);
     }
   }
 
-<span class="org-keyword">const</span> <span class="org-variable-name">newButton</span> = document.createElement(<span class="org-string">"button"</span>);
-newButton.innerText = <span class="org-string">"Insert random text"</span>;
-newButton.addEventListener(<span class="org-string">"click"</span>, appendWeirdText);
-document.body.insertBefore(newButton, document.getElementsByTagName(<span class="org-string">"script"</span>)[0]);</pre>
-</div>
-</div>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+&lt;span class=&quot;org-keyword&quot;&gt;const&lt;/span&gt; &lt;span class=&quot;org-variable-name&quot;&gt;newButton&lt;/span&gt; = document.createElement(&lt;span class=&quot;org-string&quot;&gt;&quot;button&quot;&lt;/span&gt;);
+newButton.innerText = &lt;span class=&quot;org-string&quot;&gt;&quot;Insert random text&quot;&lt;/span&gt;;
+newButton.addEventListener(&lt;span class=&quot;org-string&quot;&gt;&quot;click&quot;&lt;/span&gt;, appendWeirdText);
+document.body.insertBefore(newButton, document.getElementsByTagName(&lt;span class=&quot;org-string&quot;&gt;&quot;script&quot;&lt;/span&gt;)[0]);&lt;/pre&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>

@@ -1,153 +1,146 @@
-<!-- Generate from "2023/10/22 12:38:57" 7a0a3e2 with Emacs 27.1 (Org mode 9.3) -->
-<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 3. Advanced selectors"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>03 PSEUDO-CLASSESUI 2023-2024</title></head><body><header class="site-header"><h1>03 PSEUDO-CLASSES</h1><p class="date">Date: September 18, 2023</p><nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">
-<div id="outline-container-orgaf37b00" class="outline-2">
-<h2 id="orgaf37b00">The CSS pseudo-class</h2>
-<div class="outline-text-2" id="text-orgaf37b00">
-<p>
+<!-- Generate from "2026/12/06 14:10:28" 8ed4c1c with Emacs 30.2 (Org mode 9.7.11) -->
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"/><meta author="Lucas Elvira Martín"/><meta description="Session for Week 3. Advanced selectors"/><meta name="viewport" content="width=device-width, initial-scale=1"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/code.css"/><link rel="stylesheet" href="https://luelvira.github.io/interfaces-usuario/css/style.css"/><title>03 PSEUDO-CLASSESUI 2023-2024</title></head><body><header class="site-header"><h1>03 PSEUDO-CLASSES</h1>&lt;p class=&quot;date&quot;&gt;Date: September 18, 2023&lt;/p&gt;<nav class="nav-side"><ul class="nav-categories"><li><a href="https://luelvira.github.io/interfaces-usuario/" class="">Home</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/sessions.html" class="active">Theory</a></li><li><a href="https://luelvira.github.io/interfaces-usuario/practice.html" class="">Practice</a></li></ul></nav></header><main class="main-content"><section><article class="post">&lt;div id=&quot;outline-container-org8543a40&quot; class=&quot;outline-2&quot;&gt;
+&lt;h2 id=&quot;org8543a40&quot;&gt;The CSS pseudo-class&lt;/h2&gt;
+&lt;div class=&quot;outline-text-2&quot; id=&quot;text-org8543a40&quot;&gt;
+&lt;p&gt;
 The pseudo-class are keywords added to a selector that specifies a special state
 of a selector or a set of selectors. There are different types of pseudo-classes
 depending on the behavior we want to emulate.
-</p>
+&lt;/p&gt;
 
-<p>
-<code>The syntax</code> of a pseudo-class consist in a colon, <code>:</code> and the name of the
+&lt;p&gt;
+&lt;code&gt;The syntax&lt;/code&gt; of a pseudo-class consist in a colon, &lt;code&gt;:&lt;/code&gt; and the name of the
 pseudo-class. In case of the pseudo-class acts as a function, the keyword is combine
 with a pair of parentheses and its arguments.
-</p>
-</div>
-
-<div id="outline-container-org480fc8a" class="outline-3">
-<h3 id="org480fc8a">Display pseudo-classes</h3>
-<div class="outline-text-3" id="text-org480fc8a">
-<p>
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-orgc8d7490&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;orgc8d7490&quot;&gt;Display pseudo-classes&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-orgc8d7490&quot;&gt;
+&lt;p&gt;
 The display pseudo-classes enable select elements based on their display state
-like fullscreen, modal, etc&#x2026;
-</p>
+like fullscreen, modal, etc&amp;#x2026;
+&lt;/p&gt;
 
-<ol class="org-ol">
-<li><code>:fullscreen</code>: This property matches elements that are in fullscreen mode, for
-example a video</li>
-<li><code>:modal</code>: This property matches elements are in modal state.</li>
-<li><code>:picture-in-picture</code>: This property is used for elements in PIP state <code>NOTE:
-   This property is relative new and doesn't have full compatibility</code></li>
-</ol>
-</div>
-</div>
-
-<div id="outline-container-orgd8c052b" class="outline-3">
-<h3 id="orgd8c052b">Input pseudo-classes</h3>
-<div class="outline-text-3" id="text-orgd8c052b">
-<p>
+&lt;ol class=&quot;org-ol&quot;&gt;
+&lt;li&gt;&lt;code&gt;:fullscreen&lt;/code&gt;: This property matches elements that are in fullscreen mode, for
+example a video&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:modal&lt;/code&gt;: This property matches elements are in modal state.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:picture-in-picture&lt;/code&gt;: This property is used for elements in PIP state &lt;code&gt;NOTE:
+   This property is relative new and doesn&apos;t have full compatibility&lt;/code&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org71164a8&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org71164a8&quot;&gt;Input pseudo-classes&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org71164a8&quot;&gt;
+&lt;p&gt;
 The input pseudo-classes relate to form elements and enable selecting some HTML
 attributes after and before the user interacts with them.
-</p>
+&lt;/p&gt;
 
-<ol class="org-ol">
-<li><code>:autofill</code> Match with an input element which was auto-filed by the
+&lt;ol class=&quot;org-ol&quot;&gt;
+&lt;li&gt;&lt;code&gt;:autofill&lt;/code&gt; Match with an input element which was auto-filed by the
 browser. It means that the browser sets the login and password input values
-without the user interaction.</li>
-<li><code>:enabled</code> Any HTML element could be in enable or disable state. These states
+without the user interaction.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:enabled&lt;/code&gt; Any HTML element could be in enable or disable state. These states
 are more common in interactive elements like inputs or buttons. In this case,
-the enable pseudo-class discards any element with the <code>disable</code> attribute set
-to true.</li>
-<li><code>:disabled</code> Any HTML element in disable state.</li>
-<li><code>:read-only</code> The difference between a <code>read-only</code> input and a <code>disabled</code>
+the enable pseudo-class discards any element with the &lt;code&gt;disable&lt;/code&gt; attribute set
+to true.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:disabled&lt;/code&gt; Any HTML element in disable state.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:read-only&lt;/code&gt; The difference between a &lt;code&gt;read-only&lt;/code&gt; input and a &lt;code&gt;disabled&lt;/code&gt;
 input is that the read-only is sent with the form, and the disabled element
-is not.</li>
-<li><code>:read-write</code> Select elements which are editable by the user</li>
-<li><code>:placeholder-show</code></li>
-<li><code>:checked</code></li>
-<li><code>:indeterminate</code> Match input with the attribute indeterminate. This is the
-case of some inputs as a checkbox that we can&rsquo;t determine if the value is
-true or false.</li>
-<li><code>:blank</code></li>
-<li><code>:valid</code>,  <code>:invalid</code> and <code>user-invalid</code> The difference between <code>user-invalid</code>
-and <code>invalid</code> is that the first one requires an user interaction.</li>
-<li><code>in-range</code> and <code>:out-of-range</code></li>
-<li><code>:required</code> and <code>:optional</code>. An input is required if it has the required
-attribute set to true (or not false)</li>
-</ol>
-</div>
-</div>
-
-<div id="outline-container-orga5f58ce" class="outline-3">
-<h3 id="orga5f58ce">Location pseudo-classes</h3>
-<div class="outline-text-3" id="text-orga5f58ce">
-<p>
+is not.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:read-write&lt;/code&gt; Select elements which are editable by the user&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:placeholder-show&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:checked&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:indeterminate&lt;/code&gt; Match input with the attribute indeterminate. This is the
+case of some inputs as a checkbox that we can&amp;rsquo;t determine if the value is
+true or false.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:blank&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:valid&lt;/code&gt;,  &lt;code&gt;:invalid&lt;/code&gt; and &lt;code&gt;user-invalid&lt;/code&gt; The difference between &lt;code&gt;user-invalid&lt;/code&gt;
+and &lt;code&gt;invalid&lt;/code&gt; is that the first one requires an user interaction.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;in-range&lt;/code&gt; and &lt;code&gt;:out-of-range&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:required&lt;/code&gt; and &lt;code&gt;:optional&lt;/code&gt;. An input is required if it has the required
+attribute set to true (or not false)&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org86f3919&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org86f3919&quot;&gt;Location pseudo-classes&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org86f3919&quot;&gt;
+&lt;p&gt;
 These pseudo-classes are related to the states of the links. There are a lot of options:
-</p>
-<ol class="org-ol">
-<li><code>any-link</code>,  <code>link</code>, and <code>visited</code>. These pseudo-classes affect links that
-were visited or not visited, visited and not visited respectively.</li>
-<li><code>local-link</code>: matches only links whose absolute URLs are the same as the
-target URL.</li>
-<li><code>:target</code> Matches elements that act as the target of a link. And
-<code>:target-within</code> is the same, but in this case, the target element has a
-child who acts as another target.</li>
-</ol>
-</div>
-</div>
-
-<div id="outline-container-org7db695e" class="outline-3">
-<h3 id="org7db695e">Tree structural pseudo-classes</h3>
-<div class="outline-text-3" id="text-org7db695e">
-<p>
+&lt;/p&gt;
+&lt;ol class=&quot;org-ol&quot;&gt;
+&lt;li&gt;&lt;code&gt;any-link&lt;/code&gt;,  &lt;code&gt;link&lt;/code&gt;, and &lt;code&gt;visited&lt;/code&gt;. These pseudo-classes affect links that
+were visited or not visited, visited and not visited respectively.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;local-link&lt;/code&gt;: matches only links whose absolute URLs are the same as the
+target URL.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:target&lt;/code&gt; Matches elements that act as the target of a link. And
+&lt;code&gt;:target-within&lt;/code&gt; is the same, but in this case, the target element has a
+child who acts as another target.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org7f97f9a&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org7f97f9a&quot;&gt;Tree structural pseudo-classes&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org7f97f9a&quot;&gt;
+&lt;p&gt;
 Represent the position of an element in the DOM tree
-</p>
-<ol class="org-ol">
-<li><code>:root</code></li>
-<li><code>:empty</code></li>
-<li><code>:nth-child</code></li>
-<li><code>:first-child</code></li>
-<li><code>:only-child</code></li>
-<li><code>:nth-of-type</code></li>
-</ol>
-</div>
-</div>
-
-<div id="outline-container-org160e055" class="outline-3">
-<h3 id="org160e055">User action pseudo-classes</h3>
-<div class="outline-text-3" id="text-org160e055">
-<p>
+&lt;/p&gt;
+&lt;ol class=&quot;org-ol&quot;&gt;
+&lt;li&gt;&lt;code&gt;:root&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:empty&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:nth-child&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:first-child&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:only-child&lt;/code&gt;&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:nth-of-type&lt;/code&gt;&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org086fe22&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org086fe22&quot;&gt;User action pseudo-classes&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org086fe22&quot;&gt;
+&lt;p&gt;
 These pseudo-classes respond to a user interaction like selecting or hovering an element
-</p>
+&lt;/p&gt;
 
-<ol class="org-ol">
-<li><code>:hover</code>: Pass the mouse over an element.</li>
-<li><code>:active</code>: Matches when a user activates an element. An example could be a button
-that is activated while the user is pressing it with the mouse</li>
-<li><code>:focus</code>: Matches when the user sets the focus on an element.</li>
-<li><code>:focus-visible</code>:  The main difference between focus and focus-visible is
+&lt;ol class=&quot;org-ol&quot;&gt;
+&lt;li&gt;&lt;code&gt;:hover&lt;/code&gt;: Pass the mouse over an element.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:active&lt;/code&gt;: Matches when a user activates an element. An example could be a button
+that is activated while the user is pressing it with the mouse&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:focus&lt;/code&gt;: Matches when the user sets the focus on an element.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:focus-visible&lt;/code&gt;:  The main difference between focus and focus-visible is
 that the first one affects all elements, and the second one, only affects
 elements that the user agent considers should be visible that the
 user is focused on. For example, a button can be focused, but in most case, we
-don&rsquo;t want it displays a ring around it. But, if the user navigates with the
+don&amp;rsquo;t want it displays a ring around it. But, if the user navigates with the
 keyboard, the focus ring is mandatory, so we can use the focus-visible to
-only highlight the focus when it is required.</li>
-<li><code>:focus-within</code>: Affect to the focused element and a container element which
-has the focused element</li>
-</ol>
-</div>
-</div>
-
-<div id="outline-container-orgf9a137d" class="outline-3">
-<h3 id="orgf9a137d">Functional pseudo-classes</h3>
-<div class="outline-text-3" id="text-orgf9a137d">
-<p>
+only highlight the focus when it is required.&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:focus-within&lt;/code&gt;: Affect to the focused element and a container element which
+has the focused element&lt;/li&gt;
+&lt;/ol&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;div id=&quot;outline-container-org523ed2b&quot; class=&quot;outline-3&quot;&gt;
+&lt;h3 id=&quot;org523ed2b&quot;&gt;Functional pseudo-classes&lt;/h3&gt;
+&lt;div class=&quot;outline-text-3&quot; id=&quot;text-org523ed2b&quot;&gt;
+&lt;p&gt;
 Accepts a selector or negation list as parameters
-</p>
-<ol class="org-ol">
-<li><code>:is()</code>: Allows you to select any element that matches a variety of options</li>
-<li><code>:not()</code>: Allows you to discard selecting elements that match some selection</li>
-<li><code>:where()</code>: Like is, but without adding specify weight</li>
-<li><code>:has()</code>: Match any element that has relative selectors that match with the
-selectors inside the has function.</li>
-</ol>
+&lt;/p&gt;
+&lt;ol class=&quot;org-ol&quot;&gt;
+&lt;li&gt;&lt;code&gt;:is()&lt;/code&gt;: Allows you to select any element that matches a variety of options&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:not()&lt;/code&gt;: Allows you to discard selecting elements that match some selection&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:where()&lt;/code&gt;: Like is, but without adding specify weight&lt;/li&gt;
+&lt;li&gt;&lt;code&gt;:has()&lt;/code&gt;: Match any element that has relative selectors that match with the
+selectors inside the has function.&lt;/li&gt;
+&lt;/ol&gt;
 
-<p>
-For examples go to <a href="file:///practice/W03-session.html">W03-session</a>
-</p>
-</div>
-</div>
-</div>
-</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 27.1 (Org mode 9.3)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
+&lt;p&gt;
+For examples go to &lt;a href=&quot;file:///practice/W03-session.html&quot;&gt;W03-session&lt;/a&gt;
+&lt;/p&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+&lt;/div&gt;
+</article></section></main><footer class="footer-site"><div class="copyright"><p>© 2023-2024 Lucas Elvira Martín <br/><a href="mailto:luelvira@pa.uc3m.es">luelvira@pa.uc3m.es</a></p></div><div class="Generated"><p>Generated with Emacs 30.2 (Org mode 9.7.11)</p></div><div class="colabore"><a href="https://github.com/luelvira/interfaces-usuario/" target="_blank"><img src="https://luelvira.github.io/interfaces-usuario/img/github-mark-white.png" alt="Link to the github repository"/></a></div></footer></body></html>
